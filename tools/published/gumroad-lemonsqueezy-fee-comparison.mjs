@@ -6,7 +6,7 @@ export const meta = {
   metaDescription: "Compare Gumroad (10% + card processing or 30% Discover) against Lemon Squeezy (5% + $0.50) to see exact monthly net payout and annual fee savings.",
   heroSubtitle: "Side-by-side Merchant of Record fee comparison for digital downloads, SaaS licenses, and Notion templates.",
   badge: "Digital Product Pricing",
-  updatedAt: "2026-11-25",
+  updatedAt: "2026-11-28",
   queuedOrder: 3,
   inputs: [
     { id: "productPrice", label: "Digital Product Price", type: "number", defaultValue: 49, min: 0, step: 1, prefix: "$" },

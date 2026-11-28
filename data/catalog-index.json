@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-27T11:16:30.075Z",
-  "publishedCount": 10,
-  "stagedCount": 7,
+  "updatedAt": "2026-11-28T21:00:32.505Z",
+  "publishedCount": 11,
+  "stagedCount": 6,
   "published": [
     {
       "slug": "amazon-fba-margin-roas-calculator",
@@ -26,6 +26,12 @@
       "shortTitle": "Freelance Rate vs W-2 Calculator",
       "category": "freelance",
       "updatedAt": "2026-11-25"
+    },
+    {
+      "slug": "gumroad-lemonsqueezy-fee-comparison",
+      "shortTitle": "Gumroad vs Lemon Squeezy Fees",
+      "category": "creator",
+      "updatedAt": "2026-11-28"
     },
     {
       "slug": "shopify-fee-margin-calculator",
@@ -70,12 +76,6 @@
       "shortTitle": "Airbnb & Vrbo Host Payout",
       "category": "ecommerce",
       "queuedOrder": 9
-    },
-    {
-      "slug": "gumroad-lemonsqueezy-fee-comparison",
-      "shortTitle": "Gumroad vs Lemon Squeezy Fees",
-      "category": "creator",
-      "queuedOrder": 3
     },
     {
       "slug": "llc-vs-s-corp-tax-savings-calculator",
