@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-29T02:33:15.403Z",
-  "publishedCount": 11,
-  "stagedCount": 6,
+  "updatedAt": "2026-11-29T21:21:30.392Z",
+  "publishedCount": 12,
+  "stagedCount": 5,
   "published": [
     {
       "slug": "amazon-fba-margin-roas-calculator",
@@ -32,6 +32,12 @@
       "shortTitle": "Gumroad vs Lemon Squeezy Fees",
       "category": "creator",
       "updatedAt": "2026-11-28"
+    },
+    {
+      "slug": "printify-etsy-pod-profit-calculator",
+      "shortTitle": "Printify + Etsy POD Calculator",
+      "category": "ecommerce",
+      "updatedAt": "2026-11-29"
     },
     {
       "slug": "shopify-fee-margin-calculator",
@@ -88,12 +94,6 @@
       "shortTitle": "Poshmark vs Mercari vs Depop Fees",
       "category": "ecommerce",
       "queuedOrder": 8
-    },
-    {
-      "slug": "printify-etsy-pod-profit-calculator",
-      "shortTitle": "Printify + Etsy POD Calculator",
-      "category": "ecommerce",
-      "queuedOrder": 4
     },
     {
       "slug": "saas-mrr-churn-ltv-calculator",

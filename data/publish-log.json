@@ -1,5 +1,5 @@
 {
-  "lastPublishedDate": "2026-11-28",
+  "lastPublishedDate": "2026-11-29",
   "history": [
     {
       "date": "2026-11-25",
@@ -15,6 +15,11 @@
       "date": "2026-11-28",
       "slug": "gumroad-lemonsqueezy-fee-comparison",
       "title": "Gumroad vs Lemon Squeezy Fees"
+    },
+    {
+      "date": "2026-11-29",
+      "slug": "printify-etsy-pod-profit-calculator",
+      "title": "Printify + Etsy POD Calculator"
     }
   ]
 }

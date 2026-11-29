@@ -1,9 +1,38 @@
 {
-  "updatedAt": "2026-11-29T02:33:15.386Z",
+  "updatedAt": "2026-11-29T21:21:30.387Z",
   "rssFeedUrl": "https://chichochoi.github.io/marginkit/rss.xml",
   "promoKitUrl": "https://chichochoi.github.io/marginkit/promo-kit/",
-  "count": 11,
+  "count": 12,
   "items": [
+    {
+      "slug": "printify-etsy-pod-profit-calculator",
+      "shortTitle": "Printify + Etsy POD Calculator",
+      "title": "Printify + Etsy Print-on-Demand Profit Calculator (2026)",
+      "category": "ecommerce",
+      "updatedAt": "2026-11-29",
+      "url": "https://chichochoi.github.io/marginkit/tools/printify-etsy-pod-profit-calculator/",
+      "ogImageUrl": "https://chichochoi.github.io/marginkit/og/printify-etsy-pod-profit-calculator.svg",
+      "pinImageUrl": "https://chichochoi.github.io/marginkit/pins/printify-etsy-pod-profit-calculator.svg",
+      "sampleInputs": "Etsy Item Price: $28, Shipping Charged to Buyer: $4.75",
+      "kpiSummary": "Net Profit / Order: $12.94 | Net Margin: 39.51% | Printify Fulfillment Cost: $16.25",
+      "rssSummary": "Most operators underestimate hidden fee stacking on Printify + Etsy POD. Baseline (Etsy Item Price: $28, Shipping Charged to Buyer: $4.75) → Net Profit / Order: $12.94 | Net Margin: 39.51% | Pri… Tip: Get Printify Premium Around 12–15 Orders/Month: A 20% discount saves roughly $2.20–$4.00 per hoodie or tee, quickly covering the…",
+      "threadsBluesky": "Most operators underestimate hidden fee stacking on Printify + Etsy POD. Baseline (Etsy Item Price: $28, Shipping Charged to Buyer: $4.75) → Net Profit / Order: $12.94 | Net Margin: 39.51% | Pri…\n\nFree 2026 interactive breakdown: https://chichochoi.github.io/marginkit/tools/printify-etsy-pod-profit-calculator/\n#EcommerceSeller #ProfitMargins",
+      "pinterest": {
+        "board": "Etsy, Amazon & E-Commerce Seller Margins",
+        "title": "Printify + Etsy POD Calculator (2026 US Fee & Profit Cheat Sheet)",
+        "description": "Calculate real Print-on-Demand profit margins selling Printify products on Etsy, including Printify Premium 20% discount, shipping, and Etsy fees. Baseline (Etsy Item Price: $28, Shipping Charged to Buyer: $4.75) → Net Profit / Order: $12.94 | Net Margin: 39.51% | Printify Fulfillment Cost: $16.25. Pro tip: Get Printify Premium Around 12–15 Orders/Month: A 20% discount saves roughly $2.20–$4.00 per hoodie or tee, quickly covering the ~$29/mo subscription cost. #EcommerceSeller #Profit…",
+        "link": "https://chichochoi.github.io/marginkit/tools/printify-etsy-pod-profit-calculator/",
+        "imageUrl": "https://chichochoi.github.io/marginkit/pins/printify-etsy-pod-profit-calculator.svg"
+      },
+      "reddit": {
+        "subreddits": [
+          "r/EtsySellers",
+          "r/Etsy"
+        ],
+        "title": "2026 US Math Breakdown: Printify + Etsy POD Calculator (Exact Order of Operations + Sample Scenario)",
+        "bodyMarkdown": "Put together a clean 2026 breakdown for anyone modeling **Printify + Etsy POD Calculator** unit economics (Etsy Item Price: $28, Shipping Charged to Buyer: $4.75):\n\n### 1. Baseline Numbers\n- **Summary:** Net Profit / Order: $12.94 | Net Margin: 39.51% | Printify Fulfillment Cost: $16.25\n- **Verdict:** Healthy POD unit margin — Net profit is $12.94 per unit (39.5% margin).\n\n| Component | Amount | Share |\n| :--- | ---: | ---: |\n| Net Profit | $12.94 | 39.51% |\n| Etsy Fees | $3.56 | 10.87% |\n| Printify Blank + Shipping | $16.25 | 49.62% |\n\n### 2. Order of Operations\n1. Gross Buyer Checkout = Etsy Item Price + Shipping Charged\n2. Effective Printify Product Cost = Base Cost × 0.80 (if Printify Premium active)\n3. Etsy Fees = $0.20 + (Gross × 6.5%) + (Gross × 3.0% + $0.25) + (Gross × 15% if Offsite Ads)\n4. Net POD Profit = Gross - Etsy Fees - Effective Printify Cost - Printify Shipping\n\n### 3. Practical Margin Takeaways\n- **Get Printify Premium Around 12–15 Orders/Month:** A 20% discount saves roughly $2.20–$4.00 per hoodie or tee, quickly covering the ~$29/mo subscription cost.\n- **Avoid Price Wars on Basic Tees:** Selling a Print-on-Demand shirt at $19.99 with free shipping leaves virtually $0 after Printify shipping and Etsy fees.\n- **Offer Multi-Item Cart Discounts:** Printify reduces shipping dramatically on additional items in the same order, boosting net profit per cart.\n\n*(If you want to plug in your own SKU/retainer numbers in the browser, I put the free interactive version here: https://chichochoi.github.io/marginkit/tools/printify-etsy-pod-profit-calculator/)*"
+      }
+    },
     {
       "slug": "gumroad-lemonsqueezy-fee-comparison",
       "shortTitle": "Gumroad vs Lemon Squeezy Fees",

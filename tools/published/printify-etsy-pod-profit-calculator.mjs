@@ -6,7 +6,7 @@ export const meta = {
   metaDescription: "Calculate real Print-on-Demand profit margins selling Printify products on Etsy, including Printify Premium 20% discount, shipping, and Etsy fees.",
   heroSubtitle: "Test retail pricing on tees, hoodies, and mugs after Printify production costs and Etsy's combined fee stack.",
   badge: "US Print-on-Demand",
-  updatedAt: "2026-11-25",
+  updatedAt: "2026-11-29",
   queuedOrder: 4,
   inputs: [
     { id: "salePrice", label: "Etsy Item Price", type: "number", defaultValue: 28, min: 0, step: 0.01, prefix: "$" },
