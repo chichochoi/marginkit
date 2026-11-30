@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-29T21:21:30.392Z",
+  "updatedAt": "2026-11-30T01:17:31.319Z",
   "publishedCount": 12,
-  "stagedCount": 5,
+  "stagedCount": 7,
   "published": [
     {
       "slug": "amazon-fba-margin-roas-calculator",
@@ -84,6 +84,12 @@
       "queuedOrder": 9
     },
     {
+      "slug": "california-ab5-1099-vs-w2-cost-calculator",
+      "shortTitle": "California 1099 vs W-2 Tax",
+      "category": "tax",
+      "queuedOrder": 11
+    },
+    {
       "slug": "llc-vs-s-corp-tax-savings-calculator",
       "shortTitle": "LLC vs S-Corp Tax Savings",
       "category": "tax",
@@ -100,6 +106,12 @@
       "shortTitle": "SaaS MRR, Churn & LTV Calculator",
       "category": "payments",
       "queuedOrder": 6
+    },
+    {
+      "slug": "stripe-ach-vs-card-b2b-invoice-calculator",
+      "shortTitle": "Stripe ACH vs Card Fees",
+      "category": "payments",
+      "queuedOrder": 10
     },
     {
       "slug": "youtube-rpm-sponsorship-rate-calculator",
