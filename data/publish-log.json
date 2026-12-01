@@ -1,5 +1,5 @@
 {
-  "lastPublishedDate": "2026-11-29",
+  "lastPublishedDate": "2026-12-01",
   "history": [
     {
       "date": "2026-11-25",
@@ -20,6 +20,11 @@
       "date": "2026-11-29",
       "slug": "printify-etsy-pod-profit-calculator",
       "title": "Printify + Etsy POD Calculator"
+    },
+    {
+      "date": "2026-12-01",
+      "slug": "youtube-rpm-sponsorship-rate-calculator",
+      "title": "YouTube RPM & Sponsor Calculator"
     }
   ]
 }

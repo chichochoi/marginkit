@@ -6,7 +6,7 @@ export const meta = {
   metaDescription: "Estimate monthly and annual US YouTube earnings by combining long-form RPM, Shorts RPM, and brand integration sponsorship CPM pricing.",
   heroSubtitle: "Project combined YouTube Partner Program ad revenue and brand integration fees across US audiences.",
   badge: "US Creator Revenue",
-  updatedAt: "2026-11-25",
+  updatedAt: "2026-12-01",
   queuedOrder: 5,
   inputs: [
     { id: "longViews", label: "Monthly Long-Form Views", type: "number", defaultValue: 150000, min: 0, step: 5000 },

@@ -1,9 +1,38 @@
 {
-  "updatedAt": "2026-11-30T01:17:31.301Z",
+  "updatedAt": "2026-12-01T03:57:13.681Z",
   "rssFeedUrl": "https://chichochoi.github.io/marginkit/rss.xml",
   "promoKitUrl": "https://chichochoi.github.io/marginkit/promo-kit/",
-  "count": 12,
+  "count": 13,
   "items": [
+    {
+      "slug": "youtube-rpm-sponsorship-rate-calculator",
+      "shortTitle": "YouTube RPM & Sponsor Calculator",
+      "title": "YouTube AdSense RPM & Sponsorship Rate Calculator (2026)",
+      "category": "creator",
+      "updatedAt": "2026-12-01",
+      "url": "https://chichochoi.github.io/marginkit/tools/youtube-rpm-sponsorship-rate-calculator/",
+      "ogImageUrl": "https://chichochoi.github.io/marginkit/og/youtube-rpm-sponsorship-rate-calculator.svg",
+      "pinImageUrl": "https://chichochoi.github.io/marginkit/pins/youtube-rpm-sponsorship-rate-calculator.svg",
+      "sampleInputs": "Monthly Long-Form Views: 150,000, Long-Form RPM (per 1k views): $6.5",
+      "kpiSummary": "Monthly Creator Revenue: $3,207.00 | Annualized Revenue: $38,484.00 | Monthly AdSense Payout: $1,007.00",
+      "rssSummary": "Most operators underestimate hidden fee stacking on YouTube RPM & Sponsor. Baseline (Monthly Long-Form Views: 150,000, Long-Form RPM (per 1k views): $6.5) → Monthly Creator Revenue: $3,207.00 |… Tip: Price Sponsors on Average 30-Day Views, Not Subscribers: US media buyers value reliable 30-day delivery; base quotes on your medi…",
+      "threadsBluesky": "Most operators underestimate hidden fee stacking on YouTube RPM & Sponsor. Baseline (Monthly Long-Form Views: 150,000, Long-Form RPM (per 1k views): $6.5) → Monthly Creator Revenue: $3,207.00 |…\n\nFree 2026 interactive breakdown: https://chichochoi.github.io/marginkit/tools/youtube-rpm-sponsorship-rate-calculator/\n#CreatorEconomy #NewsletterGrowth",
+      "pinterest": {
+        "board": "Creator Economy & Paid Newsletter Revenue",
+        "title": "YouTube RPM & Sponsor Calculator (2026 US Fee & Profit Cheat Sheet)",
+        "description": "Estimate monthly and annual US YouTube earnings by combining long-form RPM, Shorts RPM, and brand integration sponsorship CPM pricing. Baseline (Monthly Long-Form Views: 150,000, Long-Form RPM (per 1k views): $6.5) → Monthly Creator Revenue: $3,207.00 | Annualized Revenue: $38,484.00 | Monthly AdSense Payout: $1,007.00. Pro tip: Price Sponsors on Average 30-Day Views, Not Subscribers: US media buyers value reliable 30-day delivery; base quotes on your median recent 10 videos excluding…",
+        "link": "https://chichochoi.github.io/marginkit/tools/youtube-rpm-sponsorship-rate-calculator/",
+        "imageUrl": "https://chichochoi.github.io/marginkit/pins/youtube-rpm-sponsorship-rate-calculator.svg"
+      },
+      "reddit": {
+        "subreddits": [
+          "r/PartneredYoutube",
+          "r/NewTubers"
+        ],
+        "title": "2026 US Math Breakdown: YouTube RPM & Sponsor Calculator (Exact Order of Operations + Sample Scenario)",
+        "bodyMarkdown": "Put together a clean 2026 breakdown for anyone modeling **YouTube RPM & Sponsor Calculator** unit economics (Monthly Long-Form Views: 150,000, Long-Form RPM (per 1k views): $6.5):\n\n### 1. Baseline Numbers\n- **Summary:** Monthly Creator Revenue: $3,207.00 | Annualized Revenue: $38,484.00 | Monthly AdSense Payout: $1,007.00\n- **Verdict:** Estimated $3207/mo (69% from sponsors) — Quote around $1100 per 60-second mid-roll integration at $22 CPM.\n\n| Component | Amount | Share |\n| :--- | ---: | ---: |\n| Long-Form AdSense | $975.00 | 30.4% |\n| Brand Sponsorships | $2,200.00 | 68.6% |\n| Shorts AdSense | $32.00 | 1.0% |\n\n### 2. Order of Operations\n1. AdSense Monthly = (Long Views / 1,000 × Long RPM) + (Shorts Views / 1,000 × Shorts RPM)\n2. Single Integration Quote = (Expected 30-Day Views / 1,000) × Sponsor CPM\n3. Total Monthly Revenue = AdSense Monthly + (Sponsored Integrations × Single Integration Quote)\n\n### 3. Practical Margin Takeaways\n- **Price Sponsors on Average 30-Day Views, Not Subscribers:** US media buyers value reliable 30-day delivery; base quotes on your median recent 10 videos excluding viral outliers.\n- **Charge Extra for Usage Rights & Whitelisting:** Add 25%–50% onto base integration CPM when brands request paid ad whitelisting or raw footage licensing.\n- **Use 8+ Minute Videos for Mid-Roll Placement:** Crossing 8 minutes unlocks mid-roll ad breaks, often lifting long-form RPM by 40%–70% without hurting retention if paced cleanly.\n\n*(If you want to plug in your own SKU/retainer numbers in the browser, I put the free interactive version here: https://chichochoi.github.io/marginkit/tools/youtube-rpm-sponsorship-rate-calculator/)*"
+      }
+    },
     {
       "slug": "printify-etsy-pod-profit-calculator",
       "shortTitle": "Printify + Etsy POD Calculator",
