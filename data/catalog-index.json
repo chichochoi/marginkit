@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-01T03:57:13.686Z",
+  "updatedAt": "2026-12-01T06:16:48.653Z",
   "publishedCount": 13,
-  "stagedCount": 6,
+  "stagedCount": 7,
   "published": [
     {
       "slug": "amazon-fba-margin-roas-calculator",
@@ -118,6 +118,12 @@
       "shortTitle": "Stripe ACH vs Card Fees",
       "category": "payments",
       "queuedOrder": 10
+    },
+    {
+      "slug": "texas-no-income-tax-freelancer-calculator",
+      "shortTitle": "Texas 1099 Freelancer Tax",
+      "category": "tax",
+      "queuedOrder": 12
     }
   ]
 }
