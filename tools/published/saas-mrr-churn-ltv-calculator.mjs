@@ -6,7 +6,7 @@ export const meta = {
   metaDescription: "Calculate SaaS customer lifetime value (LTV), LTV:CAC ratio, CAC payback months, and net contribution after gross margin and Stripe Billing fees.",
   heroSubtitle: "Validate micro-SaaS subscription pricing, churn thresholds, and acquisition payback windows.",
   badge: "SaaS Unit Economics",
-  updatedAt: "2026-11-25",
+  updatedAt: "2026-12-02",
   queuedOrder: 6,
   inputs: [
     { id: "arpa", label: "Average Revenue Per Account (Monthly)", type: "number", defaultValue: 49, min: 1, step: 1, prefix: "$" },

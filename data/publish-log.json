@@ -1,5 +1,5 @@
 {
-  "lastPublishedDate": "2026-12-01",
+  "lastPublishedDate": "2026-12-02",
   "history": [
     {
       "date": "2026-11-25",
@@ -25,6 +25,11 @@
       "date": "2026-12-01",
       "slug": "youtube-rpm-sponsorship-rate-calculator",
       "title": "YouTube RPM & Sponsor Calculator"
+    },
+    {
+      "date": "2026-12-02",
+      "slug": "saas-mrr-churn-ltv-calculator",
+      "title": "SaaS MRR, Churn & LTV Calculator"
     }
   ]
 }

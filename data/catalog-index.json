@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-01T06:16:48.653Z",
-  "publishedCount": 13,
-  "stagedCount": 7,
+  "updatedAt": "2026-12-02T11:52:44.963Z",
+  "publishedCount": 14,
+  "stagedCount": 6,
   "published": [
     {
       "slug": "amazon-fba-margin-roas-calculator",
@@ -38,6 +38,12 @@
       "shortTitle": "Printify + Etsy POD Calculator",
       "category": "ecommerce",
       "updatedAt": "2026-11-29"
+    },
+    {
+      "slug": "saas-mrr-churn-ltv-calculator",
+      "shortTitle": "SaaS MRR, Churn & LTV Calculator",
+      "category": "payments",
+      "updatedAt": "2026-12-02"
     },
     {
       "slug": "shopify-fee-margin-calculator",
@@ -106,12 +112,6 @@
       "shortTitle": "Poshmark vs Mercari vs Depop Fees",
       "category": "ecommerce",
       "queuedOrder": 8
-    },
-    {
-      "slug": "saas-mrr-churn-ltv-calculator",
-      "shortTitle": "SaaS MRR, Churn & LTV Calculator",
-      "category": "payments",
-      "queuedOrder": 6
     },
     {
       "slug": "stripe-ach-vs-card-b2b-invoice-calculator",

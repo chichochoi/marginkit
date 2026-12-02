@@ -1,9 +1,38 @@
 {
-  "updatedAt": "2026-12-01T06:16:48.635Z",
+  "updatedAt": "2026-12-02T11:52:44.960Z",
   "rssFeedUrl": "https://chichochoi.github.io/marginkit/rss.xml",
   "promoKitUrl": "https://chichochoi.github.io/marginkit/promo-kit/",
-  "count": 13,
+  "count": 14,
   "items": [
+    {
+      "slug": "saas-mrr-churn-ltv-calculator",
+      "shortTitle": "SaaS MRR, Churn & LTV Calculator",
+      "title": "SaaS MRR, Churn, LTV & CAC Payback Calculator (2026)",
+      "category": "payments",
+      "updatedAt": "2026-12-02",
+      "url": "https://chichochoi.github.io/marginkit/tools/saas-mrr-churn-ltv-calculator/",
+      "ogImageUrl": "https://chichochoi.github.io/marginkit/og/saas-mrr-churn-ltv-calculator.svg",
+      "pinImageUrl": "https://chichochoi.github.io/marginkit/pins/saas-mrr-churn-ltv-calculator.svg",
+      "sampleInputs": "Average Revenue Per Account (Monthly): $49, Active Paying Subscribers: 120",
+      "kpiSummary": "Net Customer LTV: $888.53 | Current MRR: $5,880.00 | LTV : CAC Ratio: 4.94",
+      "rssSummary": "Most operators underestimate hidden fee stacking on SaaS MRR, Churn & LTV. Baseline (Average Revenue Per Account (Monthly): $49, Active Paying Subscribers: 120) → Net Customer LTV: $888.53 | Cur… Tip: Reduce Monthly Churn Before Buying More Traffic: Cutting monthly churn from 6% to 3% doubles customer lifetime value instantly wi…",
+      "threadsBluesky": "Most operators underestimate hidden fee stacking on SaaS MRR, Churn & LTV. Baseline (Average Revenue Per Account (Monthly): $49, Active Paying Subscribers: 120) → Net Customer LTV: $888.53 | Cur…\n\nFree 2026 interactive breakdown: https://chichochoi.github.io/marginkit/tools/saas-mrr-churn-ltv-calculator/\n#SaaSFounders #Stripe",
+      "pinterest": {
+        "board": "Payment Processing & SaaS Unit Economics",
+        "title": "SaaS MRR, Churn & LTV Calculator (2026 US Fee & Profit Cheat Sheet)",
+        "description": "Calculate SaaS customer lifetime value (LTV), LTV:CAC ratio, CAC payback months, and net contribution after gross margin and Stripe Billing fees. Baseline (Average Revenue Per Account (Monthly): $49, Active Paying Subscribers: 120) → Net Customer LTV: $888.53 | Current MRR: $5,880.00 | LTV : CAC Ratio: 4.94. Pro tip: Reduce Monthly Churn Before Buying More Traffic: Cutting monthly churn from 6% to 3% doubles customer lifetime value instantly without spending an extra dollar on ads. #S…",
+        "link": "https://chichochoi.github.io/marginkit/tools/saas-mrr-churn-ltv-calculator/",
+        "imageUrl": "https://chichochoi.github.io/marginkit/pins/saas-mrr-churn-ltv-calculator.svg"
+      },
+      "reddit": {
+        "subreddits": [
+          "r/SaaS",
+          "r/Entrepreneur"
+        ],
+        "title": "2026 US Math Breakdown: SaaS MRR, Churn & LTV Calculator (Exact Order of Operations + Sample Scenario)",
+        "bodyMarkdown": "Put together a clean 2026 breakdown for anyone modeling **SaaS MRR, Churn & LTV Calculator** unit economics (Average Revenue Per Account (Monthly): $49, Active Paying Subscribers: 120):\n\n### 1. Baseline Numbers\n- **Summary:** Net Customer LTV: $888.53 | Current MRR: $5,880.00 | LTV : CAC Ratio: 4.94\n- **Verdict:** Strong SaaS unit economics (4.9x LTV:CAC) — Annual Run Rate is $70,560 with 4.5-month CAC payback.\n\n| Component | Amount | Share |\n| :--- | ---: | ---: |\n| Net Lifetime Gross Profit | $888.53 | 81.6% |\n| Hosting & API COGS (Lifetime) | $163.33 | 15.0% |\n| Billing & Card Fees (Lifetime) | $37.02 | 3.4% |\n\n### 2. Order of Operations\n1. Current MRR = ARPA × Active Subscribers; Annualized Run Rate (ARR) = MRR × 12\n2. Net Contribution Margin % = Gross Margin % - Billing & Card Fee %\n3. Contribution-Adjusted LTV = (ARPA × Net Contribution Margin %) / Monthly Churn Rate\n4. CAC Payback Months = CAC / (ARPA × Net Contribution Margin %)\n\n### 3. Practical Margin Takeaways\n- **Reduce Monthly Churn Before Buying More Traffic:** Cutting monthly churn from 6% to 3% doubles customer lifetime value instantly without spending an extra dollar on ads.\n- **Subtract AI Inference & Processing From Gross Margin:** AI-powered SaaS products with heavy token or GPU API costs should model 65–75% gross margin rather than legacy 90% software assumptions.\n- **Offer Annual Plans With 2 Months Free:** Collecting 10 months upfront collapses CAC payback to day zero and eliminates recurring card failure churn.\n\n*(If you want to plug in your own SKU/retainer numbers in the browser, I put the free interactive version here: https://chichochoi.github.io/marginkit/tools/saas-mrr-churn-ltv-calculator/)*"
+      }
+    },
     {
       "slug": "youtube-rpm-sponsorship-rate-calculator",
       "shortTitle": "YouTube RPM & Sponsor Calculator",
