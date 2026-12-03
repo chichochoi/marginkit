@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-02T11:52:44.963Z",
+  "updatedAt": "2026-12-03T06:18:04.649Z",
   "publishedCount": 14,
-  "stagedCount": 6,
+  "stagedCount": 7,
   "published": [
     {
       "slug": "amazon-fba-margin-roas-calculator",
@@ -106,6 +106,12 @@
       "shortTitle": "LLC vs S-Corp Tax Savings",
       "category": "tax",
       "queuedOrder": 7
+    },
+    {
+      "slug": "new-york-nyc-freelancer-tax-calculator",
+      "shortTitle": "NY & NYC 1099 Tax Calculator",
+      "category": "tax",
+      "queuedOrder": 13
     },
     {
       "slug": "poshmark-mercari-depop-fee-calculator",
