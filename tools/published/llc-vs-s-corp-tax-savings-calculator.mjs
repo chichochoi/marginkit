@@ -6,7 +6,7 @@ export const meta = {
   metaDescription: "Compare Sole Proprietor / Single-Member LLC self-employment taxes against S-Corp W-2 salary + distributions after payroll and CPA compliance costs.",
   heroSubtitle: "Find the exact business profit threshold where electing S-Corp taxation saves more than payroll and accounting overhead.",
   badge: "US Small Business Tax",
-  updatedAt: "2026-11-25",
+  updatedAt: "2026-12-03",
   queuedOrder: 7,
   inputs: [
     { id: "netProfit", label: "Annual Business Net Profit", type: "number", defaultValue: 120000, min: 0, step: 2500, prefix: "$" },

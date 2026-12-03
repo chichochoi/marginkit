@@ -1,5 +1,5 @@
 {
-  "lastPublishedDate": "2026-12-02",
+  "lastPublishedDate": "2026-12-03",
   "history": [
     {
       "date": "2026-11-25",
@@ -30,6 +30,11 @@
       "date": "2026-12-02",
       "slug": "saas-mrr-churn-ltv-calculator",
       "title": "SaaS MRR, Churn & LTV Calculator"
+    },
+    {
+      "date": "2026-12-03",
+      "slug": "llc-vs-s-corp-tax-savings-calculator",
+      "title": "LLC vs S-Corp Tax Savings"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-03T06:18:04.649Z",
-  "publishedCount": 14,
-  "stagedCount": 7,
+  "updatedAt": "2026-12-03T15:56:22.382Z",
+  "publishedCount": 15,
+  "stagedCount": 6,
   "published": [
     {
       "slug": "amazon-fba-margin-roas-calculator",
@@ -32,6 +32,12 @@
       "shortTitle": "Gumroad vs Lemon Squeezy Fees",
       "category": "creator",
       "updatedAt": "2026-11-28"
+    },
+    {
+      "slug": "llc-vs-s-corp-tax-savings-calculator",
+      "shortTitle": "LLC vs S-Corp Tax Savings",
+      "category": "tax",
+      "updatedAt": "2026-12-03"
     },
     {
       "slug": "printify-etsy-pod-profit-calculator",
@@ -100,12 +106,6 @@
       "shortTitle": "California 1099 vs W-2 Tax",
       "category": "tax",
       "queuedOrder": 11
-    },
-    {
-      "slug": "llc-vs-s-corp-tax-savings-calculator",
-      "shortTitle": "LLC vs S-Corp Tax Savings",
-      "category": "tax",
-      "queuedOrder": 7
     },
     {
       "slug": "new-york-nyc-freelancer-tax-calculator",

@@ -1,9 +1,39 @@
 {
-  "updatedAt": "2026-12-03T06:18:04.613Z",
+  "updatedAt": "2026-12-03T15:56:22.376Z",
   "rssFeedUrl": "https://chichochoi.github.io/marginkit/rss.xml",
   "promoKitUrl": "https://chichochoi.github.io/marginkit/promo-kit/",
-  "count": 14,
+  "count": 15,
   "items": [
+    {
+      "slug": "llc-vs-s-corp-tax-savings-calculator",
+      "shortTitle": "LLC vs S-Corp Tax Savings",
+      "title": "US LLC vs. S-Corp Tax Election Savings Calculator (2026)",
+      "category": "tax",
+      "updatedAt": "2026-12-03",
+      "url": "https://chichochoi.github.io/marginkit/tools/llc-vs-s-corp-tax-savings-calculator/",
+      "ogImageUrl": "https://chichochoi.github.io/marginkit/og/llc-vs-s-corp-tax-savings-calculator.svg",
+      "pinImageUrl": "https://chichochoi.github.io/marginkit/pins/llc-vs-s-corp-tax-savings-calculator.svg",
+      "sampleInputs": "Annual Business Net Profit: $120,000, Reasonable S-Corp W-2 Salary: $60,000",
+      "kpiSummary": "Net Annual S-Corp Savings: $4,975.46 | LLC Schedule C SE Tax: $16,955.46 | S-Corp W-2 FICA Tax: $9,180.00",
+      "rssSummary": "Most operators underestimate hidden fee stacking on LLC vs S-Corp Tax Savings. Baseline (Annual Business Net Profit: $120,000, Reasonable S-Corp W-2 Salary: $60,000) → Net Annual S-Corp Savings:… Tip: Wait Until Net Profit Consistently Clears $80k: Below $75k–$80k in net profit, S-Corp payroll software, Form 1120-S CPA prep, and…",
+      "threadsBluesky": "Most operators underestimate hidden fee stacking on LLC vs S-Corp Tax Savings. Baseline (Annual Business Net Profit: $120,000, Reasonable S-Corp W-2 Salary: $60,000) → Net Annual S-Corp Savings:…\n\nFree 2026 interactive breakdown: https://chichochoi.github.io/marginkit/tools/llc-vs-s-corp-tax-savings-calculator/\n#1099Tax #SmallBusinessTax",
+      "pinterest": {
+        "board": "US 1099 & Small Business Tax Planning",
+        "title": "LLC vs S-Corp Tax Savings (2026 US Fee & Profit Cheat Sheet)",
+        "description": "Compare Sole Proprietor / Single-Member LLC self-employment taxes against S-Corp W-2 salary + distributions after payroll and CPA compliance costs. Baseline (Annual Business Net Profit: $120,000, Reasonable S-Corp W-2 Salary: $60,000) → Net Annual S-Corp Savings: $4,975.46 | LLC Schedule C SE Tax: $16,955.46 | S-Corp W-2 FICA Tax: $9,180.00. Pro tip: Wait Until Net Profit Consistently Clears $80k: Below $75k–$80k in net profit, S-Corp payroll software, Form 1120-S CPA prep, and state…",
+        "link": "https://chichochoi.github.io/marginkit/tools/llc-vs-s-corp-tax-savings-calculator/",
+        "imageUrl": "https://chichochoi.github.io/marginkit/pins/llc-vs-s-corp-tax-savings-calculator.svg"
+      },
+      "reddit": {
+        "subreddits": [
+          "r/smallbusiness",
+          "r/tax",
+          "r/freelance"
+        ],
+        "title": "2026 US Math Breakdown: LLC vs S-Corp Tax Savings (Exact Order of Operations + Sample Scenario)",
+        "bodyMarkdown": "Put together a clean 2026 breakdown for anyone modeling **LLC vs S-Corp Tax Savings** unit economics (Annual Business Net Profit: $120,000, Reasonable S-Corp W-2 Salary: $60,000):\n\n### 1. Baseline Numbers\n- **Summary:** Net Annual S-Corp Savings: $4,975.46 | LLC Schedule C SE Tax: $16,955.46 | S-Corp W-2 FICA Tax: $9,180.00\n- **Verdict:** S-Corp saves $4975/year net — Gross FICA reduction of $7775 outweighs $2800 in compliance costs.\n\n| Component | Amount | Share |\n| :--- | ---: | ---: |\n| Net Tax Savings Kept | $4,975.46 | 29.34% |\n| S-Corp W-2 FICA Tax | $9,180.00 | 54.14% |\n| Payroll, CPA & Entity Overhead | $2,800.00 | 16.51% |\n\n### 2. Order of Operations\n1. Sole Prop / LLC SE Tax = 12.4% Social Security (on 92.35% profit up to $176,100 cap) + 2.9% Medicare\n2. S-Corp Payroll Tax = 12.4% Social Security (on W-2 salary up to $176,100) + 2.9% Medicare (distributions avoid FICA)\n3. Net Annual Savings = (LLC SE Tax - S-Corp Payroll Tax) - Extra Payroll/CPA Overhead - Extra State Entity Tax\n\n### 3. Practical Margin Takeaways\n- **Wait Until Net Profit Consistently Clears $80k:** Below $75k–$80k in net profit, S-Corp payroll software, Form 1120-S CPA prep, and state minimum fees often exceed FICA savings.\n- **Set a Defensible IRS Reasonable Salary:** Paying yourself $15k on $150k profit invites IRS reclassification audits. Document comparable industry W-2 wage data.\n- **Factor State-Specific S-Corp Taxes:** California charges 1.5% ($800 minimum) on S-Corp net income, and NYC does not recognize federal S-Corp status—enter your local state rate above.\n\n*(If you want to plug in your own SKU/retainer numbers in the browser, I put the free interactive version here: https://chichochoi.github.io/marginkit/tools/llc-vs-s-corp-tax-savings-calculator/)*"
+      }
+    },
     {
       "slug": "saas-mrr-churn-ltv-calculator",
       "shortTitle": "SaaS MRR, Churn & LTV Calculator",
