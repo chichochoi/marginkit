@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-03T15:56:22.382Z",
+  "updatedAt": "2026-12-04T12:07:00.007Z",
   "publishedCount": 15,
-  "stagedCount": 6,
+  "stagedCount": 7,
   "published": [
     {
       "slug": "amazon-fba-margin-roas-calculator",
@@ -118,6 +118,12 @@
       "shortTitle": "Poshmark vs Mercari vs Depop Fees",
       "category": "ecommerce",
       "queuedOrder": 8
+    },
+    {
+      "slug": "shopify-chargeback-win-rate-roi-calculator",
+      "shortTitle": "Shopify & Stripe Chargeback ROI",
+      "category": "payments",
+      "queuedOrder": 14
     },
     {
       "slug": "stripe-ach-vs-card-b2b-invoice-calculator",
