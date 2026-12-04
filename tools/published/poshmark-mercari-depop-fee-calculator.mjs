@@ -6,7 +6,7 @@ export const meta = {
   metaDescription: "Compare 2026 Poshmark, Mercari, and Depop US seller fees, payment processing, shipping deductions, and net profit side by side for resellers.",
   heroSubtitle: "Compare 2026 US marketplace commissions, processing fees, and net payout across Poshmark, Mercari, and Depop.",
   badge: "2026 US Rates",
-  updatedAt: "2026-11-26",
+  updatedAt: "2026-12-04",
   queuedOrder: 8,
   inputs: [
     {

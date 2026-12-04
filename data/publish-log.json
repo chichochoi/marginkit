@@ -1,5 +1,5 @@
 {
-  "lastPublishedDate": "2026-12-03",
+  "lastPublishedDate": "2026-12-04",
   "history": [
     {
       "date": "2026-11-25",
@@ -35,6 +35,11 @@
       "date": "2026-12-03",
       "slug": "llc-vs-s-corp-tax-savings-calculator",
       "title": "LLC vs S-Corp Tax Savings"
+    },
+    {
+      "date": "2026-12-04",
+      "slug": "poshmark-mercari-depop-fee-calculator",
+      "title": "Poshmark vs Mercari vs Depop Fees"
     }
   ]
 }

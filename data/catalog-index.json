@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-04T12:07:00.007Z",
-  "publishedCount": 15,
-  "stagedCount": 7,
+  "updatedAt": "2026-12-04T21:31:01.085Z",
+  "publishedCount": 16,
+  "stagedCount": 6,
   "published": [
     {
       "slug": "amazon-fba-margin-roas-calculator",
@@ -38,6 +38,12 @@
       "shortTitle": "LLC vs S-Corp Tax Savings",
       "category": "tax",
       "updatedAt": "2026-12-03"
+    },
+    {
+      "slug": "poshmark-mercari-depop-fee-calculator",
+      "shortTitle": "Poshmark vs Mercari vs Depop Fees",
+      "category": "ecommerce",
+      "updatedAt": "2026-12-04"
     },
     {
       "slug": "printify-etsy-pod-profit-calculator",
@@ -112,12 +118,6 @@
       "shortTitle": "NY & NYC 1099 Tax Calculator",
       "category": "tax",
       "queuedOrder": 13
-    },
-    {
-      "slug": "poshmark-mercari-depop-fee-calculator",
-      "shortTitle": "Poshmark vs Mercari vs Depop Fees",
-      "category": "ecommerce",
-      "queuedOrder": 8
     },
     {
       "slug": "shopify-chargeback-win-rate-roi-calculator",

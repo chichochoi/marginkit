@@ -1,9 +1,38 @@
 {
-  "updatedAt": "2026-12-04T12:06:59.987Z",
+  "updatedAt": "2026-12-04T21:31:01.080Z",
   "rssFeedUrl": "https://chichochoi.github.io/marginkit/rss.xml",
   "promoKitUrl": "https://chichochoi.github.io/marginkit/promo-kit/",
-  "count": 15,
+  "count": 16,
   "items": [
+    {
+      "slug": "poshmark-mercari-depop-fee-calculator",
+      "shortTitle": "Poshmark vs Mercari vs Depop Fees",
+      "title": "Poshmark vs. Mercari vs. Depop Seller Fee Calculator",
+      "category": "ecommerce",
+      "updatedAt": "2026-12-04",
+      "url": "https://chichochoi.github.io/marginkit/tools/poshmark-mercari-depop-fee-calculator/",
+      "ogImageUrl": "https://chichochoi.github.io/marginkit/og/poshmark-mercari-depop-fee-calculator.svg",
+      "pinImageUrl": "https://chichochoi.github.io/marginkit/pins/poshmark-mercari-depop-fee-calculator.svg",
+      "sampleInputs": "Detailed Breakdown Platform: Poshmark (20% or $2.95), Item Sale Price: $45",
+      "kpiSummary": "Poshmark Net Profit: $22.00 | Mercari Net Profit: $25.85 | Depop US Net Profit: $28.85",
+      "rssSummary": "Most operators underestimate hidden fee stacking on Poshmark vs Mercari vs Depop Fees. Baseline (Detailed Breakdown Platform: Poshmark (20% or $2.95), Item Sale Price: $45) → Poshmark Net Profit… Tip: Avoid Poshmark for items under $15: Poshmark's $2.95 minimum equals 24.6% on a $12 sale and 29.5% on a $10 sale; bundle low-ticke…",
+      "threadsBluesky": "Most operators underestimate hidden fee stacking on Poshmark vs Mercari vs Depop Fees. Baseline (Detailed Breakdown Platform: Poshmark (20% or $2.95), Item Sale Price: $45) → Poshmark Net Profit…\n\nFree 2026 interactive breakdown: https://chichochoi.github.io/marginkit/tools/poshmark-mercari-depop-fee-calculator/\n#EcommerceSeller #ProfitMargins",
+      "pinterest": {
+        "board": "Etsy, Amazon & E-Commerce Seller Margins",
+        "title": "Poshmark vs Mercari vs Depop Fees (2026 US Fee & Profit Cheat Sheet)",
+        "description": "Compare 2026 Poshmark, Mercari, and Depop US seller fees, payment processing, shipping deductions, and net profit side by side for resellers. Baseline (Detailed Breakdown Platform: Poshmark (20% or $2.95), Item Sale Price: $45) → Poshmark Net Profit: $22.00 | Mercari Net Profit: $25.85 | Depop US Net Profit: $28.85. Pro tip: Avoid Poshmark for items under $15: Poshmark's $2.95 minimum equals 24.6% on a $12 sale and 29.5% on a $10 sale; bundle low-ticket pieces or cross-list them to Me…",
+        "link": "https://chichochoi.github.io/marginkit/tools/poshmark-mercari-depop-fee-calculator/",
+        "imageUrl": "https://chichochoi.github.io/marginkit/pins/poshmark-mercari-depop-fee-calculator.svg"
+      },
+      "reddit": {
+        "subreddits": [
+          "r/ecommerce",
+          "r/smallbusiness"
+        ],
+        "title": "2026 US Math Breakdown: Poshmark vs Mercari vs Depop Fees (Exact Order of Operations + Sample Scenario)",
+        "bodyMarkdown": "Put together a clean 2026 breakdown for anyone modeling **Poshmark vs Mercari vs Depop Fees** unit economics (Detailed Breakdown Platform: Poshmark (20% or $2.95), Item Sale Price: $45):\n\n### 1. Baseline Numbers\n- **Summary:** Poshmark Net Profit: $22.00 | Mercari Net Profit: $25.85 | Depop US Net Profit: $28.85\n- **Verdict:** Strong margin on Poshmark (48.9%) — Depop US yields $6.85 more net profit ($28.85) on this sale.\n\n| Component | Amount | Share |\n| :--- | ---: | ---: |\n| Net Profit | $22.00 | 48.89% |\n| Commission / Boost | $9.00 | 20.0% |\n| Payment Processing | $0.00 | 0.0% |\n| COGS & Seller Shipping | $14.00 | 31.11% |\n\n### 2. Order of Operations\n1. Poshmark Fee = $2.95 flat if Item Price < $15, otherwise Item Price × 20% (buyer shipping excluded)\n2. Mercari Seller Fee = (Item Price + Buyer-Paid Shipping) × 10% ($0 separate processing fee)\n3. Depop US Processing = ((Item Price + Buyer-Paid Shipping) × 3.3%) + $0.45 (0% standard commission)\n4. Depop Boosted Fee (if enabled) = Item Price × 12% (2026 US rate) or 8% (legacy listings)\n5. Net Profit = Item Price − Platform Fees − Seller Shipping Subsidy − Item Cost\n\n### 3. Practical Margin Takeaways\n- **Avoid Poshmark for items under $15:** Poshmark's $2.95 minimum equals 24.6% on a $12 sale and 29.5% on a $10 sale; bundle low-ticket pieces or cross-list them to Mercari or Depop.\n- **Factor buyer-paid shipping into Mercari pricing:** Mercari charges its 10% seller fee on both item price and buyer-paid shipping, so heavier packages with $13+ labels quietly raise your effective commission.\n- **Reserve Depop Boosting for high-margin inventory:** At the 2026 US rate of 12% plus 3.3% + $0.45 processing, a boosted Depop sale approaches 16%+ in total fees—price up accordingly before toggling Boost.\n\n*(If you want to plug in your own SKU/retainer numbers in the browser, I put the free interactive version here: https://chichochoi.github.io/marginkit/tools/poshmark-mercari-depop-fee-calculator/)*"
+      }
+    },
     {
       "slug": "llc-vs-s-corp-tax-savings-calculator",
       "shortTitle": "LLC vs S-Corp Tax Savings",
