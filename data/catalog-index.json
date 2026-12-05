@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-04T21:31:01.085Z",
+  "updatedAt": "2026-12-05T06:16:37.785Z",
   "publishedCount": 16,
-  "stagedCount": 6,
+  "stagedCount": 7,
   "published": [
     {
       "slug": "amazon-fba-margin-roas-calculator",
@@ -106,6 +106,12 @@
       "shortTitle": "Airbnb & Vrbo Host Payout",
       "category": "ecommerce",
       "queuedOrder": 9
+    },
+    {
+      "slug": "amazon-kdp-royalty-print-cost-calculator",
+      "shortTitle": "Amazon KDP Royalty Calculator",
+      "category": "creator",
+      "queuedOrder": 15
     },
     {
       "slug": "california-ab5-1099-vs-w2-cost-calculator",
