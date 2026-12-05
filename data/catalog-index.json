@@ -1,8 +1,14 @@
 {
-  "updatedAt": "2026-12-05T06:16:37.785Z",
-  "publishedCount": 16,
-  "stagedCount": 7,
+  "updatedAt": "2026-12-05T21:20:20.771Z",
+  "publishedCount": 17,
+  "stagedCount": 6,
   "published": [
+    {
+      "slug": "airbnb-vrbo-host-net-payout-calculator",
+      "shortTitle": "Airbnb & Vrbo Host Payout",
+      "category": "ecommerce",
+      "updatedAt": "2026-12-05"
+    },
     {
       "slug": "amazon-fba-margin-roas-calculator",
       "shortTitle": "Amazon FBA Margin Calculator",
@@ -101,12 +107,6 @@
     }
   ],
   "staged": [
-    {
-      "slug": "airbnb-vrbo-host-net-payout-calculator",
-      "shortTitle": "Airbnb & Vrbo Host Payout",
-      "category": "ecommerce",
-      "queuedOrder": 9
-    },
     {
       "slug": "amazon-kdp-royalty-print-cost-calculator",
       "shortTitle": "Amazon KDP Royalty Calculator",

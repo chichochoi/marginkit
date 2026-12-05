@@ -8,7 +8,7 @@ export const meta = {
   heroSubtitle:
     "Model monthly short-term rental net payout, RevPAR, and operating margin across Airbnb and Vrbo 2026 US host fee schedules.",
   badge: "2026 US Rates",
-  updatedAt: "2026-11-27",
+  updatedAt: "2026-12-05",
   queuedOrder: 9,
   inputs: [
     {

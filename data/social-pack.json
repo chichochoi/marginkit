@@ -1,9 +1,38 @@
 {
-  "updatedAt": "2026-12-05T06:16:37.758Z",
+  "updatedAt": "2026-12-05T21:20:20.764Z",
   "rssFeedUrl": "https://chichochoi.github.io/marginkit/rss.xml",
   "promoKitUrl": "https://chichochoi.github.io/marginkit/promo-kit/",
-  "count": 16,
+  "count": 17,
   "items": [
+    {
+      "slug": "airbnb-vrbo-host-net-payout-calculator",
+      "shortTitle": "Airbnb & Vrbo Host Payout",
+      "title": "Airbnb vs. Vrbo Host Payout & Occupancy Margin Calculator",
+      "category": "ecommerce",
+      "updatedAt": "2026-12-05",
+      "url": "https://chichochoi.github.io/marginkit/tools/airbnb-vrbo-host-net-payout-calculator/",
+      "ogImageUrl": "https://chichochoi.github.io/marginkit/og/airbnb-vrbo-host-net-payout-calculator.svg",
+      "pinImageUrl": "https://chichochoi.github.io/marginkit/pins/airbnb-vrbo-host-net-payout-calculator.svg",
+      "sampleInputs": "Booking Channel & Fee Model: Airbnb Host-Only Fee (15.5% 2026 Standard), Average Nightly Rate: $220",
+      "kpiSummary": "Monthly Net Profit: $1,775.50 | Platform Host Payout: $4,394.00 | Net Operating Margin: 34.14%",
+      "rssSummary": "Most operators underestimate hidden fee stacking on Airbnb & Vrbo Host Payout. Baseline (Booking Channel & Fee Model: Airbnb Host-Only Fee (15.5% 2026 Standard), Average Nightly Rate: $220) → Mo… Tip: Gross up rates for 15.5% host-only fees: Moving from Airbnb's old 3% split fee to the 15.5% host-only fee reduces payouts by ~12.…",
+      "threadsBluesky": "Most operators underestimate hidden fee stacking on Airbnb & Vrbo Host Payout. Baseline (Booking Channel & Fee Model: Airbnb Host-Only Fee (15.5% 2026 Standard), Average Nightly Rate: $220) → Mo…\n\nFree 2026 interactive breakdown: https://chichochoi.github.io/marginkit/tools/airbnb-vrbo-host-net-payout-calculator/\n#EcommerceSeller #ProfitMargins",
+      "pinterest": {
+        "board": "Etsy, Amazon & E-Commerce Seller Margins",
+        "title": "Airbnb & Vrbo Host Payout (2026 US Fee & Profit Cheat Sheet)",
+        "description": "Compare 2026 Airbnb 15.5% host-only vs. 3% split fees and Vrbo 12% flat or 8% commissions, plus occupancy, turnover cleaning, and monthly STR profit. Baseline (Booking Channel & Fee Model: Airbnb Host-Only Fee (15.5% 2026 Standard), Average Nightly Rate: $220) → Monthly Net Profit: $1,775.50 | Platform Host Payout: $4,394.00 | Net Operating Margin: 34.14%. Pro tip: Gross up rates for 15.5% host-only fees: Moving from Airbnb's old 3% split fee to the 15.5% host-only fee reduces payouts…",
+        "link": "https://chichochoi.github.io/marginkit/tools/airbnb-vrbo-host-net-payout-calculator/",
+        "imageUrl": "https://chichochoi.github.io/marginkit/pins/airbnb-vrbo-host-net-payout-calculator.svg"
+      },
+      "reddit": {
+        "subreddits": [
+          "r/ecommerce",
+          "r/smallbusiness"
+        ],
+        "title": "2026 US Math Breakdown: Airbnb & Vrbo Host Payout (Exact Order of Operations + Sample Scenario)",
+        "bodyMarkdown": "Put together a clean 2026 breakdown for anyone modeling **Airbnb & Vrbo Host Payout** unit economics (Booking Channel & Fee Model: Airbnb Host-Only Fee (15.5% 2026 Standard), Average Nightly Rate: $220):\n\n### 1. Baseline Numbers\n- **Summary:** Monthly Net Profit: $1,775.50 | Platform Host Payout: $4,394.00 | Net Operating Margin: 34.14%\n- **Verdict:** Healthy STR operating margin — On $5200 gross monthly bookings (19.5 nights across 6.5 stays), your payout is $4394 and net profit is $1776 (34.1% margin).\n\n| Component | Amount | Share |\n| :--- | ---: | ---: |\n| Net Monthly Profit | $1,775.50 | 34.14% |\n| Platform Commission | $806.00 | 15.5% |\n| Payment Processing | $0.00 | 0.0% |\n| Turnover & Reserves | $968.50 | 18.63% |\n| Fixed Overhead | $1,650.00 | 31.73% |\n\n### 2. Order of Operations\n1. Booked Nights = 30 × (Occupancy % ÷ 100); Estimated Stays = Booked Nights ÷ Avg Length of Stay\n2. Gross Booking Subtotal = (Booked Nights × Nightly Rate) + (Estimated Stays × Guest Cleaning Fee)\n3. Host Payout = Gross Booking Subtotal − Platform Commission − Payment Processing Fee\n4. Net Monthly Profit = Host Payout − (Estimated Stays × Turnover Cost) − 3% Reserve − Fixed Overhead\n\n### 3. Practical Margin Takeaways\n- **Gross up rates for 15.5% host-only fees:** Moving from Airbnb's old 3% split fee to the 15.5% host-only fee reduces payouts by ~12.9% unless you raise your listed nightly and cleaning rates by roughly 14.8% to keep net payout flat.\n- **Commission applies to cleaning fees too:** Both Airbnb and Vrbo deduct their percentage host fee from your guest cleaning fee as well as nightly rent, so price your guest cleaning fee ~15–18% above your actual cleaner invoice to break even.\n- **Optimize minimum stay lengths:** A 2-night average stay generates 50% more turnovers than a 3-night stay. If your guest cleaning fee trails actual cleaner costs, short stays quickly compress monthly cash flow.\n\n*(If you want to plug in your own SKU/retainer numbers in the browser, I put the free interactive version here: https://chichochoi.github.io/marginkit/tools/airbnb-vrbo-host-net-payout-calculator/)*"
+      }
+    },
     {
       "slug": "poshmark-mercari-depop-fee-calculator",
       "shortTitle": "Poshmark vs Mercari vs Depop Fees",

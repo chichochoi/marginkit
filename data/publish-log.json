@@ -1,5 +1,5 @@
 {
-  "lastPublishedDate": "2026-12-04",
+  "lastPublishedDate": "2026-12-05",
   "history": [
     {
       "date": "2026-11-25",
@@ -40,6 +40,11 @@
       "date": "2026-12-04",
       "slug": "poshmark-mercari-depop-fee-calculator",
       "title": "Poshmark vs Mercari vs Depop Fees"
+    },
+    {
+      "date": "2026-12-05",
+      "slug": "airbnb-vrbo-host-net-payout-calculator",
+      "title": "Airbnb & Vrbo Host Payout"
     }
   ]
 }
