@@ -8,7 +8,7 @@ export const meta = {
   heroSubtitle:
     "Calculate exact per-invoice and annual savings when switching B2B client retainers from credit cards to Stripe ACH Direct Debit.",
   badge: "2026 US Rates",
-  updatedAt: "2026-11-30",
+  updatedAt: "2026-12-06",
   queuedOrder: 10,
   inputs: [
     {

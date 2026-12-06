@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-06T11:16:24.060Z",
-  "publishedCount": 17,
-  "stagedCount": 7,
+  "updatedAt": "2026-12-06T21:21:09.485Z",
+  "publishedCount": 18,
+  "stagedCount": 6,
   "published": [
     {
       "slug": "airbnb-vrbo-host-net-payout-calculator",
@@ -76,6 +76,12 @@
       "updatedAt": "2026-11-25"
     },
     {
+      "slug": "stripe-ach-vs-card-b2b-invoice-calculator",
+      "shortTitle": "Stripe ACH vs Card Fees",
+      "category": "payments",
+      "updatedAt": "2026-12-06"
+    },
+    {
       "slug": "patreon-substack-creator-take-home-calculator",
       "shortTitle": "Substack & Patreon Payout Calculator",
       "category": "creator",
@@ -130,12 +136,6 @@
       "shortTitle": "Shopify & Stripe Chargeback ROI",
       "category": "payments",
       "queuedOrder": 14
-    },
-    {
-      "slug": "stripe-ach-vs-card-b2b-invoice-calculator",
-      "shortTitle": "Stripe ACH vs Card Fees",
-      "category": "payments",
-      "queuedOrder": 10
     },
     {
       "slug": "texas-no-income-tax-freelancer-calculator",

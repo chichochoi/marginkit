@@ -1,9 +1,38 @@
 {
-  "updatedAt": "2026-12-06T11:16:24.044Z",
+  "updatedAt": "2026-12-06T21:21:09.481Z",
   "rssFeedUrl": "https://chichochoi.github.io/marginkit/rss.xml",
   "promoKitUrl": "https://chichochoi.github.io/marginkit/promo-kit/",
-  "count": 17,
+  "count": 18,
   "items": [
+    {
+      "slug": "stripe-ach-vs-card-b2b-invoice-calculator",
+      "shortTitle": "Stripe ACH vs Card Fees",
+      "title": "Stripe ACH vs. Credit Card B2B Invoice Fee Calculator",
+      "category": "payments",
+      "updatedAt": "2026-12-06",
+      "url": "https://chichochoi.github.io/marginkit/tools/stripe-ach-vs-card-b2b-invoice-calculator/",
+      "ogImageUrl": "https://chichochoi.github.io/marginkit/og/stripe-ach-vs-card-b2b-invoice-calculator.svg",
+      "pinImageUrl": "https://chichochoi.github.io/marginkit/pins/stripe-ach-vs-card-b2b-invoice-calculator.svg",
+      "sampleInputs": "Average Invoice Amount: $2,500, Invoices per Month: 8",
+      "kpiSummary": "Annual Fee Savings: $6,508.80 | Savings per Invoice: $67.80 | ACH Fee per Invoice: $5.00",
+      "rssSummary": "Most operators underestimate hidden fee stacking on Stripe ACH vs Card Fees. Baseline (Average Invoice Amount: $2,500, Invoices per Month: 8) → Annual Fee Savings: $6,508.80 | Savings per Invoic… Tip: Switch retainers over $625 to ACH: Stripe ACH caps at $5.00 once an invoice reaches $625. On a $5,000 retainer, ACH costs $5.00 (…",
+      "threadsBluesky": "Most operators underestimate hidden fee stacking on Stripe ACH vs Card Fees. Baseline (Average Invoice Amount: $2,500, Invoices per Month: 8) → Annual Fee Savings: $6,508.80 | Savings per Invoic…\n\nFree 2026 interactive breakdown: https://chichochoi.github.io/marginkit/tools/stripe-ach-vs-card-b2b-invoice-calculator/\n#SaaSFounders #Stripe",
+      "pinterest": {
+        "board": "Payment Processing & SaaS Unit Economics",
+        "title": "Stripe ACH vs Card Fees (2026 US Fee & Profit Cheat Sheet)",
+        "description": "Compare Stripe ACH Direct Debit (0.8% capped at $5) vs. credit card fees (2.9% + $0.30) per B2B invoice and annual retainer volume with 2026 US rates. Baseline (Average Invoice Amount: $2,500, Invoices per Month: 8) → Annual Fee Savings: $6,508.80 | Savings per Invoice: $67.80 | ACH Fee per Invoice: $5.00. Pro tip: Switch retainers over $625 to ACH: Stripe ACH caps at $5.00 once an invoice reaches $625. On a $5,000 retainer, ACH costs $5.00 (0.10%) versus $145.30 (2.91%) by domestic c…",
+        "link": "https://chichochoi.github.io/marginkit/tools/stripe-ach-vs-card-b2b-invoice-calculator/",
+        "imageUrl": "https://chichochoi.github.io/marginkit/pins/stripe-ach-vs-card-b2b-invoice-calculator.svg"
+      },
+      "reddit": {
+        "subreddits": [
+          "r/SaaS",
+          "r/Entrepreneur"
+        ],
+        "title": "2026 US Math Breakdown: Stripe ACH vs Card Fees (Exact Order of Operations + Sample Scenario)",
+        "bodyMarkdown": "Put together a clean 2026 breakdown for anyone modeling **Stripe ACH vs Card Fees** unit economics (Average Invoice Amount: $2,500, Invoices per Month: 8):\n\n### 1. Baseline Numbers\n- **Summary:** Annual Fee Savings: $6,508.80 | Savings per Invoice: $67.80 | ACH Fee per Invoice: $5.00\n- **Verdict:** Strong ACH fee advantage — ACH saves $67.80 per invoice ($6509/yr), cutting effective fees from 2.91% to 0.20%.\n\n| Component | Amount | Share |\n| :--- | ---: | ---: |\n| Net Payout (ACH) | $2,495.00 | 99.8% |\n| ACH Direct Debit (0.8%, $5 cap) | $5.00 | 0.2% |\n| Instant Bank Verification | $0.00 | 0.0% |\n\n### 2. Order of Operations\n1. Card Fee per Invoice = (Invoice Amount × Card Rate) + $0.30, where Card Rate is 2.9% domestic, 3.4% keyed, or 4.4% international.\n2. ACH Fee per Invoice = min(Invoice Amount × 0.008, $5.00) + Optional $1.50 Instant Bank Verification.\n3. Annual Fee Savings = (Card Fee per Invoice − ACH Fee per Invoice) × (Invoices per Month × 12).\n\n### 3. Practical Margin Takeaways\n- **Switch retainers over $625 to ACH:** Stripe ACH caps at $5.00 once an invoice reaches $625. On a $5,000 retainer, ACH costs $5.00 (0.10%) versus $145.30 (2.91%) by domestic card.\n- **Reuse verified bank mandates:** The $1.50 Financial Connections verification applies only when connecting a new bank account—subsequent recurring retainer charges pay only the 0.8% ($5 max) fee.\n- **Watch the $57 micro-invoice break-even:** If you include a $1.50 instant verification check on a single small invoice under $57.14, domestic card processing is actually cheaper than ACH.\n\n*(If you want to plug in your own SKU/retainer numbers in the browser, I put the free interactive version here: https://chichochoi.github.io/marginkit/tools/stripe-ach-vs-card-b2b-invoice-calculator/)*"
+      }
+    },
     {
       "slug": "airbnb-vrbo-host-net-payout-calculator",
       "shortTitle": "Airbnb & Vrbo Host Payout",
