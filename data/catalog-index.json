@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-06T21:21:09.485Z",
+  "updatedAt": "2026-12-07T06:16:03.446Z",
   "publishedCount": 18,
-  "stagedCount": 6,
+  "stagedCount": 7,
   "published": [
     {
       "slug": "airbnb-vrbo-host-net-payout-calculator",
@@ -124,6 +124,12 @@
       "shortTitle": "California 1099 vs W-2 Tax",
       "category": "tax",
       "queuedOrder": 11
+    },
+    {
+      "slug": "fiverr-seller-take-home-calculator",
+      "shortTitle": "Fiverr Seller Fee Calculator",
+      "category": "freelance",
+      "queuedOrder": 17
     },
     {
       "slug": "new-york-nyc-freelancer-tax-calculator",
