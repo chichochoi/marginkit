@@ -1,9 +1,39 @@
 {
-  "updatedAt": "2026-12-07T06:16:03.429Z",
+  "updatedAt": "2026-12-08T03:01:50.361Z",
   "rssFeedUrl": "https://chichochoi.github.io/marginkit/rss.xml",
   "promoKitUrl": "https://chichochoi.github.io/marginkit/promo-kit/",
-  "count": 18,
+  "count": 19,
   "items": [
+    {
+      "slug": "california-ab5-1099-vs-w2-cost-calculator",
+      "shortTitle": "California 1099 vs W-2 Tax",
+      "title": "California 1099 vs. W-2 Take-Home Tax Calculator (2026)",
+      "category": "tax",
+      "updatedAt": "2026-12-08",
+      "url": "https://chichochoi.github.io/marginkit/tools/california-ab5-1099-vs-w2-cost-calculator/",
+      "ogImageUrl": "https://chichochoi.github.io/marginkit/og/california-ab5-1099-vs-w2-cost-calculator.svg",
+      "pinImageUrl": "https://chichochoi.github.io/marginkit/pins/california-ab5-1099-vs-w2-cost-calculator.svg",
+      "sampleInputs": "Annual Gross Pay / Billing: $120,000, 1099 Business Expenses: $10,000",
+      "kpiSummary": "1099 Net Take-Home: $78,668.70 | W-2 Net Take-Home: $84,919.14 | 1099 vs. W-2 Gap: -$6,250.44",
+      "rssSummary": "Most operators underestimate hidden fee stacking on California 1099 vs W-2 Tax. Baseline (Annual Gross Pay / Billing: $120,000, 1099 Business Expenses: $10,000) → 1099 Net Take-Home: $78,668.70… Tip: Bill at least 25%–35% above W-2 rate: Between the extra 7.65% employer-side FICA, business expenses, $800 CA LLC tax, and zero pa…",
+      "threadsBluesky": "Most operators underestimate hidden fee stacking on California 1099 vs W-2 Tax. Baseline (Annual Gross Pay / Billing: $120,000, 1099 Business Expenses: $10,000) → 1099 Net Take-Home: $78,668.70…\n\nFree 2026 interactive breakdown: https://chichochoi.github.io/marginkit/tools/california-ab5-1099-vs-w2-cost-calculator/\n#1099Tax #SmallBusinessTax",
+      "pinterest": {
+        "board": "US 1099 & Small Business Tax Planning",
+        "title": "California 1099 vs W-2 Tax (2026 US Fee & Profit Cheat Sheet)",
+        "description": "Compare California 1099 contractor vs. W-2 employee take-home pay with 2026 federal brackets, SE tax, QBI, CA progressive brackets, SDI, and $800 LLC tax. Baseline (Annual Gross Pay / Billing: $120,000, 1099 Business Expenses: $10,000) → 1099 Net Take-Home: $78,668.70 | W-2 Net Take-Home: $84,919.14 | 1099 vs. W-2 Gap: -$6,250.44. Pro tip: Bill at least 25%–35% above W-2 rate: Between the extra 7.65% employer-side FICA, business expenses, $800 CA LLC tax, and zero paid benefits, 1099…",
+        "link": "https://chichochoi.github.io/marginkit/tools/california-ab5-1099-vs-w2-cost-calculator/",
+        "imageUrl": "https://chichochoi.github.io/marginkit/pins/california-ab5-1099-vs-w2-cost-calculator.svg"
+      },
+      "reddit": {
+        "subreddits": [
+          "r/smallbusiness",
+          "r/tax",
+          "r/freelance"
+        ],
+        "title": "2026 US Math Breakdown: California 1099 vs W-2 Tax (Exact Order of Operations + Sample Scenario)",
+        "bodyMarkdown": "Put together a clean 2026 breakdown for anyone modeling **California 1099 vs W-2 Tax** unit economics (Annual Gross Pay / Billing: $120,000, 1099 Business Expenses: $10,000):\n\n### 1. Baseline Numbers\n- **Summary:** 1099 Net Take-Home: $78,668.70 | W-2 Net Take-Home: $84,919.14 | 1099 vs. W-2 Gap: -$6,250.44\n- **Verdict:** 1099 trails W-2 at equal gross — At equal $120000 gross pay, 1099 take-home is $6250 lower than W-2 (before employer benefits). Effective 1099 tax rate is 28.5%.\n\n| Component | Amount | Share |\n| :--- | ---: | ---: |\n| 1099 Net Take-Home | $78,668.70 | 65.56% |\n| Federal Income + SE Tax | $25,413.16 | 21.18% |\n| California Tax (+ LLC $800) | $5,918.13 | 4.93% |\n| 1099 Business Expenses | $10,000.00 | 8.33% |\n\n### 2. Order of Operations\n1. 1099 Net Profit = Gross Billing − Business Expenses; Federal SE Tax = 12.4% Social Security (up to $184,500 on 92.35% of profit) + 2.9% Medicare + 0.9% Additional Medicare above threshold.\n2. Federal Taxable Income (1099) = Net Profit − 50% SE Tax − 2026 Federal Standard Deduction ($16,100 Single / $32,200 MFJ / $24,150 HoH) − Federal QBI Deduction (up to 20%, phased out above $201,750 Single or $403,500 MFJ).\n3. California Taxable Income (1099) = Net Profit − 50% SE Tax − 2026 CA Standard Deduction ($5,900 Single / $11,800 MFJ & HoH), with no QBI deduction, taxed at 1%–13.3% minus the 2026 CA exemption credit ($158 Single/HoH, $316 MFJ) plus optional $800 LLC tax.\n4. W-2 Take-Home = Gross Salary − Employee FICA (6.2% up to $184,500 + 1.45% Medicare) − 1.3% uncapped CA SDI − Federal Income Tax − California Income Tax.\n\n### 3. Practical Margin Takeaways\n- **Bill at least 25%–35% above W-2 rate:** Between the extra 7.65% employer-side FICA, business expenses, $800 CA LLC tax, and zero paid benefits, 1099 contractors need a higher gross rate to match W-2 take-home.\n- **Remember California rejects QBI:** Even though the 20% Section 199A QBI deduction is permanent on your 2026 federal return, California Form 540 requires adding it back on Schedule CA.\n- **Factor in CA's uncapped 1.3% SDI on W-2:** California raised employee SDI to 1.3% in 2026 with no wage ceiling, costing $1,560 on a $120,000 W-2 salary or $3,900 at $300,000.\n\n*(If you want to plug in your own SKU/retainer numbers in the browser, I put the free interactive version here: https://chichochoi.github.io/marginkit/tools/california-ab5-1099-vs-w2-cost-calculator/)*"
+      }
+    },
     {
       "slug": "stripe-ach-vs-card-b2b-invoice-calculator",
       "shortTitle": "Stripe ACH vs Card Fees",

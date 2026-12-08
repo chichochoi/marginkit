@@ -1,5 +1,5 @@
 {
-  "lastPublishedDate": "2026-12-06",
+  "lastPublishedDate": "2026-12-08",
   "history": [
     {
       "date": "2026-11-25",
@@ -50,6 +50,11 @@
       "date": "2026-12-06",
       "slug": "stripe-ach-vs-card-b2b-invoice-calculator",
       "title": "Stripe ACH vs Card Fees"
+    },
+    {
+      "date": "2026-12-08",
+      "slug": "california-ab5-1099-vs-w2-cost-calculator",
+      "title": "California 1099 vs W-2 Tax"
     }
   ]
 }

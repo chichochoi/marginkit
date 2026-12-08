@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-07T06:16:03.446Z",
-  "publishedCount": 18,
-  "stagedCount": 7,
+  "updatedAt": "2026-12-08T03:01:50.369Z",
+  "publishedCount": 19,
+  "stagedCount": 6,
   "published": [
     {
       "slug": "airbnb-vrbo-host-net-payout-calculator",
@@ -14,6 +14,12 @@
       "shortTitle": "Amazon FBA Margin Calculator",
       "category": "ecommerce",
       "updatedAt": "2026-11-25"
+    },
+    {
+      "slug": "california-ab5-1099-vs-w2-cost-calculator",
+      "shortTitle": "California 1099 vs W-2 Tax",
+      "category": "tax",
+      "updatedAt": "2026-12-08"
     },
     {
       "slug": "ebay-final-value-fee-calculator",
@@ -118,12 +124,6 @@
       "shortTitle": "Amazon KDP Royalty Calculator",
       "category": "creator",
       "queuedOrder": 15
-    },
-    {
-      "slug": "california-ab5-1099-vs-w2-cost-calculator",
-      "shortTitle": "California 1099 vs W-2 Tax",
-      "category": "tax",
-      "queuedOrder": 11
     },
     {
       "slug": "fiverr-seller-take-home-calculator",

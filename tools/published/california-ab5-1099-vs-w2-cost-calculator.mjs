@@ -8,7 +8,7 @@ export const meta = {
   heroSubtitle:
     "Estimate true California after-tax take-home pay for 1099 independent contractors versus W-2 employees using 2026 IRS and FTB schedules.",
   badge: "2026 US & CA Rates",
-  updatedAt: "2026-11-30",
+  updatedAt: "2026-12-08",
   queuedOrder: 11,
   inputs: [
     {
