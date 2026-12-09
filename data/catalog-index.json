@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-08T06:16:33.395Z",
-  "publishedCount": 19,
-  "stagedCount": 7,
+  "updatedAt": "2026-12-09T00:09:05.056Z",
+  "publishedCount": 20,
+  "stagedCount": 6,
   "published": [
     {
       "slug": "airbnb-vrbo-host-net-payout-calculator",
@@ -94,6 +94,12 @@
       "updatedAt": "2026-11-25"
     },
     {
+      "slug": "texas-no-income-tax-freelancer-calculator",
+      "shortTitle": "Texas 1099 Freelancer Tax",
+      "category": "tax",
+      "updatedAt": "2026-12-09"
+    },
+    {
       "slug": "tiktok-shop-us-fee-calculator",
       "shortTitle": "TikTok Shop Fee Calculator",
       "category": "ecommerce",
@@ -142,12 +148,6 @@
       "shortTitle": "Shopify & Stripe Chargeback ROI",
       "category": "payments",
       "queuedOrder": 14
-    },
-    {
-      "slug": "texas-no-income-tax-freelancer-calculator",
-      "shortTitle": "Texas 1099 Freelancer Tax",
-      "category": "tax",
-      "queuedOrder": 12
     },
     {
       "slug": "twitch-kick-streamer-sub-payout-calculator",

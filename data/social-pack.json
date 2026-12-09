@@ -1,9 +1,39 @@
 {
-  "updatedAt": "2026-12-08T06:16:33.380Z",
+  "updatedAt": "2026-12-09T00:09:05.049Z",
   "rssFeedUrl": "https://chichochoi.github.io/marginkit/rss.xml",
   "promoKitUrl": "https://chichochoi.github.io/marginkit/promo-kit/",
-  "count": 19,
+  "count": 20,
   "items": [
+    {
+      "slug": "texas-no-income-tax-freelancer-calculator",
+      "shortTitle": "Texas 1099 Freelancer Tax",
+      "title": "Texas 1099 Freelancer Tax & Take-Home Calculator (2026)",
+      "category": "tax",
+      "updatedAt": "2026-12-09",
+      "url": "https://chichochoi.github.io/marginkit/tools/texas-no-income-tax-freelancer-calculator/",
+      "ogImageUrl": "https://chichochoi.github.io/marginkit/og/texas-no-income-tax-freelancer-calculator.svg",
+      "pinImageUrl": "https://chichochoi.github.io/marginkit/pins/texas-no-income-tax-freelancer-calculator.svg",
+      "sampleInputs": "Annual 1099 Gross Revenue: $120,000, Deductible Business Expenses: $15,000",
+      "kpiSummary": "Net Cash Take-Home: $81,111.14 | Quarterly 1040-ES Voucher: $5,972.21 | Total Federal Tax: $23,888.86",
+      "rssSummary": "Most operators underestimate hidden fee stacking on Texas 1099 Freelancer Tax. Baseline (Annual 1099 Gross Revenue: $120,000, Deductible Business Expenses: $15,000) → Net Cash Take-Home: $81,111… Tip: Separate Form 1040-ES dates on your calendar: IRS quarterly estimated tax due dates are April 15, June 15, September 15, and Janu…",
+      "threadsBluesky": "Most operators underestimate hidden fee stacking on Texas 1099 Freelancer Tax. Baseline (Annual 1099 Gross Revenue: $120,000, Deductible Business Expenses: $15,000) → Net Cash Take-Home: $81,111…\n\nFree 2026 interactive breakdown: https://chichochoi.github.io/marginkit/tools/texas-no-income-tax-freelancer-calculator/\n#1099Tax #SmallBusinessTax",
+      "pinterest": {
+        "board": "US 1099 & Small Business Tax Planning",
+        "title": "Texas 1099 Freelancer Tax (2026 US Fee & Profit Cheat Sheet)",
+        "description": "Calculate 2026 Texas 1099 freelancer taxes, 0% state income tax savings, 15.3% SE tax, 20% QBI deduction, quarterly 1040-ES payments, and net take-home pay. Baseline (Annual 1099 Gross Revenue: $120,000, Deductible Business Expenses: $15,000) → Net Cash Take-Home: $81,111.14 | Quarterly 1040-ES Voucher: $5,972.21 | Total Federal Tax: $23,888.86. Pro tip: Separate Form 1040-ES dates on your calendar: IRS quarterly estimated tax due dates are April 15, June 15, September 15, and January…",
+        "link": "https://chichochoi.github.io/marginkit/tools/texas-no-income-tax-freelancer-calculator/",
+        "imageUrl": "https://chichochoi.github.io/marginkit/pins/texas-no-income-tax-freelancer-calculator.svg"
+      },
+      "reddit": {
+        "subreddits": [
+          "r/smallbusiness",
+          "r/tax",
+          "r/freelance"
+        ],
+        "title": "2026 US Math Breakdown: Texas 1099 Freelancer Tax (Exact Order of Operations + Sample Scenario)",
+        "bodyMarkdown": "Put together a clean 2026 breakdown for anyone modeling **Texas 1099 Freelancer Tax** unit economics (Annual 1099 Gross Revenue: $120,000, Deductible Business Expenses: $15,000):\n\n### 1. Baseline Numbers\n- **Summary:** Net Cash Take-Home: $81,111.14 | Quarterly 1040-ES Voucher: $5,972.21 | Total Federal Tax: $23,888.86\n- **Verdict:** Texas 0% state tax keeps effective rate competitive — You owe $0 in Texas personal income tax, keep 67.6% of gross revenue as cash take-home, and should reserve $5972 per quarter for IRS Form 1040-ES.\n\n| Component | Amount | Share |\n| :--- | ---: | ---: |\n| Net Cash Take-Home | $81,111.14 | 67.59% |\n| Self-Employment Tax | $14,836.03 | 12.36% |\n| Federal Income Tax | $9,052.83 | 7.54% |\n| Business Expenses | $15,000.00 | 12.5% |\n\n### 2. Order of Operations\n1. Net Schedule C Profit = Gross 1099 Revenue - Deductible Business Expenses\n2. Self-Employment Tax = 12.4% Social Security (up to $184,500 combined wage base) + 2.9% Medicare on (Net Profit × 0.9235), plus 0.9% Additional Medicare over $200k/$250k\n3. Texas State Income Tax = $0 (0% personal income tax; Texas Franchise Tax also $0 under $2,650,000 revenue)\n4. Federal Taxable Income = AGI (Net Profit - 50% SE Tax - Solo 401(k)/SEP) - 2026 Standard Deduction - 20% QBI Deduction\n5. Quarterly IRS Form 1040-ES Voucher = (Self-Employment Tax + Federal Income Tax) ÷ 4\n\n### 3. Practical Margin Takeaways\n- **Separate Form 1040-ES dates on your calendar:** IRS quarterly estimated tax due dates are April 15, June 15, September 15, and January 15 of the following year (not evenly spaced 3-month quarters).\n- **Track Texas Franchise Tax filing rules for LLCs:** Texas LLCs under $2,650,000 owe $0 franchise tax in 2026 and no longer file the No Tax Due Report, but still must file an annual Public Information Report.\n- **Use Solo 401(k) contributions to cut marginal brackets:** Pre-tax Solo 401(k) or SEP-IRA contributions reduce your federal income tax bracket dollar-for-dollar, though they do not reduce your 15.3% SE tax.\n\n*(If you want to plug in your own SKU/retainer numbers in the browser, I put the free interactive version here: https://chichochoi.github.io/marginkit/tools/texas-no-income-tax-freelancer-calculator/)*"
+      }
+    },
     {
       "slug": "california-ab5-1099-vs-w2-cost-calculator",
       "shortTitle": "California 1099 vs W-2 Tax",

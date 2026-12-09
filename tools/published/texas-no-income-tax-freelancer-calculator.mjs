@@ -8,7 +8,7 @@ export const meta = {
   heroSubtitle:
     "Estimate your 2026 Texas self-employment tax, federal income tax with 20% QBI deduction, quarterly Form 1040-ES vouchers, and net take-home pay.",
   badge: "2026 US Rates",
-  updatedAt: "2026-12-01",
+  updatedAt: "2026-12-09",
   queuedOrder: 12,
   inputs: [
     {
