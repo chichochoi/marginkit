@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-09T00:09:05.056Z",
+  "updatedAt": "2026-12-09T01:16:20.958Z",
   "publishedCount": 20,
-  "stagedCount": 6,
+  "stagedCount": 7,
   "published": [
     {
       "slug": "airbnb-vrbo-host-net-payout-calculator",
@@ -130,6 +130,12 @@
       "shortTitle": "Amazon KDP Royalty Calculator",
       "category": "creator",
       "queuedOrder": 15
+    },
+    {
+      "slug": "doordash-ubereats-restaurant-commission-calculator",
+      "shortTitle": "DoorDash & Uber Eats Margin",
+      "category": "ecommerce",
+      "queuedOrder": 19
     },
     {
       "slug": "fiverr-seller-take-home-calculator",
