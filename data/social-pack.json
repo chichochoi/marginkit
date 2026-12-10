@@ -1,9 +1,39 @@
 {
-  "updatedAt": "2026-12-09T01:16:20.938Z",
+  "updatedAt": "2026-12-10T04:17:17.062Z",
   "rssFeedUrl": "https://chichochoi.github.io/marginkit/rss.xml",
   "promoKitUrl": "https://chichochoi.github.io/marginkit/promo-kit/",
-  "count": 20,
+  "count": 21,
   "items": [
+    {
+      "slug": "new-york-nyc-freelancer-tax-calculator",
+      "shortTitle": "NY & NYC 1099 Tax Calculator",
+      "title": "New York & NYC 1099 Freelancer Tax Calculator (2026)",
+      "category": "tax",
+      "updatedAt": "2026-12-10",
+      "url": "https://chichochoi.github.io/marginkit/tools/new-york-nyc-freelancer-tax-calculator/",
+      "ogImageUrl": "https://chichochoi.github.io/marginkit/og/new-york-nyc-freelancer-tax-calculator.svg",
+      "pinImageUrl": "https://chichochoi.github.io/marginkit/pins/new-york-nyc-freelancer-tax-calculator.svg",
+      "sampleInputs": "Annual 1099 Gross Income: $120,000, Deductible Business Expenses: $15,000",
+      "kpiSummary": "Total Estimated Tax: $32,667.01 | After-Tax Income: $72,332.99 | Effective Tax Rate: 31.11%",
+      "rssSummary": "Most operators underestimate hidden fee stacking on NY & NYC 1099 Tax. Baseline (Annual 1099 Gross Income: $120,000, Deductible Business Expenses: $15,000) → Total Estimated Tax: $32,667.01 | Af… Tip: Watch the $95,000 NYC UBT filing cliff: Even if the $3,400 business tax credit wipes your NYC UBT bill to $0 (roughly up to $100,…",
+      "threadsBluesky": "Most operators underestimate hidden fee stacking on NY & NYC 1099 Tax. Baseline (Annual 1099 Gross Income: $120,000, Deductible Business Expenses: $15,000) → Total Estimated Tax: $32,667.01 | Af…\n\nFree 2026 interactive breakdown: https://chichochoi.github.io/marginkit/tools/new-york-nyc-freelancer-tax-calculator/\n#1099Tax #SmallBusinessTax",
+      "pinterest": {
+        "board": "US 1099 & Small Business Tax Planning",
+        "title": "NY & NYC 1099 Tax Calculator (2026 US Fee & Profit Cheat Sheet)",
+        "description": "Calculate 2026 federal self-employment, NY State, NYC local income tax, MCTMT, and NYC UBT liability for 1099 freelancers and sole proprietors. Baseline (Annual 1099 Gross Income: $120,000, Deductible Business Expenses: $15,000) → Total Estimated Tax: $32,667.01 | After-Tax Income: $72,332.99 | Effective Tax Rate: 31.11%. Pro tip: Watch the $95,000 NYC UBT filing cliff: Even if the $3,400 business tax credit wipes your NYC UBT bill to $0 (roughly up to $100,000 net profit), you must s…",
+        "link": "https://chichochoi.github.io/marginkit/tools/new-york-nyc-freelancer-tax-calculator/",
+        "imageUrl": "https://chichochoi.github.io/marginkit/pins/new-york-nyc-freelancer-tax-calculator.svg"
+      },
+      "reddit": {
+        "subreddits": [
+          "r/smallbusiness",
+          "r/tax",
+          "r/freelance"
+        ],
+        "title": "2026 US Math Breakdown: NY & NYC 1099 Tax Calculator (Exact Order of Operations + Sample Scenario)",
+        "bodyMarkdown": "Put together a clean 2026 breakdown for anyone modeling **NY & NYC 1099 Tax Calculator** unit economics (Annual 1099 Gross Income: $120,000, Deductible Business Expenses: $15,000):\n\n### 1. Baseline Numbers\n- **Summary:** Total Estimated Tax: $32,667.01 | After-Tax Income: $72,332.99 | Effective Tax Rate: 31.11%\n- **Verdict:** Effective tax rate: 31.1% (NYC + NYS + Federal) — Reserve $8167/quarter across IRS, NY State, and NYC portals. NYC UBT of $360 applies (Form NYC-202 required; partially offset on Form IT-219).\n\n| Component | Amount | Share |\n| :--- | ---: | ---: |\n| After-Tax Income | $72,332.99 | 60.28% |\n| Federal Income & SE Tax | $23,888.86 | 19.91% |\n| NY State Tax & MCTMT | $5,298.89 | 4.42% |\n| NYC Local & UBT Tax | $3,479.27 | 2.9% |\n| Business Expenses | $15,000.00 | 12.5% |\n\n### 2. Order of Operations\n1. Net Schedule C Profit = max(0, Gross 1099 Income - Business Expenses)\n2. Federal SE Tax = 12.4% Social Security (on 92.35% of Net Profit up to $184,500 minus W-2) + 2.9% Medicare + 0.9% Additional Medicare over threshold\n3. Federal AGI = Net Profit + W-2 Income - 50% of Base SE Tax - Pre-Tax Retirement; Federal Taxable Income subtracts 2026 Standard Deduction and up to 20% QBI\n4. NY State & NYC Local Income Taxes apply 2026 progressive brackets to NY Taxable Income (Federal AGI without QBI minus NY Standard Deduction: $8,000 Single, $16,050 MFJ, $11,200 HoH)\n5. NYC UBT (4%) = max(0, Net Profit - min($10,000, 20% × Net Profit) - $5,000) × 4%, offset by full credit at ≤$3,400 tax and phased out at $5,400 tax\n6. NYC Resident Form IT-219 credits 100% to 23% of UBT paid (phasing down to 15% over $1M NYC taxable income in 2026), and Zone 1 MCTMT adds 0.60% if SE earnings exceed $50,000\n\n### 3. Practical Margin Takeaways\n- **Watch the $95,000 NYC UBT filing cliff:** Even if the $3,400 business tax credit wipes your NYC UBT bill to $0 (roughly up to $100,000 net profit), you must still file Form NYC-202 if gross receipts exceed $95,000.\n- **Claim Form IT-219 on your NY return:** If you owe NYC UBT above the $3,400 credit threshold, NYC residents can recoup 23% to 100% of UBT paid (or 15% over $1.25M taxable income in 2026) via Form IT-219.\n- **Max out Solo 401(k) before year-end:** Pre-tax Solo 401(k) or SEP-IRA contributions reduce Federal, NY State, and NYC local income taxes simultaneously, though they do not reduce SE tax or NYC UBT.\n\n*(If you want to plug in your own SKU/retainer numbers in the browser, I put the free interactive version here: https://chichochoi.github.io/marginkit/tools/new-york-nyc-freelancer-tax-calculator/)*"
+      }
+    },
     {
       "slug": "texas-no-income-tax-freelancer-calculator",
       "shortTitle": "Texas 1099 Freelancer Tax",

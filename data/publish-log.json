@@ -1,5 +1,5 @@
 {
-  "lastPublishedDate": "2026-12-09",
+  "lastPublishedDate": "2026-12-10",
   "history": [
     {
       "date": "2026-11-25",
@@ -60,6 +60,11 @@
       "date": "2026-12-09",
       "slug": "texas-no-income-tax-freelancer-calculator",
       "title": "Texas 1099 Freelancer Tax"
+    },
+    {
+      "date": "2026-12-10",
+      "slug": "new-york-nyc-freelancer-tax-calculator",
+      "title": "NY & NYC 1099 Tax Calculator"
     }
   ]
 }

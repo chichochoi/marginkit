@@ -8,7 +8,7 @@ export const meta = {
   heroSubtitle:
     "Estimate 2026 take-home pay and quarterly taxes across Federal, New York State, NYC local brackets, MCTMT, and NYC UBT.",
   badge: "2026 US Rates",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-10",
   queuedOrder: 13,
   inputs: [
     {

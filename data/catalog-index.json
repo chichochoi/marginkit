@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-09T01:16:20.958Z",
-  "publishedCount": 20,
-  "stagedCount": 7,
+  "updatedAt": "2026-12-10T04:17:17.067Z",
+  "publishedCount": 21,
+  "stagedCount": 6,
   "published": [
     {
       "slug": "airbnb-vrbo-host-net-payout-calculator",
@@ -50,6 +50,12 @@
       "shortTitle": "LLC vs S-Corp Tax Savings",
       "category": "tax",
       "updatedAt": "2026-12-03"
+    },
+    {
+      "slug": "new-york-nyc-freelancer-tax-calculator",
+      "shortTitle": "NY & NYC 1099 Tax Calculator",
+      "category": "tax",
+      "updatedAt": "2026-12-10"
     },
     {
       "slug": "poshmark-mercari-depop-fee-calculator",
@@ -142,12 +148,6 @@
       "shortTitle": "Fiverr Seller Fee Calculator",
       "category": "freelance",
       "queuedOrder": 17
-    },
-    {
-      "slug": "new-york-nyc-freelancer-tax-calculator",
-      "shortTitle": "NY & NYC 1099 Tax Calculator",
-      "category": "tax",
-      "queuedOrder": 13
     },
     {
       "slug": "shopify-chargeback-win-rate-roi-calculator",
