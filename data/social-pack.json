@@ -1,9 +1,38 @@
 {
-  "updatedAt": "2026-12-10T06:15:58.022Z",
+  "updatedAt": "2026-12-11T06:40:19.341Z",
   "rssFeedUrl": "https://chichochoi.github.io/marginkit/rss.xml",
   "promoKitUrl": "https://chichochoi.github.io/marginkit/promo-kit/",
-  "count": 21,
+  "count": 22,
   "items": [
+    {
+      "slug": "shopify-chargeback-win-rate-roi-calculator",
+      "shortTitle": "Shopify & Stripe Chargeback ROI",
+      "title": "Shopify & Stripe Chargeback Fee & Dispute ROI Calculator",
+      "category": "payments",
+      "updatedAt": "2026-12-11",
+      "url": "https://chichochoi.github.io/marginkit/tools/shopify-chargeback-win-rate-roi-calculator/",
+      "ogImageUrl": "https://chichochoi.github.io/marginkit/og/shopify-chargeback-win-rate-roi-calculator.svg",
+      "pinImageUrl": "https://chichochoi.github.io/marginkit/pins/shopify-chargeback-win-rate-roi-calculator.svg",
+      "sampleInputs": "Payment Processor & Dispute Mode: Shopify Payments ($15 fee, refunded if won), Monthly Chargebacks: 10",
+      "kpiSummary": "Monthly Net Chargeback Loss: $1,322.50 | Net Savings from Contesting: $527.50 | Dispute Defense ROI: 439.58%",
+      "rssSummary": "Most operators underestimate hidden fee stacking on Shopify & Stripe Chargeback ROI. Baseline (Payment Processor & Dispute Mode: Shopify Payments ($15 fee, refunded if won), Monthly Chargebacks:… Tip: Skip fighting sub-break-even orders on Stripe: With Stripe's $15 non-refundable dispute fee plus $15 counter fee on losses, conte…",
+      "threadsBluesky": "Most operators underestimate hidden fee stacking on Shopify & Stripe Chargeback ROI. Baseline (Payment Processor & Dispute Mode: Shopify Payments ($15 fee, refunded if won), Monthly Chargebacks:…\n\nFree 2026 interactive breakdown: https://chichochoi.github.io/marginkit/tools/shopify-chargeback-win-rate-roi-calculator/\n#SaaSFounders #Stripe",
+      "pinterest": {
+        "board": "Payment Processing & SaaS Unit Economics",
+        "title": "Shopify & Stripe Chargeback ROI (2026 US Fee & Profit Cheat Sheet)",
+        "description": "Calculate true chargeback losses, Shopify and Stripe $15 dispute fees, win-rate recovery, and dispute defense ROI for US e-commerce stores (2026). Baseline (Payment Processor & Dispute Mode: Shopify Payments ($15 fee, refunded if won), Monthly Chargebacks: 10) → Monthly Net Chargeback Loss: $1,322.50 | Net Savings from Contesting: $527.50 | Dispute Defense ROI: 439.58%. Pro tip: Skip fighting sub-break-even orders on Stripe: With Stripe's $15 non-refundable dispute fee plus $15 counte…",
+        "link": "https://chichochoi.github.io/marginkit/tools/shopify-chargeback-win-rate-roi-calculator/",
+        "imageUrl": "https://chichochoi.github.io/marginkit/pins/shopify-chargeback-win-rate-roi-calculator.svg"
+      },
+      "reddit": {
+        "subreddits": [
+          "r/shopify",
+          "r/ecommerce"
+        ],
+        "title": "2026 US Math Breakdown: Shopify & Stripe Chargeback ROI (Exact Order of Operations + Sample Scenario)",
+        "bodyMarkdown": "Put together a clean 2026 breakdown for anyone modeling **Shopify & Stripe Chargeback ROI** unit economics (Payment Processor & Dispute Mode: Shopify Payments ($15 fee, refunded if won), Monthly Chargebacks: 10):\n\n### 1. Baseline Numbers\n- **Summary:** Monthly Net Chargeback Loss: $1,322.50 | Net Savings from Contesting: $527.50 | Dispute Defense ROI: 439.58%\n- **Verdict:** Positive dispute defense ROI — Contesting saves $527.50/mo (439.6% ROI) with a 6.5% break-even win rate.\n\n| Component | Amount | Share |\n| :--- | ---: | ---: |\n| Recovered Value (Net Savings) | $527.50 | 28.51% |\n| Unrecovered Order Revenue | $780.00 | 42.16% |\n| Lost COGS & Shipping | $325.00 | 17.57% |\n| Dispute Fees | $97.50 | 5.27% |\n| Evidence & Ops Cost | $120.00 | 6.49% |\n\n### 2. Order of Operations\n1. Gross Exposure (No Contest) = Monthly Disputes x (Order Value + COGS + Shipping + $15 Fee)\n2. Recovered Disputes = Monthly Disputes x (Win Rate / 100) when contesting is enabled\n3. Lost Order & Fulfillment = Unrecovered Disputes x (Order Value + COGS + Shipping)\n4. Dispute Fees = $15 per lost dispute (Shopify), $15 received + $15 lost counter fee (Stripe Standard), or $15 received + 30% of won revenue (Stripe Smart Disputes)\n5. Net Chargeback Loss = Lost Order & Fulfillment + Dispute Fees + Evidence Prep Cost; Dispute ROI = Net Savings / Fighting Cost\n\n### 3. Practical Margin Takeaways\n- **Skip fighting sub-break-even orders on Stripe:** With Stripe's $15 non-refundable dispute fee plus $15 counter fee on losses, contesting low-ticket orders under $40 with weak evidence often loses more cash than accepting.\n- **Watch the 0.65%-0.9% dispute ratio threshold:** Visa and Mastercard monitoring programs penalize merchants whose monthly dispute ratio exceeds 0.65%-1.0%, which can trigger rolling reserves or account termination.\n- **Automate carrier delivery & AVS/CVV proofs:** Compelling evidence packages with signed delivery confirmation, matching AVS/CVV checks, and customer correspondence lift friendly-fraud win rates above 40%.\n\n*(If you want to plug in your own SKU/retainer numbers in the browser, I put the free interactive version here: https://chichochoi.github.io/marginkit/tools/shopify-chargeback-win-rate-roi-calculator/)*"
+      }
+    },
     {
       "slug": "new-york-nyc-freelancer-tax-calculator",
       "shortTitle": "NY & NYC 1099 Tax Calculator",

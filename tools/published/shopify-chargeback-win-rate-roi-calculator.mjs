@@ -6,7 +6,7 @@ export const meta = {
   metaDescription: "Calculate true chargeback losses, Shopify and Stripe $15 dispute fees, win-rate recovery, and dispute defense ROI for US e-commerce stores (2026).",
   heroSubtitle: "Estimate monthly chargeback losses, $15-$30 dispute fees, and net ROI from contesting disputes on Shopify Payments and Stripe.",
   badge: "2026 US Rates",
-  updatedAt: "2026-12-04",
+  updatedAt: "2026-12-11",
   queuedOrder: 14,
   inputs: [
     {
