@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-11T06:40:19.346Z",
+  "updatedAt": "2026-12-11T14:16:28.232Z",
   "publishedCount": 22,
-  "stagedCount": 6,
+  "stagedCount": 7,
   "published": [
     {
       "slug": "airbnb-vrbo-host-net-payout-calculator",
@@ -154,6 +154,12 @@
       "shortTitle": "Fiverr Seller Fee Calculator",
       "category": "freelance",
       "queuedOrder": 17
+    },
+    {
+      "slug": "klarna-affirm-afterpay-merchant-fee-roi-calculator",
+      "shortTitle": "BNPL Merchant Fee ROI",
+      "category": "payments",
+      "queuedOrder": 21
     },
     {
       "slug": "square-pos-retail-fee-margin-calculator",
