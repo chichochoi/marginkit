@@ -1,9 +1,38 @@
 {
-  "updatedAt": "2026-12-11T14:16:28.216Z",
+  "updatedAt": "2026-12-12T06:37:00.597Z",
   "rssFeedUrl": "https://chichochoi.github.io/marginkit/rss.xml",
   "promoKitUrl": "https://chichochoi.github.io/marginkit/promo-kit/",
-  "count": 22,
+  "count": 23,
   "items": [
+    {
+      "slug": "amazon-kdp-royalty-print-cost-calculator",
+      "shortTitle": "Amazon KDP Royalty Calculator",
+      "title": "Amazon KDP Paperback & eBook Royalty Calculator",
+      "category": "creator",
+      "updatedAt": "2026-12-12",
+      "url": "https://chichochoi.github.io/marginkit/tools/amazon-kdp-royalty-print-cost-calculator/",
+      "ogImageUrl": "https://chichochoi.github.io/marginkit/og/amazon-kdp-royalty-print-cost-calculator.svg",
+      "pinImageUrl": "https://chichochoi.github.io/marginkit/pins/amazon-kdp-royalty-print-cost-calculator.svg",
+      "sampleInputs": "Book Format & Channel: Paperback (Amazon.com Direct), US List Price: $14.99",
+      "kpiSummary": "Net Author Profit / Copy: $5.35 | Author Margin (% of List): 35.72% | KDP Printing Cost: $3.64",
+      "rssSummary": "Most operators underestimate hidden fee stacking on Amazon KDP Royalty. Baseline (Book Format & Channel: Paperback (Amazon.com Direct), US List Price: $14.99) → Net Author Profit / Copy: $5.35 |… Tip: Avoid the $9.98 paperback royalty cliff: On Amazon.com, pricing a paperback at $9.98 instead of $9.99 drops your royalty rate fro…",
+      "threadsBluesky": "Most operators underestimate hidden fee stacking on Amazon KDP Royalty. Baseline (Book Format & Channel: Paperback (Amazon.com Direct), US List Price: $14.99) → Net Author Profit / Copy: $5.35 |…\n\nFree 2026 interactive breakdown: https://chichochoi.github.io/marginkit/tools/amazon-kdp-royalty-print-cost-calculator/\n#CreatorEconomy #NewsletterGrowth",
+      "pinterest": {
+        "board": "Creator Economy & Paid Newsletter Revenue",
+        "title": "Amazon KDP Royalty Calculator (2026 US Fee & Profit Cheat Sheet)",
+        "description": "Calculate 2026 US Amazon KDP paperback printing costs, 60% vs. 50% print royalties, and 70% vs. 35% Kindle eBook royalties after delivery fees. Baseline (Book Format & Channel: Paperback (Amazon.com Direct), US List Price: $14.99) → Net Author Profit / Copy: $5.35 | Author Margin (% of List): 35.72% | KDP Printing Cost: $3.64. Pro tip: Avoid the $9.98 paperback royalty cliff: On Amazon.com, pricing a paperback at $9.98 instead of $9.99 drops your royalty rate from 60% to 50%—costing r…",
+        "link": "https://chichochoi.github.io/marginkit/tools/amazon-kdp-royalty-print-cost-calculator/",
+        "imageUrl": "https://chichochoi.github.io/marginkit/pins/amazon-kdp-royalty-print-cost-calculator.svg"
+      },
+      "reddit": {
+        "subreddits": [
+          "r/FulfillmentByAmazon",
+          "r/AmazonSeller"
+        ],
+        "title": "2026 US Math Breakdown: Amazon KDP Royalty Calculator (Exact Order of Operations + Sample Scenario)",
+        "bodyMarkdown": "Put together a clean 2026 breakdown for anyone modeling **Amazon KDP Royalty Calculator** unit economics (Book Format & Channel: Paperback (Amazon.com Direct), US List Price: $14.99):\n\n### 1. Baseline Numbers\n- **Summary:** Net Author Profit / Copy: $5.35 | Author Margin (% of List): 35.72% | KDP Printing Cost: $3.64\n- **Verdict:** Healthy author royalty — Net royalty is $5.35 per copy (35.7% of list price) at the 60% tier after $3.64 in printing cost.\n\n| Component | Amount | Share |\n| :--- | ---: | ---: |\n| Net Author Profit | $5.35 | 35.72% |\n| Amazon Share | $6.00 | 40.0% |\n| KDP Printing Cost | $3.64 | 24.28% |\n| Amazon Ads Spend | $0.00 | 0.0% |\n\n### 2. Order of Operations\n1. Paperback Printing Cost = Fixed Base + (Page Count × Per-Page Rate), or flat tier for short B&W (24–110 pp) and short Premium Color (24–40 pp) books.\n2. Paperback Royalty = (List Price × Royalty Tier [60% if ≥ $9.99, 50% if ≤ $9.98, or 40% Expanded]) − Printing Cost.\n3. Kindle eBook 70% Royalty ($2.99–$12.99) = 0.70 × (List Price − [File Size MB × $0.15]); 35% Royalty = 0.35 × List Price.\n4. Net Author Profit = Gross Royalty − Amazon Ads Spend per Sale.\n\n### 3. Practical Margin Takeaways\n- **Avoid the $9.98 paperback royalty cliff:** On Amazon.com, pricing a paperback at $9.98 instead of $9.99 drops your royalty rate from 60% to 50%—costing roughly $1.00 per copy for a 1-cent discount.\n- **Compress images in Kindle eBooks:** Under the 70% tier, Amazon deducts $0.15/MB before multiplying by 70% (an effective $0.105/MB cut to your royalty). Downsampling oversized PNGs to optimized JPEGs keeps delivery fees under $0.30.\n- **Switch image-heavy eBooks to 35% when needed:** If an illustrated cookbook or photography eBook exceeds roughly 30 MB at a $9.99 price point, the 35% royalty tier (with $0 delivery fee) can pay more than the 70% tier.\n\n*(If you want to plug in your own SKU/retainer numbers in the browser, I put the free interactive version here: https://chichochoi.github.io/marginkit/tools/amazon-kdp-royalty-print-cost-calculator/)*"
+      }
+    },
     {
       "slug": "shopify-chargeback-win-rate-roi-calculator",
       "shortTitle": "Shopify & Stripe Chargeback ROI",

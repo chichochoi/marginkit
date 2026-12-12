@@ -6,7 +6,7 @@ export const meta = {
   metaDescription: "Calculate 2026 US Amazon KDP paperback printing costs, 60% vs. 50% print royalties, and 70% vs. 35% Kindle eBook royalties after delivery fees.",
   heroSubtitle: "Estimate net author royalties per copy for US Kindle eBooks and KDP paperbacks after printing and delivery fees.",
   badge: "2026 US Rates",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-12",
   queuedOrder: 15,
   inputs: [
     {

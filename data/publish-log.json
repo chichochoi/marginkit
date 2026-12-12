@@ -1,5 +1,5 @@
 {
-  "lastPublishedDate": "2026-12-11",
+  "lastPublishedDate": "2026-12-12",
   "history": [
     {
       "date": "2026-11-25",
@@ -70,6 +70,11 @@
       "date": "2026-12-11",
       "slug": "shopify-chargeback-win-rate-roi-calculator",
       "title": "Shopify & Stripe Chargeback ROI"
+    },
+    {
+      "date": "2026-12-12",
+      "slug": "amazon-kdp-royalty-print-cost-calculator",
+      "title": "Amazon KDP Royalty Calculator"
     }
   ]
 }
