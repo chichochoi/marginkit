@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-12T14:16:16.557Z",
-  "publishedCount": 23,
-  "stagedCount": 7,
+  "updatedAt": "2026-12-13T05:16:39.590Z",
+  "publishedCount": 24,
+  "stagedCount": 6,
   "published": [
     {
       "slug": "airbnb-vrbo-host-net-payout-calculator",
@@ -124,6 +124,12 @@
       "updatedAt": "2026-11-25"
     },
     {
+      "slug": "udemy-teachable-kajabi-course-profit-calculator",
+      "shortTitle": "Udemy vs. Teachable vs. Kajabi",
+      "category": "creator",
+      "updatedAt": "2026-12-13"
+    },
+    {
       "slug": "upwork-freelancer-fee-net-calculator",
       "shortTitle": "Upwork Freelancer Fee Calculator",
       "category": "freelance",
@@ -172,12 +178,6 @@
       "shortTitle": "Twitch vs. Kick Payout Calculator",
       "category": "creator",
       "queuedOrder": 18
-    },
-    {
-      "slug": "udemy-teachable-kajabi-course-profit-calculator",
-      "shortTitle": "Udemy vs. Teachable vs. Kajabi",
-      "category": "creator",
-      "queuedOrder": 16
     },
     {
       "slug": "whatnot-live-auction-seller-fee-calculator",

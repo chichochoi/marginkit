@@ -6,7 +6,7 @@ export const meta = {
   metaDescription: "Compare 2026 online course net profit across Udemy (37% organic vs. 97% coupon), Teachable, and Kajabi after SaaS plans, platform cuts, and card processing fees.",
   heroSubtitle: "Compare monthly take-home pay across Udemy, Teachable, and Kajabi after revenue shares, SaaS plans, and card processing.",
   badge: "2026 US Rates",
-  updatedAt: "2026-12-06",
+  updatedAt: "2026-12-13",
   queuedOrder: 16,
   inputs: [
     {

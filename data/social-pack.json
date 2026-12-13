@@ -1,9 +1,38 @@
 {
-  "updatedAt": "2026-12-12T14:16:16.495Z",
+  "updatedAt": "2026-12-13T05:16:39.584Z",
   "rssFeedUrl": "https://chichochoi.github.io/marginkit/rss.xml",
   "promoKitUrl": "https://chichochoi.github.io/marginkit/promo-kit/",
-  "count": 23,
+  "count": 24,
   "items": [
+    {
+      "slug": "udemy-teachable-kajabi-course-profit-calculator",
+      "shortTitle": "Udemy vs. Teachable vs. Kajabi",
+      "title": "Udemy vs. Teachable vs. Kajabi Course Profit Calculator",
+      "category": "creator",
+      "updatedAt": "2026-12-13",
+      "url": "https://chichochoi.github.io/marginkit/tools/udemy-teachable-kajabi-course-profit-calculator/",
+      "ogImageUrl": "https://chichochoi.github.io/marginkit/og/udemy-teachable-kajabi-course-profit-calculator.svg",
+      "pinImageUrl": "https://chichochoi.github.io/marginkit/pins/udemy-teachable-kajabi-course-profit-calculator.svg",
+      "sampleInputs": "Course Platform & Plan: Teachable Builder — Monthly ($89/mo + 0% fee), Course Price: $99",
+      "kpiSummary": "Monthly Net Profit: $1,982.48 | Net Profit Margin: 80.1% | Platform, SaaS & Card Fees: $168.28",
+      "rssSummary": "Most operators underestimate hidden fee stacking on Udemy vs. Teachable vs. Kajabi. Baseline (Course Platform & Plan: Teachable Builder — Monthly ($89/mo + 0% fee), Course Price: $99) → Monthly… Tip: Cross the $667/mo Teachable Builder tipping point: Teachable Starter saves $50/mo over Builder on monthly billing ($39 vs. $89) b…",
+      "threadsBluesky": "Most operators underestimate hidden fee stacking on Udemy vs. Teachable vs. Kajabi. Baseline (Course Platform & Plan: Teachable Builder — Monthly ($89/mo + 0% fee), Course Price: $99) → Monthly…\n\nFree 2026 interactive breakdown: https://chichochoi.github.io/marginkit/tools/udemy-teachable-kajabi-course-profit-calculator/\n#CreatorEconomy #NewsletterGrowth",
+      "pinterest": {
+        "board": "Creator Economy & Paid Newsletter Revenue",
+        "title": "Udemy vs. Teachable vs. Kajabi (2026 US Fee & Profit Cheat Sheet)",
+        "description": "Compare 2026 online course net profit across Udemy (37% organic vs. 97% coupon), Teachable, and Kajabi after SaaS plans, platform cuts, and card processing fees. Baseline (Course Platform & Plan: Teachable Builder — Monthly ($89/mo + 0% fee), Course Price: $99) → Monthly Net Profit: $1,982.48 | Net Profit Margin: 80.1% | Platform, SaaS & Card Fees: $168.28. Pro tip: Cross the $667/mo Teachable Builder tipping point: Teachable Starter saves $50/mo over Builder on monthly billing ($39 v…",
+        "link": "https://chichochoi.github.io/marginkit/tools/udemy-teachable-kajabi-course-profit-calculator/",
+        "imageUrl": "https://chichochoi.github.io/marginkit/pins/udemy-teachable-kajabi-course-profit-calculator.svg"
+      },
+      "reddit": {
+        "subreddits": [
+          "r/CreatorEconomy",
+          "r/SideProject"
+        ],
+        "title": "2026 US Math Breakdown: Udemy vs. Teachable vs. Kajabi (Exact Order of Operations + Sample Scenario)",
+        "bodyMarkdown": "Put together a clean 2026 breakdown for anyone modeling **Udemy vs. Teachable vs. Kajabi** unit economics (Course Platform & Plan: Teachable Builder — Monthly ($89/mo + 0% fee), Course Price: $99):\n\n### 1. Baseline Numbers\n- **Summary:** Monthly Net Profit: $1,982.48 | Net Profit Margin: 80.1% | Platform, SaaS & Card Fees: $168.28\n- **Verdict:** Strong course unit economics — Teachable Builder (Monthly) nets $1982.47/mo (80.1% margin) vs. $638 on Udemy Organic, $2079 on Udemy Coupon, $1982 on Teachable Builder ($89/mo), and $1892 on Kajabi Basic ($179/mo).\n\n| Component | Amount | Share |\n| :--- | ---: | ---: |\n| Net Profit | $1,982.48 | 80.1% |\n| Platform & SaaS Fees | $89.00 | 3.6% |\n| Card Processing Fees | $79.28 | 3.2% |\n| Refunds & Ad Spend | $324.25 | 13.1% |\n\n### 2. Order of Operations\n1. Gross Sales = Course Price × Monthly Course Sales\n2. Net Sales After Refunds = Gross Sales × (1 - Refund Rate / 100)\n3. Udemy Cut = Net Sales After Refunds × 63% (organic) or 3% (instructor coupon/link), with $0 SaaS and $0 extra card fee\n4. Teachable & Kajabi Fees = Monthly SaaS + (Net Sales × Platform Fee %) + (Gross Sales × Card % + Sales × $0.30)\n5. Monthly Net Profit = Net Sales After Refunds - Platform Fee - SaaS Fee - Card Processing - Ad Spend\n\n### 3. Practical Margin Takeaways\n- **Cross the $667/mo Teachable Builder tipping point:** Teachable Starter saves $50/mo over Builder on monthly billing ($39 vs. $89) but charges a 7.5% transaction fee. Once gross sales pass $667/mo, upgrading to Builder saves more in fees than the subscription bump.\n- **Always distribute Udemy coupons to your own audience:** Sending your own email list or YouTube traffic to a bare Udemy link costs you 63% of revenue. Using your instructor coupon or referral URL flips your share from 37% to 97%.\n- **Use Kajabi Payments to avoid third-party surcharges:** Routing Kajabi checkouts through a separate third-party gateway triggers an extra platform fee (typically 0.5% to 2%). Native Kajabi Payments eliminates that surcharge and trims card rates down to 2.7%–2.9% + $0.30.\n\n*(If you want to plug in your own SKU/retainer numbers in the browser, I put the free interactive version here: https://chichochoi.github.io/marginkit/tools/udemy-teachable-kajabi-course-profit-calculator/)*"
+      }
+    },
     {
       "slug": "amazon-kdp-royalty-print-cost-calculator",
       "shortTitle": "Amazon KDP Royalty Calculator",
