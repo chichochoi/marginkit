@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-13T05:16:39.590Z",
+  "updatedAt": "2026-12-13T06:16:12.044Z",
   "publishedCount": 24,
-  "stagedCount": 6,
+  "stagedCount": 7,
   "published": [
     {
       "slug": "airbnb-vrbo-host-net-payout-calculator",
@@ -172,6 +172,12 @@
       "shortTitle": "Square POS Fee Calculator",
       "category": "payments",
       "queuedOrder": 20
+    },
+    {
+      "slug": "stockx-goat-sneaker-resale-profit-calculator",
+      "shortTitle": "StockX vs. GOAT Profit Calculator",
+      "category": "ecommerce",
+      "queuedOrder": 23
     },
     {
       "slug": "twitch-kick-streamer-sub-payout-calculator",
