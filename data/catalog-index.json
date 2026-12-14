@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-13T06:16:12.044Z",
-  "publishedCount": 24,
-  "stagedCount": 7,
+  "updatedAt": "2026-12-14T04:27:46.333Z",
+  "publishedCount": 25,
+  "stagedCount": 6,
   "published": [
     {
       "slug": "airbnb-vrbo-host-net-payout-calculator",
@@ -38,6 +38,12 @@
       "shortTitle": "Etsy Fee & Profit Calculator",
       "category": "ecommerce",
       "updatedAt": "2026-11-25"
+    },
+    {
+      "slug": "fiverr-seller-take-home-calculator",
+      "shortTitle": "Fiverr Seller Fee Calculator",
+      "category": "freelance",
+      "updatedAt": "2026-12-14"
     },
     {
       "slug": "freelance-hourly-to-w2-rate-calculator",
@@ -154,12 +160,6 @@
       "shortTitle": "DoorDash & Uber Eats Margin",
       "category": "ecommerce",
       "queuedOrder": 19
-    },
-    {
-      "slug": "fiverr-seller-take-home-calculator",
-      "shortTitle": "Fiverr Seller Fee Calculator",
-      "category": "freelance",
-      "queuedOrder": 17
     },
     {
       "slug": "klarna-affirm-afterpay-merchant-fee-roi-calculator",

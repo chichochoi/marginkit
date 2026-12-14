@@ -8,7 +8,7 @@ export const meta = {
   heroSubtitle:
     "Calculate exact Fiverr seller take-home pay after the flat 20% commission, Promoted Gigs ad spend, payout fees, and reverse target pricing.",
   badge: "2026 US Rates",
-  updatedAt: "2026-12-07",
+  updatedAt: "2026-12-14",
   queuedOrder: 17,
   inputs: [
     {

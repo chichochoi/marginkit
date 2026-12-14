@@ -1,9 +1,38 @@
 {
-  "updatedAt": "2026-12-13T06:16:12.029Z",
+  "updatedAt": "2026-12-14T04:27:46.324Z",
   "rssFeedUrl": "https://chichochoi.github.io/marginkit/rss.xml",
   "promoKitUrl": "https://chichochoi.github.io/marginkit/promo-kit/",
-  "count": 24,
+  "count": 25,
   "items": [
+    {
+      "slug": "fiverr-seller-take-home-calculator",
+      "shortTitle": "Fiverr Seller Fee Calculator",
+      "title": "Fiverr Seller 20% Commission & Net Payout Calculator",
+      "category": "freelance",
+      "updatedAt": "2026-12-14",
+      "url": "https://chichochoi.github.io/marginkit/tools/fiverr-seller-take-home-calculator/",
+      "ogImageUrl": "https://chichochoi.github.io/marginkit/og/fiverr-seller-take-home-calculator.svg",
+      "pinImageUrl": "https://chichochoi.github.io/marginkit/pins/fiverr-seller-take-home-calculator.svg",
+      "sampleInputs": "Gig Order Price: $150, Buyer Tip: $20",
+      "kpiSummary": "Net Payout: $124.00 | Fiverr 20% Fee: $34.00 | Effective Keep Rate: 72.94%",
+      "rssSummary": "Most operators underestimate hidden fee stacking on Fiverr Seller Fee. Baseline (Gig Order Price: $150, Buyer Tip: $20) → Net Payout: $124.00 | Fiverr 20% Fee: $34.00 | Effective Keep Rate: 72.9… Tip: Price up by 25% to offset the 20% cut: Dividing your target net by 0.80 means adding 25% to your desired payout—not 20%. A $100 n…",
+      "threadsBluesky": "Most operators underestimate hidden fee stacking on Fiverr Seller Fee. Baseline (Gig Order Price: $150, Buyer Tip: $20) → Net Payout: $124.00 | Fiverr 20% Fee: $34.00 | Effective Keep Rate: 72.9…\n\nFree 2026 interactive breakdown: https://chichochoi.github.io/marginkit/tools/fiverr-seller-take-home-calculator/\n#FreelanceLife #ConsultingRates",
+      "pinterest": {
+        "board": "Freelance Pricing & Independent Consulting",
+        "title": "Fiverr Seller Fee Calculator (2026 US Fee & Profit Cheat Sheet)",
+        "description": "Calculate your 2026 Fiverr net payout after the 20% commission on orders and tips, Promoted Gigs ad spend, withdrawal fees, and reverse gig pricing. Baseline (Gig Order Price: $150, Buyer Tip: $20) → Net Payout: $124.00 | Fiverr 20% Fee: $34.00 | Effective Keep Rate: 72.94%. Pro tip: Price up by 25% to offset the 20% cut: Dividing your target net by 0.80 means adding 25% to your desired payout—not 20%. A $100 net goal requires at least a $125 gig price. #FreelanceLife #ConsultingRates",
+        "link": "https://chichochoi.github.io/marginkit/tools/fiverr-seller-take-home-calculator/",
+        "imageUrl": "https://chichochoi.github.io/marginkit/pins/fiverr-seller-take-home-calculator.svg"
+      },
+      "reddit": {
+        "subreddits": [
+          "r/freelance",
+          "r/consulting"
+        ],
+        "title": "2026 US Math Breakdown: Fiverr Seller Fee Calculator (Exact Order of Operations + Sample Scenario)",
+        "bodyMarkdown": "Put together a clean 2026 breakdown for anyone modeling **Fiverr Seller Fee Calculator** unit economics (Gig Order Price: $150, Buyer Tip: $20):\n\n### 1. Baseline Numbers\n- **Summary:** Net Payout: $124.00 | Fiverr 20% Fee: $34.00 | Effective Keep Rate: 72.94%\n- **Verdict:** Strong seller retention — You keep 72.9% of gross order revenue after Fiverr's 20% cut, ad spend, and payout fees.\n\n| Component | Amount | Share |\n| :--- | ---: | ---: |\n| Net Payout | $124.00 | 72.94% |\n| Fiverr 20% Commission | $34.00 | 20.0% |\n| Withdrawal Fee | $0.00 | 0.0% |\n| Promoted Gigs & Costs | $12.00 | 7.06% |\n\n### 2. Order of Operations\n1. Gross Order Total = Gig Order Price + Buyer Tip\n2. Fiverr Seller Commission = Gross Order Total × 0.20 (flat across all seller levels)\n3. Net Payout = Gross Order Total - Fiverr Commission - Promoted Gigs Ad Spend - Project Cost - Withdrawal Fee\n4. Reverse Gig Price = (Target Net Take-Home + Promoted Gigs Spend + Project Cost + Withdrawal Fee) ÷ 0.80\n\n### 3. Practical Margin Takeaways\n- **Price up by 25% to offset the 20% cut:** Dividing your target net by 0.80 means adding 25% to your desired payout—not 20%. A $100 net goal requires at least a $125 gig price.\n- **Track Promoted Gigs ROAS per package:** Because Fiverr charges Promoted Gigs on a cost-per-click basis regardless of order size, ads on $15-$30 basic tiers can wipe out margin fast.\n- **Batch withdrawals or use PayPal:** PayPal transfers carry $0 Fiverr withdrawal fee, whereas Direct Deposit ($1) or fast Payoneer ($3) should be batched rather than pulled per small order.\n\n*(If you want to plug in your own SKU/retainer numbers in the browser, I put the free interactive version here: https://chichochoi.github.io/marginkit/tools/fiverr-seller-take-home-calculator/)*"
+      }
+    },
     {
       "slug": "udemy-teachable-kajabi-course-profit-calculator",
       "shortTitle": "Udemy vs. Teachable vs. Kajabi",
