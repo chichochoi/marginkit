@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-14T04:27:46.333Z",
+  "updatedAt": "2026-12-14T06:16:15.260Z",
   "publishedCount": 25,
-  "stagedCount": 6,
+  "stagedCount": 7,
   "published": [
     {
       "slug": "airbnb-vrbo-host-net-payout-calculator",
@@ -184,6 +184,12 @@
       "shortTitle": "Twitch vs. Kick Payout Calculator",
       "category": "creator",
       "queuedOrder": 18
+    },
+    {
+      "slug": "walmart-marketplace-seller-wfs-profit-calculator",
+      "shortTitle": "Walmart & WFS Profit Calculator",
+      "category": "ecommerce",
+      "queuedOrder": 24
     },
     {
       "slug": "whatnot-live-auction-seller-fee-calculator",
