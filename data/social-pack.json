@@ -1,9 +1,38 @@
 {
-  "updatedAt": "2026-12-14T06:16:15.244Z",
+  "updatedAt": "2026-12-15T10:52:53.522Z",
   "rssFeedUrl": "https://chichochoi.github.io/marginkit/rss.xml",
   "promoKitUrl": "https://chichochoi.github.io/marginkit/promo-kit/",
-  "count": 25,
+  "count": 26,
   "items": [
+    {
+      "slug": "twitch-kick-streamer-sub-payout-calculator",
+      "shortTitle": "Twitch vs. Kick Payout Calculator",
+      "title": "Twitch vs. Kick Streamer Sub Payout Calculator (2026)",
+      "category": "creator",
+      "updatedAt": "2026-12-15",
+      "url": "https://chichochoi.github.io/marginkit/tools/twitch-kick-streamer-sub-payout-calculator/",
+      "ogImageUrl": "https://chichochoi.github.io/marginkit/og/twitch-kick-streamer-sub-payout-calculator.svg",
+      "pinImageUrl": "https://chichochoi.github.io/marginkit/pins/twitch-kick-streamer-sub-payout-calculator.svg",
+      "sampleInputs": "Tier 1 Paid & Gift Subs: 150, Twitch Tier 2 Subs ($9.99): 10",
+      "kpiSummary": "Twitch Net Payout: $605.86 | Kick Net Payout: $782.18 | Kick vs. Twitch Difference: $176.32",
+      "rssSummary": "Most operators underestimate hidden fee stacking on Twitch vs. Kick Payout. Baseline (Tier 1 Paid & Gift Subs: 150, Twitch Tier 2 Subs ($9.99): 10) → Twitch Net Payout: $605.86 | Kick Net Payout… Tip: Direct mobile viewers to web checkout: Apple and Google charge 30% on in-app subscriptions, raising Tier 1 prices to $7.99 on Twi…",
+      "threadsBluesky": "Most operators underestimate hidden fee stacking on Twitch vs. Kick Payout. Baseline (Tier 1 Paid & Gift Subs: 150, Twitch Tier 2 Subs ($9.99): 10) → Twitch Net Payout: $605.86 | Kick Net Payout…\n\nFree 2026 interactive breakdown: https://chichochoi.github.io/marginkit/tools/twitch-kick-streamer-sub-payout-calculator/\n#CreatorEconomy #NewsletterGrowth",
+      "pinterest": {
+        "board": "Creator Economy & Paid Newsletter Revenue",
+        "title": "Twitch vs. Kick Payout Calculator (2026 US Fee & Profit Cheat Sheet)",
+        "description": "Compare Twitch 50/50, 60/40, and 70/30 Plus Program sub payouts against Kick's 95/5 creator split after mobile app fees and processing in 2026. Baseline (Tier 1 Paid & Gift Subs: 150, Twitch Tier 2 Subs ($9.99): 10) → Twitch Net Payout: $605.86 | Kick Net Payout: $782.18 | Kick vs. Twitch Difference: $176.32. Pro tip: Direct mobile viewers to web checkout: Apple and Google charge 30% on in-app subscriptions, raising Tier 1 prices to $7.99 on Twitch and $6.49 on Kick without paying you…",
+        "link": "https://chichochoi.github.io/marginkit/tools/twitch-kick-streamer-sub-payout-calculator/",
+        "imageUrl": "https://chichochoi.github.io/marginkit/pins/twitch-kick-streamer-sub-payout-calculator.svg"
+      },
+      "reddit": {
+        "subreddits": [
+          "r/CreatorEconomy",
+          "r/SideProject"
+        ],
+        "title": "2026 US Math Breakdown: Twitch vs. Kick Payout Calculator (Exact Order of Operations + Sample Scenario)",
+        "bodyMarkdown": "Put together a clean 2026 breakdown for anyone modeling **Twitch vs. Kick Payout Calculator** unit economics (Tier 1 Paid & Gift Subs: 150, Twitch Tier 2 Subs ($9.99): 10):\n\n### 1. Baseline Numbers\n- **Summary:** Twitch Net Payout: $605.86 | Kick Net Payout: $782.18 | Kick vs. Twitch Difference: $176.32\n- **Verdict:** Kick pays $176.32/mo more — Kick's 95/5 split outperforms your 50/50 Twitch setup by $176.32/mo (assuming paid subs convert to $4.99 Kick subs).\n\n| Component | Amount | Share |\n| :--- | ---: | ---: |\n| Twitch Creator Net Payout | $605.86 | 46.94% |\n| Twitch Platform Cut | $530.86 | 41.12% |\n| Mobile App Store Fees (30%) | $112.00 | 8.68% |\n| Twitch Web Processing & Tax | $42.13 | 3.26% |\n\n### 2. Order of Operations\n1. Twitch Web Net Pool = Paid Web Gross ($5.99 T1 / $9.99 T2 / $24.99 T3) × (1 - Processing Rate)\n2. Twitch Mobile Net Pool = Paid Mobile Gross ($7.99 T1 / $12.99 T2 / $32.99 T3) × (1 - 0.30 App Store Fee)\n3. Twitch Net Payout = ((Twitch Web Net Pool + Twitch Mobile Net Pool) × Split Tier) + (Prime Subs × $2.50)\n4. Kick Net Payout = Kick Paid Subs × $4.99 × 0.95 (Kick retains 5% for Stripe payout and platform processing; mobile buyers pay $6.49)\n\n### 3. Practical Margin Takeaways\n- **Direct mobile viewers to web checkout:** Apple and Google charge 30% on in-app subscriptions, raising Tier 1 prices to $7.99 on Twitch and $6.49 on Kick without paying you more. Pinning a browser sub link saves viewers $1.50–$2.00 per month.\n- **Track recurring Plus Points separately from gifts:** On Twitch, Tier 1, 2, and 3 recurring paid subs earn 1, 2, and 6 Plus Points toward the 100-point (60/40) and 300-point (70/30) thresholds, whereas gifted and Prime subs do not count toward qualification.\n- **Don't overlook Prime Gaming retention:** Even though Kick pays $4.74 vs. Twitch's ~$2.85–$3.98 on Tier 1 subs, heavy Prime Gaming audiences and Tier 2/3 supporters can make Twitch more lucrative at 60/40 or 70/30 splits.\n\n*(If you want to plug in your own SKU/retainer numbers in the browser, I put the free interactive version here: https://chichochoi.github.io/marginkit/tools/twitch-kick-streamer-sub-payout-calculator/)*"
+      }
+    },
     {
       "slug": "fiverr-seller-take-home-calculator",
       "shortTitle": "Fiverr Seller Fee Calculator",

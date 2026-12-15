@@ -8,7 +8,7 @@ export const meta = {
   heroSubtitle:
     "Compare monthly net streamer payouts on Twitch (50/50 to 70/30 Plus) versus Kick's 95/5 split after mobile app store and processing fees.",
   badge: "2026 US Rates",
-  updatedAt: "2026-12-08",
+  updatedAt: "2026-12-15",
   queuedOrder: 18,
   inputs: [
     {
