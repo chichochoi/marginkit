@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-15T10:52:53.527Z",
+  "updatedAt": "2026-12-15T11:16:49.042Z",
   "publishedCount": 26,
-  "stagedCount": 6,
+  "stagedCount": 7,
   "published": [
     {
       "slug": "airbnb-vrbo-host-net-payout-calculator",
@@ -184,6 +184,12 @@
       "shortTitle": "StockX vs. GOAT Profit Calculator",
       "category": "ecommerce",
       "queuedOrder": 23
+    },
+    {
+      "slug": "substack-vs-beehiiv-newsletter-profit-calculator",
+      "shortTitle": "Substack vs. beehiiv Profit",
+      "category": "creator",
+      "queuedOrder": 25
     },
     {
       "slug": "walmart-marketplace-seller-wfs-profit-calculator",
