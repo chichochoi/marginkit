@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-15T11:16:49.042Z",
-  "publishedCount": 26,
-  "stagedCount": 7,
+  "updatedAt": "2026-12-16T06:38:39.564Z",
+  "publishedCount": 27,
+  "stagedCount": 6,
   "published": [
     {
       "slug": "airbnb-vrbo-host-net-payout-calculator",
@@ -26,6 +26,12 @@
       "shortTitle": "California 1099 vs W-2 Tax",
       "category": "tax",
       "updatedAt": "2026-12-08"
+    },
+    {
+      "slug": "doordash-ubereats-restaurant-commission-calculator",
+      "shortTitle": "DoorDash & Uber Eats Margin",
+      "category": "ecommerce",
+      "updatedAt": "2026-12-16"
     },
     {
       "slug": "ebay-final-value-fee-calculator",
@@ -161,12 +167,6 @@
     }
   ],
   "staged": [
-    {
-      "slug": "doordash-ubereats-restaurant-commission-calculator",
-      "shortTitle": "DoorDash & Uber Eats Margin",
-      "category": "ecommerce",
-      "queuedOrder": 19
-    },
     {
       "slug": "klarna-affirm-afterpay-merchant-fee-roi-calculator",
       "shortTitle": "BNPL Merchant Fee ROI",

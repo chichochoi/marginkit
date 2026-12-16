@@ -1,9 +1,38 @@
 {
-  "updatedAt": "2026-12-15T11:16:49.024Z",
+  "updatedAt": "2026-12-16T06:38:39.559Z",
   "rssFeedUrl": "https://chichochoi.github.io/marginkit/rss.xml",
   "promoKitUrl": "https://chichochoi.github.io/marginkit/promo-kit/",
-  "count": 26,
+  "count": 27,
   "items": [
+    {
+      "slug": "doordash-ubereats-restaurant-commission-calculator",
+      "shortTitle": "DoorDash & Uber Eats Margin",
+      "title": "DoorDash & Uber Eats Restaurant Commission Margin Calculator",
+      "category": "ecommerce",
+      "updatedAt": "2026-12-16",
+      "url": "https://chichochoi.github.io/marginkit/tools/doordash-ubereats-restaurant-commission-calculator/",
+      "ogImageUrl": "https://chichochoi.github.io/marginkit/og/doordash-ubereats-restaurant-commission-calculator.svg",
+      "pinImageUrl": "https://chichochoi.github.io/marginkit/pins/doordash-ubereats-restaurant-commission-calculator.svg",
+      "sampleInputs": "In-Store Menu Subtotal: $40, Delivery Menu Markup (%): 15 %",
+      "kpiSummary": "Delivery Net Contribution: $21.00 | Delivery Net Margin: 45.65% | App Commission + Promo: $11.50",
+      "rssSummary": "Most operators underestimate hidden fee stacking on DoorDash & Uber Eats Margin. Baseline (In-Store Menu Subtotal: $40, Delivery Menu Markup (%): 15 %) → Delivery Net Contribution: $21.00 | Deli… Tip: Base food cost on in-store price, not app price: Marking up a $40 order by 20% to $48 adds $8 of revenue without increasing your…",
+      "threadsBluesky": "Most operators underestimate hidden fee stacking on DoorDash & Uber Eats Margin. Baseline (In-Store Menu Subtotal: $40, Delivery Menu Markup (%): 15 %) → Delivery Net Contribution: $21.00 | Deli…\n\nFree 2026 interactive breakdown: https://chichochoi.github.io/marginkit/tools/doordash-ubereats-restaurant-commission-calculator/\n#EcommerceSeller #ProfitMargins",
+      "pinterest": {
+        "board": "Etsy, Amazon & E-Commerce Seller Margins",
+        "title": "DoorDash & Uber Eats Margin (2026 US Fee & Profit Cheat Sheet)",
+        "description": "Calculate 2026 DoorDash and Uber Eats restaurant commissions (15%-30%), food and packaging costs, net profit, and the menu markup needed to keep dine-in margins. Baseline (In-Store Menu Subtotal: $40, Delivery Menu Markup (%): 15 %) → Delivery Net Contribution: $21.00 | Delivery Net Margin: 45.65% | App Commission + Promo: $11.50. Pro tip: Base food cost on in-store price, not app price: Marking up a $40 order by 20% to $48 adds $8 of revenue without increasing your $12 ingredient cos…",
+        "link": "https://chichochoi.github.io/marginkit/tools/doordash-ubereats-restaurant-commission-calculator/",
+        "imageUrl": "https://chichochoi.github.io/marginkit/pins/doordash-ubereats-restaurant-commission-calculator.svg"
+      },
+      "reddit": {
+        "subreddits": [
+          "r/ecommerce",
+          "r/smallbusiness"
+        ],
+        "title": "2026 US Math Breakdown: DoorDash & Uber Eats Margin (Exact Order of Operations + Sample Scenario)",
+        "bodyMarkdown": "Put together a clean 2026 breakdown for anyone modeling **DoorDash & Uber Eats Margin** unit economics (In-Store Menu Subtotal: $40, Delivery Menu Markup (%): 15 %):\n\n### 1. Baseline Numbers\n- **Summary:** Delivery Net Contribution: $21.00 | Delivery Net Margin: 45.65% | App Commission + Promo: $11.50\n- **Verdict:** Profitable, but trails dine-in — You net $21.00 per order, which is $5.96 below dine-in. A 34.9% markup restores dollar parity.\n\n| Component | Amount | Share |\n| :--- | ---: | ---: |\n| Net Contribution | $21.00 | 45.65% |\n| Platform Commission | $11.50 | 25.0% |\n| Food & Packaging | $13.50 | 29.35% |\n\n### 2. Order of Operations\n1. Delivery Subtotal = In-Store Subtotal × (1 + Delivery Menu Markup %)\n2. Platform Commission = Delivery Subtotal × Tier Rate (15%–30% delivery; 6%–10% pickup)\n3. Food Cost ($) = In-Store Subtotal × Food Cost % (fixed regardless of app markup)\n4. Delivery Net Contribution = Delivery Subtotal - Platform Commission - Promo Spend - Food Cost - Packaging Cost\n5. Break-Even Markup % = [((In-Store Subtotal - In-Store Card Fee + Packaging Cost) / (1 - Total App Fee %)) / In-Store Subtotal] - 1\n\n### 3. Practical Margin Takeaways\n- **Base food cost on in-store price, not app price:** Marking up a $40 order by 20% to $48 adds $8 of revenue without increasing your $12 ingredient cost, so markup dollars carry high leverage.\n- **Price Uber Eats pickup at parity:** Uber Eats charges 7% on pickup orders when your menu matches in-store prices, but raises the pickup fee to 10% if prices are marked up or unverified.\n- **Account for Uber One volume on Plus:** On Uber Eats Plus, standard orders carry a 25% fee while Uber One member orders jump to 30%, raising your blended effective commission.\n\n*(If you want to plug in your own SKU/retainer numbers in the browser, I put the free interactive version here: https://chichochoi.github.io/marginkit/tools/doordash-ubereats-restaurant-commission-calculator/)*"
+      }
+    },
     {
       "slug": "twitch-kick-streamer-sub-payout-calculator",
       "shortTitle": "Twitch vs. Kick Payout Calculator",

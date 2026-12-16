@@ -1,5 +1,5 @@
 {
-  "lastPublishedDate": "2026-12-15",
+  "lastPublishedDate": "2026-12-16",
   "history": [
     {
       "date": "2026-11-25",
@@ -90,6 +90,11 @@
       "date": "2026-12-15",
       "slug": "twitch-kick-streamer-sub-payout-calculator",
       "title": "Twitch vs. Kick Payout Calculator"
+    },
+    {
+      "date": "2026-12-16",
+      "slug": "doordash-ubereats-restaurant-commission-calculator",
+      "title": "DoorDash & Uber Eats Margin"
     }
   ]
 }

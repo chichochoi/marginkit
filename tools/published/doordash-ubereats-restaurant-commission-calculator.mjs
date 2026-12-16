@@ -8,7 +8,7 @@ export const meta = {
   heroSubtitle:
     "Compare DoorDash and Uber Eats tier commissions, food and packaging costs, and the menu price markup required to match your dine-in profit.",
   badge: "2026 US Rates",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-16",
   queuedOrder: 19,
   inputs: [
     {
