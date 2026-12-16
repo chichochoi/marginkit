@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-16T06:38:39.564Z",
+  "updatedAt": "2026-12-16T11:16:02.626Z",
   "publishedCount": 27,
-  "stagedCount": 6,
+  "stagedCount": 7,
   "published": [
     {
       "slug": "airbnb-vrbo-host-net-payout-calculator",
@@ -172,6 +172,12 @@
       "shortTitle": "BNPL Merchant Fee ROI",
       "category": "payments",
       "queuedOrder": 21
+    },
+    {
+      "slug": "meta-ads-cpa-break-even-roas-calculator",
+      "shortTitle": "Meta Ads Break-Even ROAS",
+      "category": "ecommerce",
+      "queuedOrder": 26
     },
     {
       "slug": "square-pos-retail-fee-margin-calculator",
