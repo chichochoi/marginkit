@@ -1,9 +1,38 @@
 {
-  "updatedAt": "2026-12-16T11:16:02.607Z",
+  "updatedAt": "2026-12-17T18:29:28.827Z",
   "rssFeedUrl": "https://chichochoi.github.io/marginkit/rss.xml",
   "promoKitUrl": "https://chichochoi.github.io/marginkit/promo-kit/",
-  "count": 27,
+  "count": 28,
   "items": [
+    {
+      "slug": "square-pos-retail-fee-margin-calculator",
+      "shortTitle": "Square POS Fee Calculator",
+      "title": "Square POS In-Person vs. Online Fee Calculator (2026)",
+      "category": "payments",
+      "updatedAt": "2026-12-17",
+      "url": "https://chichochoi.github.io/marginkit/tools/square-pos-retail-fee-margin-calculator/",
+      "ogImageUrl": "https://chichochoi.github.io/marginkit/og/square-pos-retail-fee-margin-calculator.svg",
+      "pinImageUrl": "https://chichochoi.github.io/marginkit/pins/square-pos-retail-fee-margin-calculator.svg",
+      "sampleInputs": "Gross Sale Amount (Pre-Tax): $65, Payment Method: In-Person Tap / Dip / Swipe (Card-Present)",
+      "kpiSummary": "Net Profit: $37.16 | Net Margin: 57.17% | Total Square Fees: $1.84",
+      "rssSummary": "Most operators underestimate hidden fee stacking on Square POS Fee. Baseline (Gross Sale Amount (Pre-Tax): $65, Payment Method: In-Person Tap / Dip / Swipe (Card-Present)) → Net Profit: $37.16 |… Tip: Tap or dip instead of keying cards: Keyed-in transactions cost 3.5% + $0.15 versus 2.6% + $0.15 in person on Square Free—saving $…",
+      "threadsBluesky": "Most operators underestimate hidden fee stacking on Square POS Fee. Baseline (Gross Sale Amount (Pre-Tax): $65, Payment Method: In-Person Tap / Dip / Swipe (Card-Present)) → Net Profit: $37.16 |…\n\nFree 2026 interactive breakdown: https://chichochoi.github.io/marginkit/tools/square-pos-retail-fee-margin-calculator/\n#SaaSFounders #Stripe",
+      "pinterest": {
+        "board": "Payment Processing & SaaS Unit Economics",
+        "title": "Square POS Fee Calculator (2026 US Fee & Profit Cheat Sheet)",
+        "description": "Compare 2026 US Square POS card-present, online checkout, invoice, and keyed-in fees plus COGS and instant transfer costs to protect retail margin. Baseline (Gross Sale Amount (Pre-Tax): $65, Payment Method: In-Person Tap / Dip / Swipe (Card-Present)) → Net Profit: $37.16 | Net Margin: 57.17% | Total Square Fees: $1.84. Pro tip: Tap or dip instead of keying cards: Keyed-in transactions cost 3.5% + $0.15 versus 2.6% + $0.15 in person on Square Free—saving $0.90 per $100 order. #SaaSFou…",
+        "link": "https://chichochoi.github.io/marginkit/tools/square-pos-retail-fee-margin-calculator/",
+        "imageUrl": "https://chichochoi.github.io/marginkit/pins/square-pos-retail-fee-margin-calculator.svg"
+      },
+      "reddit": {
+        "subreddits": [
+          "r/SaaS",
+          "r/Entrepreneur"
+        ],
+        "title": "2026 US Math Breakdown: Square POS Fee Calculator (Exact Order of Operations + Sample Scenario)",
+        "bodyMarkdown": "Put together a clean 2026 breakdown for anyone modeling **Square POS Fee Calculator** unit economics (Gross Sale Amount (Pre-Tax): $65, Payment Method: In-Person Tap / Dip / Swipe (Card-Present)):\n\n### 1. Baseline Numbers\n- **Summary:** Net Profit: $37.16 | Net Margin: 57.17% | Total Square Fees: $1.84\n- **Verdict:** Healthy retail margin — Net margin is 57.2% with a 2.83% effective Square fee rate. Already using Square's lowest card processing channel.\n\n| Component | Amount | Share |\n| :--- | ---: | ---: |\n| Net Profit | $37.16 | 57.17% |\n| Square Processing Fee | $1.84 | 2.83% |\n| Plan & Instant Transfer | $0.00 | 0.0% |\n| COGS & Packaging | $26.00 | 40.0% |\n\n### 2. Order of Operations\n1. Gross Customer Charge = Sale Amount × (1 + Sales Tax % / 100)\n2. Processing Fee = (Gross Charge × Channel Rate) + Fixed Per-Transaction Fee (or 1% ACH with $1 min, $10 cap on Plus/Premium)\n3. Amortized Plan Cost = Monthly Subscription ($0, $49, or $149) / Monthly Transactions\n4. Instant Transfer Fee = (Gross Charge - Processing Fee) × 1.95% when enabled\n5. Net Profit = Pre-Tax Sale Amount - Processing Fee - Amortized Plan Cost - Instant Transfer Fee - COGS\n\n### 3. Practical Margin Takeaways\n- **Tap or dip instead of keying cards:** Keyed-in transactions cost 3.5% + $0.15 versus 2.6% + $0.15 in person on Square Free—saving $0.90 per $100 order.\n- **Check online volume before upgrading to Plus:** Square Plus drops online checkout fees from 3.3% to 2.9%; you need at least $12,250 in monthly online sales for the 0.4% savings alone to cover the $49 plan.\n- **Use ACH for invoices over $100:** ACH bank transfers cost 1% ($1 minimum, capped at $10 on Plus/Premium) versus 2.9%–3.3% + $0.30 for card invoices.\n\n*(If you want to plug in your own SKU/retainer numbers in the browser, I put the free interactive version here: https://chichochoi.github.io/marginkit/tools/square-pos-retail-fee-margin-calculator/)*"
+      }
+    },
     {
       "slug": "doordash-ubereats-restaurant-commission-calculator",
       "shortTitle": "DoorDash & Uber Eats Margin",

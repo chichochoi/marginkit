@@ -1,5 +1,5 @@
 {
-  "lastPublishedDate": "2026-12-16",
+  "lastPublishedDate": "2026-12-17",
   "history": [
     {
       "date": "2026-11-25",
@@ -95,6 +95,11 @@
       "date": "2026-12-16",
       "slug": "doordash-ubereats-restaurant-commission-calculator",
       "title": "DoorDash & Uber Eats Margin"
+    },
+    {
+      "date": "2026-12-17",
+      "slug": "square-pos-retail-fee-margin-calculator",
+      "title": "Square POS Fee Calculator"
     }
   ]
 }

@@ -8,7 +8,7 @@ export const meta = {
   heroSubtitle:
     "Compare net take-home and profit margin across Square card-present, online checkout, invoice, and keyed-in US processing rates.",
   badge: "2026 US Rates",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-17",
   queuedOrder: 20,
   inputs: [
     {
