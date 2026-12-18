@@ -1,9 +1,38 @@
 {
-  "updatedAt": "2026-12-18T11:16:00.436Z",
+  "updatedAt": "2026-12-18T18:11:39.547Z",
   "rssFeedUrl": "https://chichochoi.github.io/marginkit/rss.xml",
   "promoKitUrl": "https://chichochoi.github.io/marginkit/promo-kit/",
-  "count": 28,
+  "count": 29,
   "items": [
+    {
+      "slug": "klarna-affirm-afterpay-merchant-fee-roi-calculator",
+      "shortTitle": "BNPL Merchant Fee ROI",
+      "title": "BNPL Merchant Fee ROI Calculator (Klarna, Affirm, Afterpay)",
+      "category": "payments",
+      "updatedAt": "2026-12-18",
+      "url": "https://chichochoi.github.io/marginkit/tools/klarna-affirm-afterpay-merchant-fee-roi-calculator/",
+      "ogImageUrl": "https://chichochoi.github.io/marginkit/og/klarna-affirm-afterpay-merchant-fee-roi-calculator.svg",
+      "pinImageUrl": "https://chichochoi.github.io/marginkit/pins/klarna-affirm-afterpay-merchant-fee-roi-calculator.svg",
+      "sampleInputs": "BNPL Provider & Rate Tier: Klarna Pay in 4 / Financing (5.99% + $0.30), Baseline Monthly Orders (Without BNPL): 250",
+      "kpiSummary": "Net Monthly Profit Lift: $2,160.22 | Total Monthly Net Profit: $17,715.23 | Incremental Revenue: $4,650.00",
+      "rssSummary": "Most operators underestimate hidden fee stacking on BNPL Merchant Fee ROI. Baseline (BNPL Provider & Rate Tier: Klarna Pay in 4 / Financing (5.99% + $0.30), Baseline Monthly Orders (Without BNPL… Tip: Guard against pure card cannibalization: If existing card buyers simply switch to BNPL with zero conversion or AOV lift, you pay…",
+      "threadsBluesky": "Most operators underestimate hidden fee stacking on BNPL Merchant Fee ROI. Baseline (BNPL Provider & Rate Tier: Klarna Pay in 4 / Financing (5.99% + $0.30), Baseline Monthly Orders (Without BNPL…\n\nFree 2026 interactive breakdown: https://chichochoi.github.io/marginkit/tools/klarna-affirm-afterpay-merchant-fee-roi-calculator/\n#SaaSFounders #Stripe",
+      "pinterest": {
+        "board": "Payment Processing & SaaS Unit Economics",
+        "title": "BNPL Merchant Fee ROI (2026 US Fee & Profit Cheat Sheet)",
+        "description": "Compare Klarna, Affirm, and Afterpay merchant fees (5.99% + $0.30) against AOV and conversion lift vs. 2.9% credit cards to calculate net BNPL ROI. Baseline (BNPL Provider & Rate Tier: Klarna Pay in 4 / Financing (5.99% + $0.30), Baseline Monthly Orders (Without BNPL): 250) → Net Monthly Profit Lift: $2,160.22 | Total Monthly Net Profit: $17,715.23 | Incremental Revenue: $4,650.00. Pro tip: Guard against pure card cannibalization: If existing card buyers simply switch to BNPL with zer…",
+        "link": "https://chichochoi.github.io/marginkit/tools/klarna-affirm-afterpay-merchant-fee-roi-calculator/",
+        "imageUrl": "https://chichochoi.github.io/marginkit/pins/klarna-affirm-afterpay-merchant-fee-roi-calculator.svg"
+      },
+      "reddit": {
+        "subreddits": [
+          "r/SaaS",
+          "r/Entrepreneur"
+        ],
+        "title": "2026 US Math Breakdown: BNPL Merchant Fee ROI (Exact Order of Operations + Sample Scenario)",
+        "bodyMarkdown": "Put together a clean 2026 breakdown for anyone modeling **BNPL Merchant Fee ROI** unit economics (BNPL Provider & Rate Tier: Klarna Pay in 4 / Financing (5.99% + $0.30), Baseline Monthly Orders (Without BNPL): 250):\n\n### 1. Baseline Numbers\n- **Summary:** Net Monthly Profit Lift: $2,160.22 | Total Monthly Net Profit: $17,715.23 | Incremental Revenue: $4,650.00\n- **Verdict:** Strong Positive BNPL ROI — BNPL adds $2160.22/mo in net profit (423% ROI on BNPL fees) after accounting for card cannibalization.\n\n| Component | Amount | Share |\n| :--- | ---: | ---: |\n| Net Profit (With BNPL) | $17,715.23 | 51.13% |\n| COGS & Fulfillment | $15,592.50 | 45.0% |\n| BNPL Processing Fees | $510.68 | 1.47% |\n| Standard Card Fees | $831.60 | 2.4% |\n\n### 2. Order of Operations\n1. Baseline Net Profit = (Orders × AOV × Gross Margin %) − [(Baseline Revenue × Card Rate %) + (Orders × $0.30)]\n2. Total Orders With BNPL = Baseline Orders × (1 + Conversion Lift %); split into BNPL Share % and remaining Card Share\n3. BNPL Revenue = BNPL Orders × Baseline AOV × (1 + AOV Lift %); Card Revenue = Card Orders × Baseline AOV\n4. BNPL Fees = BNPL Revenue × (BNPL Rate % + Shopify 3rd-Party Surcharge %) + (BNPL Orders × $0.30)\n5. Net Monthly Profit Lift = (Total Gross Profit − Card Fees − BNPL Fees) − Baseline Net Profit\n\n### 3. Practical Margin Takeaways\n- **Guard against pure card cannibalization:** If existing card buyers simply switch to BNPL with zero conversion or AOV lift, you pay ~3.1% extra per order straight out of net profit.\n- **Keep gross margin above 40% before BNPL:** Because 6% BNPL fees come off gross order value rather than profit, a 25% gross margin product loses almost a quarter of its unit contribution to processing.\n- **Avoid Shopify third-party fee stacking:** Running an external BNPL gateway on Shopify Basic adds a 2% penalty on top of 5.99% BNPL fees (7.99% total). Use Shop Pay Installments or native integrations whenever possible.\n\n*(If you want to plug in your own SKU/retainer numbers in the browser, I put the free interactive version here: https://chichochoi.github.io/marginkit/tools/klarna-affirm-afterpay-merchant-fee-roi-calculator/)*"
+      }
+    },
     {
       "slug": "square-pos-retail-fee-margin-calculator",
       "shortTitle": "Square POS Fee Calculator",

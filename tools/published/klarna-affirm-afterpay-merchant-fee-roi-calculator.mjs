@@ -8,7 +8,7 @@ export const meta = {
   heroSubtitle:
     "Compare BNPL processing costs against conversion and AOV lift to see if Klarna, Affirm, or Afterpay increases net monthly profit.",
   badge: "2026 US Rates",
-  updatedAt: "2026-12-11",
+  updatedAt: "2026-12-18",
   queuedOrder: 21,
   inputs: [
     {

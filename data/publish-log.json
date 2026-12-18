@@ -1,5 +1,5 @@
 {
-  "lastPublishedDate": "2026-12-17",
+  "lastPublishedDate": "2026-12-18",
   "history": [
     {
       "date": "2026-11-25",
@@ -100,6 +100,11 @@
       "date": "2026-12-17",
       "slug": "square-pos-retail-fee-margin-calculator",
       "title": "Square POS Fee Calculator"
+    },
+    {
+      "date": "2026-12-18",
+      "slug": "klarna-affirm-afterpay-merchant-fee-roi-calculator",
+      "title": "BNPL Merchant Fee ROI"
     }
   ]
 }

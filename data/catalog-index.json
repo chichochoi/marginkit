@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-18T11:16:00.453Z",
-  "publishedCount": 28,
-  "stagedCount": 7,
+  "updatedAt": "2026-12-18T18:11:39.553Z",
+  "publishedCount": 29,
+  "stagedCount": 6,
   "published": [
     {
       "slug": "airbnb-vrbo-host-net-payout-calculator",
@@ -20,6 +20,12 @@
       "shortTitle": "Amazon KDP Royalty Calculator",
       "category": "creator",
       "updatedAt": "2026-12-12"
+    },
+    {
+      "slug": "klarna-affirm-afterpay-merchant-fee-roi-calculator",
+      "shortTitle": "BNPL Merchant Fee ROI",
+      "category": "payments",
+      "updatedAt": "2026-12-18"
     },
     {
       "slug": "california-ab5-1099-vs-w2-cost-calculator",
@@ -178,12 +184,6 @@
       "shortTitle": "Dropshipping Margin Calculator",
       "category": "ecommerce",
       "queuedOrder": 27
-    },
-    {
-      "slug": "klarna-affirm-afterpay-merchant-fee-roi-calculator",
-      "shortTitle": "BNPL Merchant Fee ROI",
-      "category": "payments",
-      "queuedOrder": 21
     },
     {
       "slug": "meta-ads-cpa-break-even-roas-calculator",
