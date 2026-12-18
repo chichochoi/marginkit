@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-17T18:29:28.834Z",
+  "updatedAt": "2026-12-18T11:16:00.453Z",
   "publishedCount": 28,
-  "stagedCount": 6,
+  "stagedCount": 7,
   "published": [
     {
       "slug": "airbnb-vrbo-host-net-payout-calculator",
@@ -173,6 +173,12 @@
     }
   ],
   "staged": [
+    {
+      "slug": "dropshipping-aliexpress-tiktok-margin-calculator",
+      "shortTitle": "Dropshipping Margin Calculator",
+      "category": "ecommerce",
+      "queuedOrder": 27
+    },
     {
       "slug": "klarna-affirm-afterpay-merchant-fee-roi-calculator",
       "shortTitle": "BNPL Merchant Fee ROI",
