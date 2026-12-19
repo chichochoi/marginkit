@@ -1,5 +1,5 @@
 {
-  "lastPublishedDate": "2026-12-18",
+  "lastPublishedDate": "2026-12-19",
   "history": [
     {
       "date": "2026-11-25",
@@ -105,6 +105,11 @@
       "date": "2026-12-18",
       "slug": "klarna-affirm-afterpay-merchant-fee-roi-calculator",
       "title": "BNPL Merchant Fee ROI"
+    },
+    {
+      "date": "2026-12-19",
+      "slug": "whatnot-live-auction-seller-fee-calculator",
+      "title": "Whatnot Seller Fee Calculator"
     }
   ]
 }

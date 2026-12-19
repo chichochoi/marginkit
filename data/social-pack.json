@@ -1,9 +1,38 @@
 {
-  "updatedAt": "2026-12-18T18:11:39.547Z",
+  "updatedAt": "2026-12-19T17:41:09.976Z",
   "rssFeedUrl": "https://chichochoi.github.io/marginkit/rss.xml",
   "promoKitUrl": "https://chichochoi.github.io/marginkit/promo-kit/",
-  "count": 29,
+  "count": 30,
   "items": [
+    {
+      "slug": "whatnot-live-auction-seller-fee-calculator",
+      "shortTitle": "Whatnot Seller Fee Calculator",
+      "title": "Whatnot Seller Fee & Live Profit Calculator (2026)",
+      "category": "ecommerce",
+      "updatedAt": "2026-12-19",
+      "url": "https://chichochoi.github.io/marginkit/tools/whatnot-live-auction-seller-fee-calculator/",
+      "ogImageUrl": "https://chichochoi.github.io/marginkit/og/whatnot-live-auction-seller-fee-calculator.svg",
+      "pinImageUrl": "https://chichochoi.github.io/marginkit/pins/whatnot-live-auction-seller-fee-calculator.svg",
+      "sampleInputs": "Item Sale / Winning Bid Price: $50, Category Commission Tier: Standard Categories (8% Commission)",
+      "kpiSummary": "Net Profit: $24.48 | Net Margin: 48.96% | Total Whatnot Fees: $6.02",
+      "rssSummary": "Most operators underestimate hidden fee stacking on Whatnot Seller Fee. Baseline (Item Sale / Winning Bid Price: $50, Category Commission Tier: Standard Categories (8% Commission)) → Net Profit:… Tip: Watch the $0.30 + shipping processing drag on $1–$5 starts: Because the 2.9% + $0.30 processing fee hits buyer shipping and sales…",
+      "threadsBluesky": "Most operators underestimate hidden fee stacking on Whatnot Seller Fee. Baseline (Item Sale / Winning Bid Price: $50, Category Commission Tier: Standard Categories (8% Commission)) → Net Profit:…\n\nFree 2026 interactive breakdown: https://chichochoi.github.io/marginkit/tools/whatnot-live-auction-seller-fee-calculator/\n#EcommerceSeller #ProfitMargins",
+      "pinterest": {
+        "board": "Etsy, Amazon & E-Commerce Seller Margins",
+        "title": "Whatnot Seller Fee Calculator (2026 US Fee & Profit Cheat Sheet)",
+        "description": "Calculate 2026 Whatnot seller fees (8% standard or 4% coins), 2.9% + $0.30 processing on item, shipping, and tax, plus net profit margin per auction. Baseline (Item Sale / Winning Bid Price: $50, Category Commission Tier: Standard Categories (8% Commission)) → Net Profit: $24.48 | Net Margin: 48.96% | Total Whatnot Fees: $6.02. Pro tip: Watch the $0.30 + shipping processing drag on $1–$5 starts: Because the 2.9% + $0.30 processing fee hits buyer shipping and sales tax too, a $3 auctio…",
+        "link": "https://chichochoi.github.io/marginkit/tools/whatnot-live-auction-seller-fee-calculator/",
+        "imageUrl": "https://chichochoi.github.io/marginkit/pins/whatnot-live-auction-seller-fee-calculator.svg"
+      },
+      "reddit": {
+        "subreddits": [
+          "r/ecommerce",
+          "r/smallbusiness"
+        ],
+        "title": "2026 US Math Breakdown: Whatnot Seller Fee Calculator (Exact Order of Operations + Sample Scenario)",
+        "bodyMarkdown": "Put together a clean 2026 breakdown for anyone modeling **Whatnot Seller Fee Calculator** unit economics (Item Sale / Winning Bid Price: $50, Category Commission Tier: Standard Categories (8% Commission)):\n\n### 1. Baseline Numbers\n- **Summary:** Net Profit: $24.48 | Net Margin: 48.96% | Total Whatnot Fees: $6.02\n- **Verdict:** Healthy Whatnot margin — You keep $43.98 after $6.02 in Whatnot fees (12.0% of hammer price) and net $24.48 (49.0% margin).\n\n| Component | Amount | Share |\n| :--- | ---: | ---: |\n| Net Profit | $24.48 | 48.96% |\n| Whatnot Commission | $4.00 | 8.0% |\n| Processing (2.9% + $0.30) | $2.02 | 4.04% |\n| COGS & Supplies | $19.50 | 39.0% |\n\n### 2. Order of Operations\n1. Commissionable Price = min(Sale Price, $1,500) if $1,500 cap applies, otherwise full Sale Price\n2. Whatnot Commission = Commissionable Price × (8% Standard or 4% Coins & Money)\n3. Processing Base = Sale Price + Buyer Shipping + ((Sale Price + Buyer Shipping) × Sales Tax %)\n4. Payment Processing Fee = (Processing Base × 2.9%) + $0.30\n5. Net Profit = Sale Price - Whatnot Commission - Payment Processing Fee - COGS - Supplies\n\n### 3. Practical Margin Takeaways\n- **Watch the $0.30 + shipping processing drag on $1–$5 starts:** Because the 2.9% + $0.30 processing fee hits buyer shipping and sales tax too, a $3 auction win with $5 shipping and tax loses roughly $0.79 (over 26%) to fees before COGS.\n- **Use bundled shipping weights to cut per-order $0.30 fees:** Encouraging buyers to bundle multiple wins in a single show combines orders and reduces the $0.30 per-transaction processing hit across your stream.\n- **Verify category eligibility for the $1,500 commission cap:** Listing high-end cards under Sports Singles (not breaks) or Coins & Money triggers 0% Whatnot commission above $1,500, though 2.9% processing still applies to the full ticket.\n\n*(If you want to plug in your own SKU/retainer numbers in the browser, I put the free interactive version here: https://chichochoi.github.io/marginkit/tools/whatnot-live-auction-seller-fee-calculator/)*"
+      }
+    },
     {
       "slug": "klarna-affirm-afterpay-merchant-fee-roi-calculator",
       "shortTitle": "BNPL Merchant Fee ROI",

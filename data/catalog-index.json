@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-18T18:11:39.553Z",
-  "publishedCount": 29,
-  "stagedCount": 6,
+  "updatedAt": "2026-12-19T17:41:09.981Z",
+  "publishedCount": 30,
+  "stagedCount": 5,
   "published": [
     {
       "slug": "airbnb-vrbo-host-net-payout-calculator",
@@ -172,6 +172,12 @@
       "updatedAt": "2026-11-25"
     },
     {
+      "slug": "whatnot-live-auction-seller-fee-calculator",
+      "shortTitle": "Whatnot Seller Fee Calculator",
+      "category": "ecommerce",
+      "updatedAt": "2026-12-19"
+    },
+    {
       "slug": "youtube-rpm-sponsorship-rate-calculator",
       "shortTitle": "YouTube RPM & Sponsor Calculator",
       "category": "creator",
@@ -208,12 +214,6 @@
       "shortTitle": "Walmart & WFS Profit Calculator",
       "category": "ecommerce",
       "queuedOrder": 24
-    },
-    {
-      "slug": "whatnot-live-auction-seller-fee-calculator",
-      "shortTitle": "Whatnot Seller Fee Calculator",
-      "category": "ecommerce",
-      "queuedOrder": 22
     }
   ]
 }

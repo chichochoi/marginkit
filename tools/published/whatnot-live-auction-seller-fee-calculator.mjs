@@ -6,7 +6,7 @@ export const meta = {
   metaDescription: "Calculate 2026 Whatnot seller fees (8% standard or 4% coins), 2.9% + $0.30 processing on item, shipping, and tax, plus net profit margin per auction.",
   heroSubtitle: "Estimate true take-home payout after Whatnot commission, full-order payment processing, COGS, and shipping supplies.",
   badge: "2026 US Rates",
-  updatedAt: "2026-12-12",
+  updatedAt: "2026-12-19",
   queuedOrder: 22,
   inputs: [
     {
