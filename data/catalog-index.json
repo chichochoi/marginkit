@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-20T11:16:52.438Z",
-  "publishedCount": 30,
-  "stagedCount": 7,
+  "updatedAt": "2026-12-20T17:50:00.267Z",
+  "publishedCount": 31,
+  "stagedCount": 6,
   "published": [
     {
       "slug": "airbnb-vrbo-host-net-payout-calculator",
@@ -118,6 +118,12 @@
       "updatedAt": "2026-12-17"
     },
     {
+      "slug": "stockx-goat-sneaker-resale-profit-calculator",
+      "shortTitle": "StockX vs. GOAT Profit Calculator",
+      "category": "ecommerce",
+      "updatedAt": "2026-12-20"
+    },
+    {
       "slug": "stripe-paypal-fee-calculator",
       "shortTitle": "Stripe & PayPal Fee Calculator",
       "category": "payments",
@@ -208,12 +214,6 @@
       "shortTitle": "Solo 401(k) vs. SEP-IRA",
       "category": "tax",
       "queuedOrder": 28
-    },
-    {
-      "slug": "stockx-goat-sneaker-resale-profit-calculator",
-      "shortTitle": "StockX vs. GOAT Profit Calculator",
-      "category": "ecommerce",
-      "queuedOrder": 23
     },
     {
       "slug": "substack-vs-beehiiv-newsletter-profit-calculator",

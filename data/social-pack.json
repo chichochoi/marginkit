@@ -1,9 +1,38 @@
 {
-  "updatedAt": "2026-12-20T11:16:52.406Z",
+  "updatedAt": "2026-12-20T17:50:00.258Z",
   "rssFeedUrl": "https://chichochoi.github.io/marginkit/rss.xml",
   "promoKitUrl": "https://chichochoi.github.io/marginkit/promo-kit/",
-  "count": 30,
+  "count": 31,
   "items": [
+    {
+      "slug": "stockx-goat-sneaker-resale-profit-calculator",
+      "shortTitle": "StockX vs. GOAT Profit Calculator",
+      "title": "StockX vs. GOAT Sneaker Resale Profit Calculator (2026)",
+      "category": "ecommerce",
+      "updatedAt": "2026-12-20",
+      "url": "https://chichochoi.github.io/marginkit/tools/stockx-goat-sneaker-resale-profit-calculator/",
+      "ogImageUrl": "https://chichochoi.github.io/marginkit/og/stockx-goat-sneaker-resale-profit-calculator.svg",
+      "pinImageUrl": "https://chichochoi.github.io/marginkit/pins/stockx-goat-sneaker-resale-profit-calculator.svg",
+      "sampleInputs": "Target Sale Price: $280, Sneaker Cost (Retail / Buy Price): $180",
+      "kpiSummary": "StockX Net Profit: $61.40 | StockX Net Profit: $61.40 | GOAT Net Profit: $61.20",
+      "rssSummary": "Most operators underestimate hidden fee stacking on StockX vs. GOAT Profit. Baseline (Target Sale Price: $280, Sneaker Cost (Retail / Buy Price): $180) → StockX Net Profit: $61.40 | StockX Net P… Tip: Level 1 StockX vs. GOAT is nearly a tie at 12%: StockX Level 1 charges 9% + 3% (12% total), while GOAT charges 9.5% upfront plus…",
+      "threadsBluesky": "Most operators underestimate hidden fee stacking on StockX vs. GOAT Profit. Baseline (Target Sale Price: $280, Sneaker Cost (Retail / Buy Price): $180) → StockX Net Profit: $61.40 | StockX Net P…\n\nFree 2026 interactive breakdown: https://chichochoi.github.io/marginkit/tools/stockx-goat-sneaker-resale-profit-calculator/\n#EcommerceSeller #ProfitMargins",
+      "pinterest": {
+        "board": "Etsy, Amazon & E-Commerce Seller Margins",
+        "title": "StockX vs. GOAT Profit Calculator (2026 US Fee & Profit Cheat Sheet)",
+        "description": "Compare StockX Seller Level 1-5 fees vs. GOAT commission, shipping, and 2.9% cash-out fees to find your highest 2026 US sneaker resale net profit. Baseline (Target Sale Price: $280, Sneaker Cost (Retail / Buy Price): $180) → StockX Net Profit: $61.40 | StockX Net Profit: $61.40 | GOAT Net Profit: $61.20. Pro tip: Level 1 StockX vs. GOAT is nearly a tie at 12%: StockX Level 1 charges 9% + 3% (12% total), while GOAT charges 9.5% upfront plus 2.9% on the remaining 90.5% payout (~12.12% e…",
+        "link": "https://chichochoi.github.io/marginkit/tools/stockx-goat-sneaker-resale-profit-calculator/",
+        "imageUrl": "https://chichochoi.github.io/marginkit/pins/stockx-goat-sneaker-resale-profit-calculator.svg"
+      },
+      "reddit": {
+        "subreddits": [
+          "r/ecommerce",
+          "r/smallbusiness"
+        ],
+        "title": "2026 US Math Breakdown: StockX vs. GOAT Profit Calculator (Exact Order of Operations + Sample Scenario)",
+        "bodyMarkdown": "Put together a clean 2026 breakdown for anyone modeling **StockX vs. GOAT Profit Calculator** unit economics (Target Sale Price: $280, Sneaker Cost (Retail / Buy Price): $180):\n\n### 1. Baseline Numbers\n- **Summary:** StockX Net Profit: $61.40 | StockX Net Profit: $61.40 | GOAT Net Profit: $61.20\n- **Verdict:** StockX wins by $0.20 — StockX nets $61.40 (21.9% margin) vs. GOAT at $61.20 (21.9% margin).\n\n| Component | Amount | Share |\n| :--- | ---: | ---: |\n| StockX Net Profit | $61.40 | 21.93% |\n| StockX Transaction Fee | $25.20 | 9.0% |\n| Payment Processing (3%) | $8.40 | 3.0% |\n| Pair Cost & Shipping | $185.00 | 66.07% |\n\n### 2. Order of Operations\n1. StockX Variable Fees = max($5.00 US minimum, Sale Price × (Level Rate [7.0%–9.0%] + 3.0% Processing))\n2. StockX Net Profit = Sale Price - StockX Variable Fees - StockX Shipping ($5.00) - Sneaker Cost\n3. GOAT Post-Sale Balance = Sale Price - (Sale Price × GOAT Commission [9.5%–25.0%]) - GOAT Shipping ($5.00 or $0 Drop-Off)\n4. GOAT Net Profit = GOAT Post-Sale Balance - (GOAT Post-Sale Balance × 2.9% Cash-Out Fee if withdrawn) - Sneaker Cost\n\n### 3. Practical Margin Takeaways\n- **Level 1 StockX vs. GOAT is nearly a tie at 12%:** StockX Level 1 charges 9% + 3% (12% total), while GOAT charges 9.5% upfront plus 2.9% on the remaining 90.5% payout (~12.12% effective before shipping). Compare live bid prices before picking a platform.\n- **Use GOAT credit to dodge the 2.9% cash-out fee:** If you source personal pairs or inventory on GOAT, keeping earnings in your GOAT balance waives the 2.9% withdrawal fee and immediately widens GOAT's margin advantage.\n- **Protect your 90+ GOAT seller rating:** Every cancelled order drops your GOAT score by 10 points; dipping below 90 bumps your commission from 9.5% straight to 15%, wiping out profit on low-margin flips.\n\n*(If you want to plug in your own SKU/retainer numbers in the browser, I put the free interactive version here: https://chichochoi.github.io/marginkit/tools/stockx-goat-sneaker-resale-profit-calculator/)*"
+      }
+    },
     {
       "slug": "whatnot-live-auction-seller-fee-calculator",
       "shortTitle": "Whatnot Seller Fee Calculator",

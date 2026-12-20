@@ -6,7 +6,7 @@ export const meta = {
   metaDescription: "Compare StockX Seller Level 1-5 fees vs. GOAT commission, shipping, and 2.9% cash-out fees to find your highest 2026 US sneaker resale net profit.",
   heroSubtitle: "Compare side-by-side take-home profit and net margin on StockX (Levels 1–5) versus GOAT (commission, shipping, and cash-out fees).",
   badge: "2026 US Rates",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-20",
   queuedOrder: 23,
   inputs: [
     {
