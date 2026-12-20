@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-19T17:41:09.981Z",
+  "updatedAt": "2026-12-20T11:16:52.438Z",
   "publishedCount": 30,
-  "stagedCount": 5,
+  "stagedCount": 7,
   "published": [
     {
       "slug": "airbnb-vrbo-host-net-payout-calculator",
@@ -192,10 +192,22 @@
       "queuedOrder": 27
     },
     {
+      "slug": "florida-1099-freelancer-tax-calculator",
+      "shortTitle": "Florida 1099 Tax Calculator",
+      "category": "tax",
+      "queuedOrder": 29
+    },
+    {
       "slug": "meta-ads-cpa-break-even-roas-calculator",
       "shortTitle": "Meta Ads Break-Even ROAS",
       "category": "ecommerce",
       "queuedOrder": 26
+    },
+    {
+      "slug": "solo-401k-sep-ira-tax-savings-calculator",
+      "shortTitle": "Solo 401(k) vs. SEP-IRA",
+      "category": "tax",
+      "queuedOrder": 28
     },
     {
       "slug": "stockx-goat-sneaker-resale-profit-calculator",
