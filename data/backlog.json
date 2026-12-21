@@ -208,5 +208,40 @@
     "title": "Stripe Connect Two-Sided Marketplace Margin Calculator",
     "targetKeywords": ["stripe connect fee calculator", "marketplace take rate calculator", "platform fee margin"],
     "formulaNotes": "Model marketplace GMV, platform take rate %, Stripe Connect $2/mo active account + 0.25% payout + 2.9% + $0.30 card fee."
+  },
+  {
+    "slug": "reverb-vs-ebay-music-gear-fee-calculator",
+    "category": "ecommerce",
+    "title": "Reverb vs. eBay Music Gear Seller Fee Calculator",
+    "targetKeywords": ["reverb seller fee calculator", "reverb vs ebay fees", "guitar resale profit calculator"],
+    "formulaNotes": "Compare Reverb 5% selling fee ($500 cap) + 2.99%/3.19% + $0.49 Reverb Payments on total order incl. sales tax vs eBay Musical Instruments 6.35%/13.6% + $0.30-$0.40."
+  },
+  {
+    "slug": "skool-vs-circle-community-fee-calculator",
+    "category": "creator",
+    "title": "Skool Hobby vs. Pro vs. Circle Community Fee Calculator",
+    "targetKeywords": ["skool fee calculator", "skool vs circle pricing", "paid community profit calculator"],
+    "formulaNotes": "Compare Skool Hobby ($9/mo + 10% + $0.30) vs Skool Pro ($99/mo + 2.9%/3.9% + $0.30) vs Circle ($89/$199 + 2%/1% + Stripe 2.9% + $0.30) across member MRR."
+  },
+  {
+    "slug": "irs-mileage-vs-actual-vehicle-deduction-calculator",
+    "category": "tax",
+    "title": "2026 IRS Mileage vs. Actual Vehicle Tax Deduction Calculator",
+    "targetKeywords": ["2026 irs mileage rate calculator", "standard mileage vs actual expenses", "1099 vehicle deduction"],
+    "formulaNotes": "Compare 2026 IRS business mileage rate (72.5¢/mi Jan-Jun, 76¢/mi Jul-Dec) against business-use % of gas, insurance, repairs, interest, and depreciation."
+  },
+  {
+    "slug": "wyzant-vs-outschool-tutor-payout-calculator",
+    "category": "freelance",
+    "title": "Wyzant vs. Outschool Online Tutor Net Payout Calculator",
+    "targetKeywords": ["wyzant 25 percent fee calculator", "outschool 30 percent fee", "online tutoring take home pay"],
+    "formulaNotes": "Compare Wyzant 25% platform cut (0% on referred students) vs Outschool 30% class fee per learner, prep hours, and effective hourly net rate."
+  },
+  {
+    "slug": "quickbooks-payments-vs-stripe-invoice-fee-calculator",
+    "category": "payments",
+    "title": "QuickBooks Payments vs. Stripe B2B Invoice Fee Calculator",
+    "targetKeywords": ["quickbooks payments fee calculator", "quickbooks ach vs stripe", "b2b invoice processing fee"],
+    "formulaNotes": "Compare QuickBooks Payments (2.99% card / 1% uncapped ACH) vs Stripe (2.9% + $0.30 card / 0.8% ACH capped at $5) across invoice size and payment mix."
   }
 ]
