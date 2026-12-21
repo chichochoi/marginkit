@@ -6,7 +6,7 @@ export const meta = {
   metaDescription: "Calculate 2026 Walmart Marketplace referral fees, WFS fulfillment and storage rates, Sponsored Search ad spend, and net unit margin.",
   heroSubtitle: "Estimate true per-unit profit on Walmart.com after tiered category referral fees, WFS pick-and-pack rates, storage, and ad spend.",
   badge: "2026 US Rates",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-21",
   queuedOrder: 24,
   inputs: [
     {

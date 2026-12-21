@@ -1,9 +1,38 @@
 {
-  "updatedAt": "2026-12-21T01:17:05.577Z",
+  "updatedAt": "2026-12-21T21:43:00.494Z",
   "rssFeedUrl": "https://chichochoi.github.io/marginkit/rss.xml",
   "promoKitUrl": "https://chichochoi.github.io/marginkit/promo-kit/",
-  "count": 31,
+  "count": 32,
   "items": [
+    {
+      "slug": "walmart-marketplace-seller-wfs-profit-calculator",
+      "shortTitle": "Walmart & WFS Profit Calculator",
+      "title": "Walmart Marketplace & WFS Profit Calculator (2026)",
+      "category": "ecommerce",
+      "updatedAt": "2026-12-21",
+      "url": "https://chichochoi.github.io/marginkit/tools/walmart-marketplace-seller-wfs-profit-calculator/",
+      "ogImageUrl": "https://chichochoi.github.io/marginkit/og/walmart-marketplace-seller-wfs-profit-calculator.svg",
+      "pinImageUrl": "https://chichochoi.github.io/marginkit/pins/walmart-marketplace-seller-wfs-profit-calculator.svg",
+      "sampleInputs": "Item Sale Price: $34.99, Buyer-Paid Shipping: $0",
+      "kpiSummary": "Net Profit: $9.80 | Net Margin: 28.0% | Walmart & WFS Fees: $10.29",
+      "rssSummary": "Most operators underestimate hidden fee stacking on Walmart & WFS Profit. Baseline (Item Sale Price: $34.99, Buyer-Paid Shipping: $0) → Net Profit: $9.80 | Net Margin: 28.0% | Walmart & WFS Fees… Tip: Clear the $35 Free-Shipping Threshold: WFS orders under $35 can carry buyer shipping charges or lower conversion, and items under…",
+      "threadsBluesky": "Most operators underestimate hidden fee stacking on Walmart & WFS Profit. Baseline (Item Sale Price: $34.99, Buyer-Paid Shipping: $0) → Net Profit: $9.80 | Net Margin: 28.0% | Walmart & WFS Fees…\n\nFree 2026 interactive breakdown: https://chichochoi.github.io/marginkit/tools/walmart-marketplace-seller-wfs-profit-calculator/\n#EcommerceSeller #ProfitMargins",
+      "pinterest": {
+        "board": "Etsy, Amazon & E-Commerce Seller Margins",
+        "title": "Walmart & WFS Profit Calculator (2026 US Fee & Profit Cheat Sheet)",
+        "description": "Calculate 2026 Walmart Marketplace referral fees, WFS fulfillment and storage rates, Sponsored Search ad spend, and net unit margin. Baseline (Item Sale Price: $34.99, Buyer-Paid Shipping: $0) → Net Profit: $9.80 | Net Margin: 28.0% | Walmart & WFS Fees: $10.29. Pro tip: Clear the $35 Free-Shipping Threshold: WFS orders under $35 can carry buyer shipping charges or lower conversion, and items under $10 incur a $1.00 WFS low-price fee. Bundling multipacks above $20–$35 lowers per-unit…",
+        "link": "https://chichochoi.github.io/marginkit/tools/walmart-marketplace-seller-wfs-profit-calculator/",
+        "imageUrl": "https://chichochoi.github.io/marginkit/pins/walmart-marketplace-seller-wfs-profit-calculator.svg"
+      },
+      "reddit": {
+        "subreddits": [
+          "r/ecommerce",
+          "r/smallbusiness"
+        ],
+        "title": "2026 US Math Breakdown: Walmart & WFS Profit Calculator (Exact Order of Operations + Sample Scenario)",
+        "bodyMarkdown": "Put together a clean 2026 breakdown for anyone modeling **Walmart & WFS Profit Calculator** unit economics (Item Sale Price: $34.99, Buyer-Paid Shipping: $0):\n\n### 1. Baseline Numbers\n- **Summary:** Net Profit: $9.80 | Net Margin: 28.0% | Walmart & WFS Fees: $10.29\n- **Verdict:** Healthy Walmart unit margin — Net profit is $9.80 per unit (28.0% margin) after $10.29 in Walmart & WFS fees.\n\n| Component | Amount | Share |\n| :--- | ---: | ---: |\n| Net Profit | $9.80 | 28.0% |\n| Referral Fee | $5.25 | 15.0% |\n| WFS Fulfillment & Storage | $5.05 | 14.42% |\n| COGS, Freight, Ads & Returns | $14.90 | 42.58% |\n\n### 2. Order of Operations\n1. Total Sales Price = Item Sale Price + Buyer-Paid Shipping\n2. Referral Fee = Total Sales Price × Category Rate (with tiered thresholds for Apparel, Beauty, Grocery, Accessories, Furniture, and Jewelry)\n3. WFS Fulfillment Fee = Weight-tier base ($3.45 <= 1 lb, $4.95 <= 2 lb, $5.45 <= 3 lb, $5.75 + $0.40/lb over 4 lb) + $1.00 if item price < $10\n4. WFS Storage Fee = Volume (cu ft) × ($0.80/mo base + $1.70/mo Q4 peak surcharge after 30 days + $6.20/mo aged surcharge after 12 months)\n5. Net Profit = Total Sales Price - Referral Fee - WFS Fees - COGS - Inbound/Self-Ship - Ad Spend - Return Buffer\n\n### 3. Practical Margin Takeaways\n- **Clear the $35 Free-Shipping Threshold:** WFS orders under $35 can carry buyer shipping charges or lower conversion, and items under $10 incur a $1.00 WFS low-price fee. Bundling multipacks above $20–$35 lowers per-unit fulfillment drag.\n- **Optimize Apparel & Beauty Price Breaks:** Pricing an Apparel SKU at $15.00 instead of $15.50 drops the Walmart referral fee from 10% to 5%. Beauty, Health, and Baby items at $10.00 or less qualify for 8% instead of 15%.\n- **Stage Q4 Inventory Close to 30 Days of Supply:** During October through December, WFS storage rises by $1.70/cu ft/mo on units stored past 30 days. Replenish in smaller, frequent inbound shipments to avoid peak storage surcharges.\n\n*(If you want to plug in your own SKU/retainer numbers in the browser, I put the free interactive version here: https://chichochoi.github.io/marginkit/tools/walmart-marketplace-seller-wfs-profit-calculator/)*"
+      }
+    },
     {
       "slug": "stockx-goat-sneaker-resale-profit-calculator",
       "shortTitle": "StockX vs. GOAT Profit Calculator",

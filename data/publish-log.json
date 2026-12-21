@@ -1,5 +1,5 @@
 {
-  "lastPublishedDate": "2026-12-20",
+  "lastPublishedDate": "2026-12-21",
   "history": [
     {
       "date": "2026-11-25",
@@ -115,6 +115,11 @@
       "date": "2026-12-20",
       "slug": "stockx-goat-sneaker-resale-profit-calculator",
       "title": "StockX vs. GOAT Profit Calculator"
+    },
+    {
+      "date": "2026-12-21",
+      "slug": "walmart-marketplace-seller-wfs-profit-calculator",
+      "title": "Walmart & WFS Profit Calculator"
     }
   ]
 }
