@@ -1,5 +1,5 @@
 {
-  "lastPublishedDate": "2026-12-21",
+  "lastPublishedDate": "2026-12-22",
   "history": [
     {
       "date": "2026-11-25",
@@ -120,6 +120,11 @@
       "date": "2026-12-21",
       "slug": "walmart-marketplace-seller-wfs-profit-calculator",
       "title": "Walmart & WFS Profit Calculator"
+    },
+    {
+      "date": "2026-12-22",
+      "slug": "substack-vs-beehiiv-newsletter-profit-calculator",
+      "title": "Substack vs. beehiiv Profit"
     }
   ]
 }

@@ -1,9 +1,38 @@
 {
-  "updatedAt": "2026-12-22T01:16:39.954Z",
+  "updatedAt": "2026-12-22T19:56:56.374Z",
   "rssFeedUrl": "https://chichochoi.github.io/marginkit/rss.xml",
   "promoKitUrl": "https://chichochoi.github.io/marginkit/promo-kit/",
-  "count": 32,
+  "count": 33,
   "items": [
+    {
+      "slug": "substack-vs-beehiiv-newsletter-profit-calculator",
+      "shortTitle": "Substack vs. beehiiv Profit",
+      "title": "Substack 10% Cut vs. beehiiv Flat SaaS Profit Calculator",
+      "category": "creator",
+      "updatedAt": "2026-12-22",
+      "url": "https://chichochoi.github.io/marginkit/tools/substack-vs-beehiiv-newsletter-profit-calculator/",
+      "ogImageUrl": "https://chichochoi.github.io/marginkit/og/substack-vs-beehiiv-newsletter-profit-calculator.svg",
+      "pinImageUrl": "https://chichochoi.github.io/marginkit/pins/substack-vs-beehiiv-newsletter-profit-calculator.svg",
+      "sampleInputs": "Paid Subscribers: 150, Monthly Subscription Price: $10",
+      "kpiSummary": "beehiiv Net Monthly Take-Home: $1,316.50 | Substack Net Monthly Take-Home: $1,251.00 | Monthly Profit Edge (beehiiv vs. Substack): $65.50",
+      "rssSummary": "Most operators underestimate hidden fee stacking on Substack vs. beehiiv Profit. Baseline (Paid Subscribers: 150, Monthly Subscription Price: $10) → beehiiv Net Monthly Take-Home: $1,316.50 | Su… Tip: Migrate right after crossing the 10.7% threshold: Because Substack's combined 10% platform fee and 0.7% Stripe Billing fee equals…",
+      "threadsBluesky": "Most operators underestimate hidden fee stacking on Substack vs. beehiiv Profit. Baseline (Paid Subscribers: 150, Monthly Subscription Price: $10) → beehiiv Net Monthly Take-Home: $1,316.50 | Su…\n\nFree 2026 interactive breakdown: https://chichochoi.github.io/marginkit/tools/substack-vs-beehiiv-newsletter-profit-calculator/\n#CreatorEconomy #NewsletterGrowth",
+      "pinterest": {
+        "board": "Creator Economy & Paid Newsletter Revenue",
+        "title": "Substack vs. beehiiv Profit (2026 US Fee & Profit Cheat Sheet)",
+        "description": "Compare Substack's 10% + 0.7% revenue share against beehiiv's 0% fee flat SaaS tiers and solve your exact paid newsletter MRR crossover in 2026. Baseline (Paid Subscribers: 150, Monthly Subscription Price: $10) → beehiiv Net Monthly Take-Home: $1,316.50 | Substack Net Monthly Take-Home: $1,251.00 | Monthly Profit Edge (beehiiv vs. Substack): $65.50. Pro tip: Migrate right after crossing the 10.7% threshold: Because Substack's combined 10% platform fee and 0.7% Stripe Billing fee equal…",
+        "link": "https://chichochoi.github.io/marginkit/tools/substack-vs-beehiiv-newsletter-profit-calculator/",
+        "imageUrl": "https://chichochoi.github.io/marginkit/pins/substack-vs-beehiiv-newsletter-profit-calculator.svg"
+      },
+      "reddit": {
+        "subreddits": [
+          "r/CreatorEconomy",
+          "r/SideProject"
+        ],
+        "title": "2026 US Math Breakdown: Substack vs. beehiiv Profit (Exact Order of Operations + Sample Scenario)",
+        "bodyMarkdown": "Put together a clean 2026 breakdown for anyone modeling **Substack vs. beehiiv Profit** unit economics (Paid Subscribers: 150, Monthly Subscription Price: $10):\n\n### 1. Baseline Numbers\n- **Summary:** beehiiv Net Monthly Take-Home: $1,316.50 | Substack Net Monthly Take-Home: $1,251.00 | Monthly Profit Edge (beehiiv vs. Substack): $65.50\n- **Verdict:** beehiiv wins by $65.50/mo — At $95/mo for beehiiv SaaS, your exact crossover is $887.85 in monthly recurring revenue (Substack charges 10.7% above Stripe checkout).\n\n| Component | Amount | Share |\n| :--- | ---: | ---: |\n| beehiiv Net Take-Home | $1,316.50 | 87.77% |\n| beehiiv Flat SaaS Fee | $95.00 | 6.33% |\n| Stripe Card Processing | $88.50 | 5.9% |\n\n### 2. Order of Operations\n1. Gross MRR = Paid Subscribers × Monthly Subscription Price\n2. Stripe Processing = (Gross MRR × 2.9%) + (Paid Subscribers × Fixed Txn Fee per Month)\n3. Substack Total Fees = (Gross MRR × 10.0%) + (Gross MRR × 0.7% Billing) + Stripe Processing\n4. beehiiv Total Costs = Flat SaaS Plan Fee (by List Size) + Stripe Processing\n5. Exact Crossover MRR = beehiiv Flat Monthly SaaS Fee ÷ 0.107\n\n### 3. Practical Margin Takeaways\n- **Migrate right after crossing the 10.7% threshold:** Because Substack's combined 10% platform fee and 0.7% Stripe Billing fee equals 10.7% of gross MRR, dividing your beehiiv SaaS plan cost by 0.107 gives the exact MRR where switching pays for itself.\n- **Prune cold free subscribers before upgrading beehiiv tiers:** beehiiv prices Lite and Pro plans on total active subscribers, not just paid readers. Cleaning unengaged free subscribers before crossing 2,500, 5,000, or 10,000 contacts can drop your monthly SaaS bill by $24–$80.\n- **Nudge readers toward annual plans to cut $0.30 fees:** On a $6/month tier, Stripe's fixed $0.30 fee consumes 5.0% of every monthly charge ($3.60/year per reader) versus just $0.30 once a year on an annual subscription.\n\n*(If you want to plug in your own SKU/retainer numbers in the browser, I put the free interactive version here: https://chichochoi.github.io/marginkit/tools/substack-vs-beehiiv-newsletter-profit-calculator/)*"
+      }
+    },
     {
       "slug": "walmart-marketplace-seller-wfs-profit-calculator",
       "shortTitle": "Walmart & WFS Profit Calculator",

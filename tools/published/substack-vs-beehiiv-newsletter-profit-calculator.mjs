@@ -8,7 +8,7 @@ export const meta = {
   heroSubtitle:
     "Model Substack's 10% platform cut plus 0.7% Stripe Billing fee against beehiiv's 2026 flat monthly SaaS tiers to find your exact MRR breakeven point.",
   badge: "2026 US Rates",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-22",
   queuedOrder: 25,
   inputs: [
     {
