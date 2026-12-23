@@ -1,5 +1,5 @@
 {
-  "lastPublishedDate": "2026-12-22",
+  "lastPublishedDate": "2026-12-23",
   "history": [
     {
       "date": "2026-11-25",
@@ -125,6 +125,11 @@
       "date": "2026-12-22",
       "slug": "substack-vs-beehiiv-newsletter-profit-calculator",
       "title": "Substack vs. beehiiv Profit"
+    },
+    {
+      "date": "2026-12-23",
+      "slug": "meta-ads-cpa-break-even-roas-calculator",
+      "title": "Meta Ads Break-Even ROAS"
     }
   ]
 }

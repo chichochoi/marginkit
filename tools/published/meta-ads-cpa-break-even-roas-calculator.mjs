@@ -8,7 +8,7 @@ export const meta = {
   heroSubtitle:
     "Find your exact Facebook & Instagram Ads break-even ROAS, max CPA ceiling, and profitable scaling targets per order.",
   badge: "2026 US Rates",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-23",
   queuedOrder: 26,
   inputs: [
     {

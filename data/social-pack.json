@@ -1,9 +1,38 @@
 {
-  "updatedAt": "2026-12-22T19:56:56.374Z",
+  "updatedAt": "2026-12-23T19:37:57.405Z",
   "rssFeedUrl": "https://chichochoi.github.io/marginkit/rss.xml",
   "promoKitUrl": "https://chichochoi.github.io/marginkit/promo-kit/",
-  "count": 33,
+  "count": 34,
   "items": [
+    {
+      "slug": "meta-ads-cpa-break-even-roas-calculator",
+      "shortTitle": "Meta Ads Break-Even ROAS",
+      "title": "Meta Ads Max CPA & Break-Even ROAS Calculator (2026)",
+      "category": "ecommerce",
+      "updatedAt": "2026-12-23",
+      "url": "https://chichochoi.github.io/marginkit/tools/meta-ads-cpa-break-even-roas-calculator/",
+      "ogImageUrl": "https://chichochoi.github.io/marginkit/og/meta-ads-cpa-break-even-roas-calculator.svg",
+      "pinImageUrl": "https://chichochoi.github.io/marginkit/pins/meta-ads-cpa-break-even-roas-calculator.svg",
+      "sampleInputs": "Average Order Value (AOV): $85, Product Cost (COGS): $24",
+      "kpiSummary": "Max Break-Even CPA: $47.34 | Break-Even ROAS (x): 1.8 | Target Scaling ROAS (x): 2.46",
+      "rssSummary": "Most operators underestimate hidden fee stacking on Meta Ads Break-Even ROAS. Baseline (Average Order Value (AOV): $85, Product Cost (COGS): $24) → Max Break-Even CPA: $47.34 | Break-Even ROAS (… Tip: Bid to contribution margin, not blended ROAS: Meta's default Purchase ROAS ignores COGS, shipping, and refunds. Set automated rul…",
+      "threadsBluesky": "Most operators underestimate hidden fee stacking on Meta Ads Break-Even ROAS. Baseline (Average Order Value (AOV): $85, Product Cost (COGS): $24) → Max Break-Even CPA: $47.34 | Break-Even ROAS (…\n\nFree 2026 interactive breakdown: https://chichochoi.github.io/marginkit/tools/meta-ads-cpa-break-even-roas-calculator/\n#EcommerceSeller #ProfitMargins",
+      "pinterest": {
+        "board": "Etsy, Amazon & E-Commerce Seller Margins",
+        "title": "Meta Ads Break-Even ROAS (2026 US Fee & Profit Cheat Sheet)",
+        "description": "Calculate your Meta Ads break-even ROAS, maximum allowable CPA, and target scaling ROAS after COGS, shipping, 2026 US payment fees, and refunds. Baseline (Average Order Value (AOV): $85, Product Cost (COGS): $24) → Max Break-Even CPA: $47.34 | Break-Even ROAS (x): 1.8 | Target Scaling ROAS (x): 2.46. Pro tip: Bid to contribution margin, not blended ROAS: Meta's default Purchase ROAS ignores COGS, shipping, and refunds. Set automated rules using your Break-Even CPA so high-shipping SKU…",
+        "link": "https://chichochoi.github.io/marginkit/tools/meta-ads-cpa-break-even-roas-calculator/",
+        "imageUrl": "https://chichochoi.github.io/marginkit/pins/meta-ads-cpa-break-even-roas-calculator.svg"
+      },
+      "reddit": {
+        "subreddits": [
+          "r/ecommerce",
+          "r/smallbusiness"
+        ],
+        "title": "2026 US Math Breakdown: Meta Ads Break-Even ROAS (Exact Order of Operations + Sample Scenario)",
+        "bodyMarkdown": "Put together a clean 2026 breakdown for anyone modeling **Meta Ads Break-Even ROAS** unit economics (Average Order Value (AOV): $85, Product Cost (COGS): $24):\n\n### 1. Baseline Numbers\n- **Summary:** Max Break-Even CPA: $47.34 | Break-Even ROAS (x): 1.8 | Target Scaling ROAS (x): 2.46\n- **Verdict:** Ready to scale Meta campaigns — At $28.00 CPA (3.04x ROAS), you keep $19.34/order (22.7% net margin) vs. 1.80x break-even.\n\n| Component | Amount | Share |\n| :--- | ---: | ---: |\n| Net Profit | $19.34 | 22.75% |\n| Meta Ad Spend (CPA) | $28.00 | 32.94% |\n| Payment Processing | $2.77 | 3.25% |\n| COGS & Shipping | $31.50 | 37.06% |\n| Refund Reserve | $3.40 | 4.0% |\n\n### 2. Order of Operations\n1. Payment Processing Fee = (AOV × Gateway Rate) + Fixed Per-Order Fee\n2. Refund Reserve = AOV × (Refund Rate % ÷ 100)\n3. Max Break-Even CPA = AOV − COGS − Fulfillment & Shipping − Payment Processing − Refund Reserve\n4. Break-Even ROAS = AOV ÷ Max Break-Even CPA\n5. Target Scaling ROAS = AOV ÷ (Max Break-Even CPA − (AOV × Target Net Margin %))\n\n### 3. Practical Margin Takeaways\n- **Bid to contribution margin, not blended ROAS:** Meta's default Purchase ROAS ignores COGS, shipping, and refunds. Set automated rules using your Break-Even CPA so high-shipping SKUs do not quietly burn cash.\n- **Raise AOV with bundles or free-shipping thresholds:** Because fulfillment ($7–$10) and fixed $0.30 gateway fees stay nearly flat, increasing AOV by 20% often expands Max Break-Even CPA by 30% or more.\n- **Account for 7-day click vs. 1-day view attribution:** If Meta Ads Manager reports inflated view-through conversions, add a 10–15% safety buffer above your Break-Even ROAS before scaling daily budgets.\n\n*(If you want to plug in your own SKU/retainer numbers in the browser, I put the free interactive version here: https://chichochoi.github.io/marginkit/tools/meta-ads-cpa-break-even-roas-calculator/)*"
+      }
+    },
     {
       "slug": "substack-vs-beehiiv-newsletter-profit-calculator",
       "shortTitle": "Substack vs. beehiiv Profit",
