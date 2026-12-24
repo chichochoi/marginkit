@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-24T01:16:20.348Z",
-  "publishedCount": 34,
-  "stagedCount": 7,
+  "updatedAt": "2026-12-24T19:34:23.923Z",
+  "publishedCount": 35,
+  "stagedCount": 6,
   "published": [
     {
       "slug": "airbnb-vrbo-host-net-payout-calculator",
@@ -38,6 +38,12 @@
       "shortTitle": "DoorDash & Uber Eats Margin",
       "category": "ecommerce",
       "updatedAt": "2026-12-16"
+    },
+    {
+      "slug": "dropshipping-aliexpress-tiktok-margin-calculator",
+      "shortTitle": "Dropshipping Margin Calculator",
+      "category": "ecommerce",
+      "updatedAt": "2026-12-24"
     },
     {
       "slug": "ebay-final-value-fee-calculator",
@@ -209,12 +215,6 @@
     }
   ],
   "staged": [
-    {
-      "slug": "dropshipping-aliexpress-tiktok-margin-calculator",
-      "shortTitle": "Dropshipping Margin Calculator",
-      "category": "ecommerce",
-      "queuedOrder": 27
-    },
     {
       "slug": "florida-1099-freelancer-tax-calculator",
       "shortTitle": "Florida 1099 Tax Calculator",

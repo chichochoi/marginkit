@@ -1,9 +1,38 @@
 {
-  "updatedAt": "2026-12-24T01:16:20.331Z",
+  "updatedAt": "2026-12-24T19:34:23.915Z",
   "rssFeedUrl": "https://chichochoi.github.io/marginkit/rss.xml",
   "promoKitUrl": "https://chichochoi.github.io/marginkit/promo-kit/",
-  "count": 34,
+  "count": 35,
   "items": [
+    {
+      "slug": "dropshipping-aliexpress-tiktok-margin-calculator",
+      "shortTitle": "Dropshipping Margin Calculator",
+      "title": "US Dropshipping Margin, Ad CPA & Refund Buffer Calculator",
+      "category": "ecommerce",
+      "updatedAt": "2026-12-24",
+      "url": "https://chichochoi.github.io/marginkit/tools/dropshipping-aliexpress-tiktok-margin-calculator/",
+      "ogImageUrl": "https://chichochoi.github.io/marginkit/og/dropshipping-aliexpress-tiktok-margin-calculator.svg",
+      "pinImageUrl": "https://chichochoi.github.io/marginkit/pins/dropshipping-aliexpress-tiktok-margin-calculator.svg",
+      "sampleInputs": "Product Sale Price: $49.99, Customer Shipping Paid: $0",
+      "kpiSummary": "Net Profit / Order: $13.74 | Net Margin: 27.49% | Break-Even ROAS: 1.68",
+      "rssSummary": "Most operators underestimate hidden fee stacking on Dropshipping Margin. Baseline (Product Sale Price: $49.99, Customer Shipping Paid: $0) → Net Profit / Order: $13.74 | Net Margin: 27.49% | Bre… Tip: Keep landed COGS under 30% of retail price: If AliExpress product plus shipping exceeds 30% of your sale price, paid Meta or TikT…",
+      "threadsBluesky": "Most operators underestimate hidden fee stacking on Dropshipping Margin. Baseline (Product Sale Price: $49.99, Customer Shipping Paid: $0) → Net Profit / Order: $13.74 | Net Margin: 27.49% | Bre…\n\nFree 2026 interactive breakdown: https://chichochoi.github.io/marginkit/tools/dropshipping-aliexpress-tiktok-margin-calculator/\n#EcommerceSeller #ProfitMargins",
+      "pinterest": {
+        "board": "Etsy, Amazon & E-Commerce Seller Margins",
+        "title": "Dropshipping Margin Calculator (2026 US Fee & Profit Cheat Sheet)",
+        "description": "Calculate true US dropshipping net profit, break-even ROAS, and contribution margin after supplier COGS, Shopify Payments fees, ad CPA, and refund reserves. Baseline (Product Sale Price: $49.99, Customer Shipping Paid: $0) → Net Profit / Order: $13.74 | Net Margin: 27.49% | Break-Even ROAS: 1.68. Pro tip: Keep landed COGS under 30% of retail price: If AliExpress product plus shipping exceeds 30% of your sale price, paid Meta or TikTok CPAs rarely leave enough margin to scale. #Ecommer…",
+        "link": "https://chichochoi.github.io/marginkit/tools/dropshipping-aliexpress-tiktok-margin-calculator/",
+        "imageUrl": "https://chichochoi.github.io/marginkit/pins/dropshipping-aliexpress-tiktok-margin-calculator.svg"
+      },
+      "reddit": {
+        "subreddits": [
+          "r/ecommerce",
+          "r/smallbusiness"
+        ],
+        "title": "2026 US Math Breakdown: Dropshipping Margin Calculator (Exact Order of Operations + Sample Scenario)",
+        "bodyMarkdown": "Put together a clean 2026 breakdown for anyone modeling **Dropshipping Margin Calculator** unit economics (Product Sale Price: $49.99, Customer Shipping Paid: $0):\n\n### 1. Baseline Numbers\n- **Summary:** Net Profit / Order: $13.74 | Net Margin: 27.49% | Break-Even ROAS: 1.68\n- **Verdict:** Healthy dropshipping margin — Net margin is 27.5% after ads and buffers, with a break-even ROAS of 1.68x.\n\n| Component | Amount | Share |\n| :--- | ---: | ---: |\n| Net Profit | $13.74 | 27.49% |\n| Ad Spend (CPA) | $16.00 | 32.01% |\n| Shopify Processing & Gateway | $1.75 | 3.5% |\n| Refund & Dispute Buffer | $2.50 | 5.0% |\n| Supplier COGS & Shipping | $16.00 | 32.01% |\n\n### 2. Order of Operations\n1. Gross Revenue = Product Sale Price + Customer Shipping Paid\n2. Processing & Gateway Fees = (Gross Revenue × Card Rate) + $0.30 + (Gross Revenue × Third-Party Rate)\n3. Refund & Dispute Buffer = (Gross Revenue × Refund Buffer %) + ($0.225 if chargeback buffer enabled)\n4. Break-Even ROAS = Gross Revenue ÷ (Gross Revenue - Supplier COGS - Fees - Buffers)\n5. Net Profit = Gross Revenue - Supplier COGS - Processing & Gateway Fees - Refund Buffer - Ad CPA\n\n### 3. Practical Margin Takeaways\n- **Keep landed COGS under 30% of retail price:** If AliExpress product plus shipping exceeds 30% of your sale price, paid Meta or TikTok CPAs rarely leave enough margin to scale.\n- **Use bundles to outrun the $0.30 fixed fee and CPA:** Raising average order value from $35 to $60 with quantity breaks spreads the same ad click cost and $0.30 fixed fee across higher gross revenue.\n- **Watch TikTok and AliExpress shipping delays:** Transit times over 10 days drive 'item not received' chargebacks; budget at least 5% for refunds plus Shopify's $15 dispute fee.\n\n*(If you want to plug in your own SKU/retainer numbers in the browser, I put the free interactive version here: https://chichochoi.github.io/marginkit/tools/dropshipping-aliexpress-tiktok-margin-calculator/)*"
+      }
+    },
     {
       "slug": "meta-ads-cpa-break-even-roas-calculator",
       "shortTitle": "Meta Ads Break-Even ROAS",

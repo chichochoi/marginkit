@@ -8,7 +8,7 @@ export const meta = {
   heroSubtitle:
     "Model your real per-order dropshipping profit after supplier shipping, Shopify processing, Meta or TikTok ad CPA, and dispute reserves.",
   badge: "2026 US Rates",
-  updatedAt: "2026-12-18",
+  updatedAt: "2026-12-24",
   queuedOrder: 27,
   inputs: [
     {
