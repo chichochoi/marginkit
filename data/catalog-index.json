@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-24T19:34:23.923Z",
+  "updatedAt": "2026-12-25T01:16:06.423Z",
   "publishedCount": 35,
-  "stagedCount": 6,
+  "stagedCount": 7,
   "published": [
     {
       "slug": "airbnb-vrbo-host-net-payout-calculator",
@@ -226,6 +226,12 @@
       "shortTitle": "Patreon vs. Ko-fi Fees",
       "category": "creator",
       "queuedOrder": 33
+    },
+    {
+      "slug": "podcast-sponsorship-cpm-revenue-calculator",
+      "shortTitle": "Podcast Sponsorship CPM",
+      "category": "creator",
+      "queuedOrder": 34
     },
     {
       "slug": "solo-401k-sep-ira-tax-savings-calculator",
