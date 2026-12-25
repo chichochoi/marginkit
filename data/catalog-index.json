@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-25T01:16:06.423Z",
-  "publishedCount": 35,
-  "stagedCount": 7,
+  "updatedAt": "2026-12-25T19:21:44.239Z",
+  "publishedCount": 36,
+  "stagedCount": 6,
   "published": [
     {
       "slug": "airbnb-vrbo-host-net-payout-calculator",
@@ -124,6 +124,12 @@
       "updatedAt": "2026-11-25"
     },
     {
+      "slug": "solo-401k-sep-ira-tax-savings-calculator",
+      "shortTitle": "Solo 401(k) vs. SEP-IRA",
+      "category": "tax",
+      "updatedAt": "2026-12-25"
+    },
+    {
       "slug": "square-pos-retail-fee-margin-calculator",
       "shortTitle": "Square POS Fee Calculator",
       "category": "payments",
@@ -232,12 +238,6 @@
       "shortTitle": "Podcast Sponsorship CPM",
       "category": "creator",
       "queuedOrder": 34
-    },
-    {
-      "slug": "solo-401k-sep-ira-tax-savings-calculator",
-      "shortTitle": "Solo 401(k) vs. SEP-IRA",
-      "category": "tax",
-      "queuedOrder": 28
     },
     {
       "slug": "turo-car-sharing-host-profit-calculator",

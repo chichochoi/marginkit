@@ -6,7 +6,7 @@ export const meta = {
   metaDescription: "Compare 2026 Solo 401(k) and SEP-IRA contribution limits, catch-up rules, and income tax savings for US 1099 freelancers, sole proprietors, and S-Corp owners.",
   heroSubtitle: "Calculate your maximum 2026 Solo 401(k) and SEP-IRA contributions, SECURE 2.0 catch-up room, and estimated tax savings.",
   badge: "2026 US Rates",
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-25",
   queuedOrder: 28,
   inputs: [
     {

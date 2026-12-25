@@ -1,9 +1,39 @@
 {
-  "updatedAt": "2026-12-25T01:16:06.406Z",
+  "updatedAt": "2026-12-25T19:21:44.229Z",
   "rssFeedUrl": "https://chichochoi.github.io/marginkit/rss.xml",
   "promoKitUrl": "https://chichochoi.github.io/marginkit/promo-kit/",
-  "count": 35,
+  "count": 36,
   "items": [
+    {
+      "slug": "solo-401k-sep-ira-tax-savings-calculator",
+      "shortTitle": "Solo 401(k) vs. SEP-IRA",
+      "title": "Solo 401(k) vs. SEP-IRA Tax Savings Calculator (2026)",
+      "category": "tax",
+      "updatedAt": "2026-12-25",
+      "url": "https://chichochoi.github.io/marginkit/tools/solo-401k-sep-ira-tax-savings-calculator/",
+      "ogImageUrl": "https://chichochoi.github.io/marginkit/og/solo-401k-sep-ira-tax-savings-calculator.svg",
+      "pinImageUrl": "https://chichochoi.github.io/marginkit/pins/solo-401k-sep-ira-tax-savings-calculator.svg",
+      "sampleInputs": "Business Structure: Sole Prop / Single-Member LLC (Schedule C), Net Profit or S-Corp W-2 Salary: $120,000",
+      "kpiSummary": "Solo 401(k) Max Contribution: $46,804.45 | SEP-IRA Max Contribution: $22,304.45 | Solo 401(k) Tax Savings: $11,233.07",
+      "rssSummary": "Most operators underestimate hidden fee stacking on Solo 401(k) vs. SEP-IRA. Baseline (Business Structure: Sole Prop / Single-Member LLC (Schedule C), Net Profit or S-Corp W-2 Salary: $120,000)… Tip: Solo 401(k) beats SEP-IRA below $360,000 income: Because a Solo 401(k) adds the $24,500 employee elective deferral on top of the…",
+      "threadsBluesky": "Most operators underestimate hidden fee stacking on Solo 401(k) vs. SEP-IRA. Baseline (Business Structure: Sole Prop / Single-Member LLC (Schedule C), Net Profit or S-Corp W-2 Salary: $120,000)…\n\nFree 2026 interactive breakdown: https://chichochoi.github.io/marginkit/tools/solo-401k-sep-ira-tax-savings-calculator/\n#1099Tax #SmallBusinessTax",
+      "pinterest": {
+        "board": "US 1099 & Small Business Tax Planning",
+        "title": "Solo 401(k) vs. SEP-IRA (2026 US Fee & Profit Cheat Sheet)",
+        "description": "Compare 2026 Solo 401(k) and SEP-IRA contribution limits, catch-up rules, and income tax savings for US 1099 freelancers, sole proprietors, and S-Corp owners. Baseline (Business Structure: Sole Prop / Single-Member LLC (Schedule C), Net Profit or S-Corp W-2 Salary: $120,000) → Solo 401(k) Max Contribution: $46,804.45 | SEP-IRA Max Contribution: $22,304.45 | Solo 401(k) Tax Savings: $11,233.07. Pro tip: Solo 401(k) beats SEP-IRA below $360,000 income: Because a Solo 401(k) adds the $24…",
+        "link": "https://chichochoi.github.io/marginkit/tools/solo-401k-sep-ira-tax-savings-calculator/",
+        "imageUrl": "https://chichochoi.github.io/marginkit/pins/solo-401k-sep-ira-tax-savings-calculator.svg"
+      },
+      "reddit": {
+        "subreddits": [
+          "r/smallbusiness",
+          "r/tax",
+          "r/freelance"
+        ],
+        "title": "2026 US Math Breakdown: Solo 401(k) vs. SEP-IRA (Exact Order of Operations + Sample Scenario)",
+        "bodyMarkdown": "Put together a clean 2026 breakdown for anyone modeling **Solo 401(k) vs. SEP-IRA** unit economics (Business Structure: Sole Prop / Single-Member LLC (Schedule C), Net Profit or S-Corp W-2 Salary: $120,000):\n\n### 1. Baseline Numbers\n- **Summary:** Solo 401(k) Max Contribution: $46,804.45 | SEP-IRA Max Contribution: $22,304.45 | Solo 401(k) Tax Savings: $11,233.07\n- **Verdict:** Solo 401(k) unlocks more tax shelter — A Solo 401(k) lets you contribute $24,500 more than a SEP-IRA, saving an extra $5,880 in taxes.\n\n| Component | Amount | Share |\n| :--- | ---: | ---: |\n| Employee Elective Deferral | $24,500.00 | 52.35% |\n| Employer Profit-Sharing | $22,304.45 | 47.65% |\n| Catch-Up Contribution | $0.00 | 0.0% |\n| Estimated Tax Savings | $11,233.07 | 24.0% |\n| After-Tax Out-of-Pocket Cost | $35,571.39 | 76.0% |\n\n### 2. Order of Operations\n1. Sole Prop Adjusted Net Earnings = Schedule C Net Profit − (50% × 2026 Self-Employment Tax using $184,500 SS wage base)\n2. SEP-IRA Max = min($72,000, 20% × min(Adjusted Net Earnings, $360,000)) for Sole Prop, or 25% of W-2 wages for S-Corp\n3. Solo 401(k) Employee Deferral = up to $24,500 (minus other W-2 401(k) deferrals) + applicable 2026 catch-up ($8,000 or $11,250)\n4. Solo 401(k) Employer Profit-Sharing = min(20% Adjusted Net or 25% W-2, $72,000 − Base Deferral, remaining earned income)\n\n### 3. Practical Margin Takeaways\n- **Solo 401(k) beats SEP-IRA below $360,000 income:** Because a Solo 401(k) adds the $24,500 employee elective deferral on top of the 20% employer contribution, freelancers earning $60k–$250k can typically shelter up to $24,500 more than a SEP-IRA.\n- **Mind the day-job 401(k) deferral cap:** If you already contribute $24,500 to an employer 401(k), your Solo 401(k) employee deferral drops to $0—but you can still make the 20% employer profit-sharing contribution on your side income.\n- **Open your Solo 401(k) before December 31:** Under SECURE 2.0, sole proprietors can establish a Solo 401(k) up to the April tax deadline for employee deferrals in year one, though S-Corp owners must adopt the plan by December 31 to make W-2 deferrals.\n\n*(If you want to plug in your own SKU/retainer numbers in the browser, I put the free interactive version here: https://chichochoi.github.io/marginkit/tools/solo-401k-sep-ira-tax-savings-calculator/)*"
+      }
+    },
     {
       "slug": "dropshipping-aliexpress-tiktok-margin-calculator",
       "shortTitle": "Dropshipping Margin Calculator",
