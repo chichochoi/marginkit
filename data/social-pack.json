@@ -1,9 +1,39 @@
 {
-  "updatedAt": "2026-12-25T19:21:44.229Z",
+  "updatedAt": "2026-12-26T18:10:37.256Z",
   "rssFeedUrl": "https://chichochoi.github.io/marginkit/rss.xml",
   "promoKitUrl": "https://chichochoi.github.io/marginkit/promo-kit/",
-  "count": 36,
+  "count": 37,
   "items": [
+    {
+      "slug": "florida-1099-freelancer-tax-calculator",
+      "shortTitle": "Florida 1099 Tax Calculator",
+      "title": "Florida 1099 & Self-Employment Tax Calculator (2026)",
+      "category": "tax",
+      "updatedAt": "2026-12-26",
+      "url": "https://chichochoi.github.io/marginkit/tools/florida-1099-freelancer-tax-calculator/",
+      "ogImageUrl": "https://chichochoi.github.io/marginkit/og/florida-1099-freelancer-tax-calculator.svg",
+      "pinImageUrl": "https://chichochoi.github.io/marginkit/pins/florida-1099-freelancer-tax-calculator.svg",
+      "sampleInputs": "Annual 1099 Gross Revenue: $95,000, Deductible Business Expenses: $12,000",
+      "kpiSummary": "Net Take-Home Pay: $65,660.99 | Total Estimated Tax (FL $0): $17,339.01 | Quarterly 1040-ES Payment: $4,334.75",
+      "rssSummary": "Most operators underestimate hidden fee stacking on Florida 1099 Tax. Baseline (Annual 1099 Gross Revenue: $95,000, Deductible Business Expenses: $12,000) → Net Take-Home Pay: $65,660.99 | Total… Tip: Florida saves 4% to 13% vs. income-tax states: With 0% Florida personal income tax, a freelancer netting $100,000 keeps thousands…",
+      "threadsBluesky": "Most operators underestimate hidden fee stacking on Florida 1099 Tax. Baseline (Annual 1099 Gross Revenue: $95,000, Deductible Business Expenses: $12,000) → Net Take-Home Pay: $65,660.99 | Total…\n\nFree 2026 interactive breakdown: https://chichochoi.github.io/marginkit/tools/florida-1099-freelancer-tax-calculator/\n#1099Tax #SmallBusinessTax",
+      "pinterest": {
+        "board": "US 1099 & Small Business Tax Planning",
+        "title": "Florida 1099 Tax Calculator (2026 US Fee & Profit Cheat Sheet)",
+        "description": "Estimate 2026 Florida 1099 self-employment tax, federal income tax brackets, 20% QBI deduction, quarterly 1040-ES payments, and net take-home pay with 0% state tax. Baseline (Annual 1099 Gross Revenue: $95,000, Deductible Business Expenses: $12,000) → Net Take-Home Pay: $65,660.99 | Total Estimated Tax (FL $0): $17,339.01 | Quarterly 1040-ES Payment: $4,334.75. Pro tip: Florida saves 4% to 13% vs. income-tax states: With 0% Florida personal income tax, a freelancer netting $100,000 ke…",
+        "link": "https://chichochoi.github.io/marginkit/tools/florida-1099-freelancer-tax-calculator/",
+        "imageUrl": "https://chichochoi.github.io/marginkit/pins/florida-1099-freelancer-tax-calculator.svg"
+      },
+      "reddit": {
+        "subreddits": [
+          "r/smallbusiness",
+          "r/tax",
+          "r/freelance"
+        ],
+        "title": "2026 US Math Breakdown: Florida 1099 Tax Calculator (Exact Order of Operations + Sample Scenario)",
+        "bodyMarkdown": "Put together a clean 2026 breakdown for anyone modeling **Florida 1099 Tax Calculator** unit economics (Annual 1099 Gross Revenue: $95,000, Deductible Business Expenses: $12,000):\n\n### 1. Baseline Numbers\n- **Summary:** Net Take-Home Pay: $65,660.99 | Total Estimated Tax (FL $0): $17,339.01 | Quarterly 1040-ES Payment: $4,334.75\n- **Verdict:** 0% Florida state income tax advantage — Effective federal + SE tax rate is 20.9% on net profit. Set aside $4,335 per quarter for IRS 1040-ES.\n\n| Component | Amount | Share |\n| :--- | ---: | ---: |\n| Net Take-Home Pay | $65,660.99 | 69.12% |\n| Federal SE Tax (15.3%) | $11,727.53 | 12.34% |\n| Federal Income Tax | $5,611.48 | 5.91% |\n| Florida State Tax (0%) | $0.00 | 0.0% |\n| Business Expenses | $12,000.00 | 12.63% |\n\n### 2. Order of Operations\n1. Net 1099 Profit = Gross Revenue − Business Expenses\n2. Self-Employment Tax = (min(Net Profit × 0.9235, remaining $184,500 SS cap) × 12.4%) + (Net Profit × 0.9235 × 2.9%) + 0.9% Additional Medicare above $200k/$250k\n3. Taxable Income = AGI − 2026 Standard Deduction − Section 199A QBI Deduction (up to 20% of QBI or pre-QBI taxable income)\n4. Florida State Income Tax = $0 (0%); Quarterly 1040-ES = (SE Tax + Incremental Federal Income Tax) ÷ 4\n\n### 3. Practical Margin Takeaways\n- **Florida saves 4% to 13% vs. income-tax states:** With 0% Florida personal income tax, a freelancer netting $100,000 keeps thousands more annually than peers in California or New York—though federal 15.3% SE tax still applies from dollar one above $400.\n- **Check local Business Tax Receipts (BTR):** While Florida levies zero state personal income tax, many Florida counties and municipalities require an annual local Business Tax Receipt (typically $25–$150) for home-based freelancers.\n- **Pay quarterly 1040-ES on time:** If you expect to owe at least $1,000 in federal tax after withholding, submit quarterly estimated payments to IRS Direct Pay by April 15, June 15, September 15, and January 15.\n\n*(If you want to plug in your own SKU/retainer numbers in the browser, I put the free interactive version here: https://chichochoi.github.io/marginkit/tools/florida-1099-freelancer-tax-calculator/)*"
+      }
+    },
     {
       "slug": "solo-401k-sep-ira-tax-savings-calculator",
       "shortTitle": "Solo 401(k) vs. SEP-IRA",

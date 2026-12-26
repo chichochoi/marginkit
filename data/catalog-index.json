@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-25T19:21:44.239Z",
-  "publishedCount": 36,
-  "stagedCount": 6,
+  "updatedAt": "2026-12-26T18:10:37.262Z",
+  "publishedCount": 37,
+  "stagedCount": 5,
   "published": [
     {
       "slug": "airbnb-vrbo-host-net-payout-calculator",
@@ -62,6 +62,12 @@
       "shortTitle": "Fiverr Seller Fee Calculator",
       "category": "freelance",
       "updatedAt": "2026-12-14"
+    },
+    {
+      "slug": "florida-1099-freelancer-tax-calculator",
+      "shortTitle": "Florida 1099 Tax Calculator",
+      "category": "tax",
+      "updatedAt": "2026-12-26"
     },
     {
       "slug": "freelance-hourly-to-w2-rate-calculator",
@@ -221,12 +227,6 @@
     }
   ],
   "staged": [
-    {
-      "slug": "florida-1099-freelancer-tax-calculator",
-      "shortTitle": "Florida 1099 Tax Calculator",
-      "category": "tax",
-      "queuedOrder": 29
-    },
     {
       "slug": "patreon-vs-ko-fi-membership-fee-calculator",
       "shortTitle": "Patreon vs. Ko-fi Fees",

@@ -6,7 +6,7 @@ export const meta = {
   metaDescription: "Estimate 2026 Florida 1099 self-employment tax, federal income tax brackets, 20% QBI deduction, quarterly 1040-ES payments, and net take-home pay with 0% state tax.",
   heroSubtitle: "Calculate your 2026 Florida 1099 taxes, quarterly IRS 1040-ES payments, QBI deduction, and take-home pay with 0% state income tax.",
   badge: "2026 US Rates",
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-26",
   queuedOrder: 29,
   inputs: [
     {
