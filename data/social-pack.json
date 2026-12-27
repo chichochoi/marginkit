@@ -1,9 +1,38 @@
 {
-  "updatedAt": "2026-12-27T06:16:57.518Z",
+  "updatedAt": "2026-12-27T18:30:01.155Z",
   "rssFeedUrl": "https://chichochoi.github.io/marginkit/rss.xml",
   "promoKitUrl": "https://chichochoi.github.io/marginkit/promo-kit/",
-  "count": 37,
+  "count": 38,
   "items": [
+    {
+      "slug": "turo-car-sharing-host-profit-calculator",
+      "shortTitle": "Turo Host Profit Calculator",
+      "title": "Turo Host Plan Net Payout, Depreciation & ROI Calculator",
+      "category": "freelance",
+      "updatedAt": "2026-12-27",
+      "url": "https://chichochoi.github.io/marginkit/tools/turo-car-sharing-host-profit-calculator/",
+      "ogImageUrl": "https://chichochoi.github.io/marginkit/og/turo-car-sharing-host-profit-calculator.svg",
+      "pinImageUrl": "https://chichochoi.github.io/marginkit/pins/turo-car-sharing-host-profit-calculator.svg",
+      "sampleInputs": "Daily Rental Rate: $75, Booked Days per Month: 18 days",
+      "kpiSummary": "Monthly Net Profit: $134.00 | Turo Host Payout: $1,176.00 | Net Margin: 9.12%",
+      "rssSummary": "Most operators underestimate hidden fee stacking on Turo Host Profit. Baseline (Daily Rental Rate: $75, Booked Days per Month: 18 days) → Monthly Net Profit: $134.00 | Turo Host Payout: $1,176.0… Tip: Run the $12,500 plan break-even check: Under 2026 US Earnings Plans, each 10% jump in host share adds $1,250 in damage responsibi…",
+      "threadsBluesky": "Most operators underestimate hidden fee stacking on Turo Host Profit. Baseline (Daily Rental Rate: $75, Booked Days per Month: 18 days) → Monthly Net Profit: $134.00 | Turo Host Payout: $1,176.0…\n\nFree 2026 interactive breakdown: https://chichochoi.github.io/marginkit/tools/turo-car-sharing-host-profit-calculator/\n#FreelanceLife #ConsultingRates",
+      "pinterest": {
+        "board": "Freelance Pricing & Independent Consulting",
+        "title": "Turo Host Profit Calculator (2026 US Fee & Profit Cheat Sheet)",
+        "description": "Compare Turo 90/80/70 and legacy 85/75/60 host plans in 2026. Calculate net monthly payout, depreciation, damage responsibility, and cash ROI. Baseline (Daily Rental Rate: $75, Booked Days per Month: 18 days) → Monthly Net Profit: $134.00 | Turo Host Payout: $1,176.00 | Net Margin: 9.12%. Pro tip: Run the $12,500 plan break-even check: Under 2026 US Earnings Plans, each 10% jump in host share adds $1,250 in damage responsibility. If a car earns over $12,500 in trip revenue between cla…",
+        "link": "https://chichochoi.github.io/marginkit/tools/turo-car-sharing-host-profit-calculator/",
+        "imageUrl": "https://chichochoi.github.io/marginkit/pins/turo-car-sharing-host-profit-calculator.svg"
+      },
+      "reddit": {
+        "subreddits": [
+          "r/freelance",
+          "r/consulting"
+        ],
+        "title": "2026 US Math Breakdown: Turo Host Profit Calculator (Exact Order of Operations + Sample Scenario)",
+        "bodyMarkdown": "Put together a clean 2026 breakdown for anyone modeling **Turo Host Profit Calculator** unit economics (Daily Rental Rate: $75, Booked Days per Month: 18 days):\n\n### 1. Baseline Numbers\n- **Summary:** Monthly Net Profit: $134.00 | Turo Host Payout: $1,176.00 | Net Margin: 9.12%\n- **Verdict:** Positive cash margin, watch utilization — Turo pays out $1176.00/mo (80% share, $1,500 damage responsibility), yielding 9.1% net margin and 26.8% annualized ROI.\n\n| Component | Amount | Share |\n| :--- | ---: | ---: |\n| Net Profit | $134.00 | 9.12% |\n| Turo Plan Fee | $294.00 | 20.0% |\n| Loan & Insurance | $660.00 | 44.9% |\n| Maintenance & Reserve | $162.00 | 11.02% |\n| Depreciation | $220.00 | 14.97% |\n\n### 2. Order of Operations\n1. Gross Trip Revenue = (Daily Rental Rate × Booked Days) + Monthly Delivery & Extras\n2. Turo Host Payout = Gross Trip Revenue × Host Share % (60% to 90% depending on plan)\n3. Variable & Fixed Costs = Auto Loan + Insurance + (Maintenance/Day × Booked Days) + Depreciation + Monthly Damage Reserve\n4. Monthly Net Profit = Turo Host Payout - Variable & Fixed Costs\n5. Annualized Cash ROI = ((Monthly Net Profit × 12) ÷ Cash Invested) × 100\n\n### 3. Practical Margin Takeaways\n- **Run the $12,500 plan break-even check:** Under 2026 US Earnings Plans, each 10% jump in host share adds $1,250 in damage responsibility. If a car earns over $12,500 in trip revenue between claims, the 90% plan usually beats 80%.\n- **Separate cash flow from depreciation:** If you include a full monthly loan payment and full depreciation together, remember loan principal builds equity while depreciation reflects market value loss.\n- **Price Extras and delivery to absorb host share:** Turo applies your host share to delivery fees and Extras (like child seats and prepaid fuel), whereas approved reimbursements for tolls, tickets, and smoking fees pay out at 100%.\n\n*(If you want to plug in your own SKU/retainer numbers in the browser, I put the free interactive version here: https://chichochoi.github.io/marginkit/tools/turo-car-sharing-host-profit-calculator/)*"
+      }
+    },
     {
       "slug": "florida-1099-freelancer-tax-calculator",
       "shortTitle": "Florida 1099 Tax Calculator",

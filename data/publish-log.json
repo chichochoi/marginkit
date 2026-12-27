@@ -1,5 +1,5 @@
 {
-  "lastPublishedDate": "2026-12-26",
+  "lastPublishedDate": "2026-12-27",
   "history": [
     {
       "date": "2026-11-25",
@@ -145,6 +145,11 @@
       "date": "2026-12-26",
       "slug": "florida-1099-freelancer-tax-calculator",
       "title": "Florida 1099 Tax Calculator"
+    },
+    {
+      "date": "2026-12-27",
+      "slug": "turo-car-sharing-host-profit-calculator",
+      "title": "Turo Host Profit Calculator"
     }
   ]
 }

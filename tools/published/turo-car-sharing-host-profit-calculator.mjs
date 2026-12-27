@@ -8,7 +8,7 @@ export const meta = {
   heroSubtitle:
     "Model true monthly car-sharing profit and cash-on-cash ROI across Turo US Earnings Plans after loan, insurance, maintenance, and depreciation.",
   badge: "2026 US Rates",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-27",
   queuedOrder: 30,
   inputs: [
     {
