@@ -243,5 +243,40 @@
     "title": "QuickBooks Payments vs. Stripe B2B Invoice Fee Calculator",
     "targetKeywords": ["quickbooks payments fee calculator", "quickbooks ach vs stripe", "b2b invoice processing fee"],
     "formulaNotes": "Compare QuickBooks Payments (2.99% card / 1% uncapped ACH) vs Stripe (2.9% + $0.30 card / 0.8% ACH capped at $5) across invoice size and payment mix."
+  },
+  {
+    "slug": "tcgplayer-seller-fee-profit-calculator",
+    "category": "ecommerce",
+    "title": "TCGplayer Seller Fee & Direct Profit Calculator",
+    "targetKeywords": ["tcgplayer fee calculator", "tcgplayer seller commission", "tcgplayer direct fees"],
+    "formulaNotes": "Compare TCGplayer standard seller (10.75% capped at $75 + 2.5% + $0.30 processing) vs Pro (9.25%) vs Direct ($1.12/card >$2.49 or 50% <=$2.49 + 2.5%) on total order value."
+  },
+  {
+    "slug": "faire-wholesale-commission-margin-calculator",
+    "category": "ecommerce",
+    "title": "Faire Wholesale Commission & Payout Margin Calculator",
+    "targetKeywords": ["faire commission calculator", "faire wholesale fees", "faire direct vs marketplace"],
+    "formulaNotes": "Model Faire 15% commission + $10 new customer fee vs 0% Faire Direct orders, plus 1.9%/2.4%/3.5% + $0.30 payout speed processing."
+  },
+  {
+    "slug": "stan-store-vs-beacons-creator-fee-calculator",
+    "category": "creator",
+    "title": "Stan Store vs. Beacons Creator Store Fee Calculator",
+    "targetKeywords": ["stan store vs beacons", "beacons 9 percent fee", "creator store fee calculator"],
+    "formulaNotes": "Compare Stan Store ($29/$99/mo + 0% fee) against Beacons Free/Creator (9% fee + $0/$10/mo) and Creator Plus ($30/mo + 0% fee) plus 2.9% + $0.30 processing."
+  },
+  {
+    "slug": "rover-vs-wag-pet-sitter-payout-calculator",
+    "category": "freelance",
+    "title": "Rover vs. Wag! Pet Sitter Fee & Net Payout Calculator",
+    "targetKeywords": ["rover 20 percent fee calculator", "wag caregiver fee", "pet sitting take home pay"],
+    "formulaNotes": "Compare Rover 20% service fee (100% tips, or CA/pilot tiers) against Wag! ~40% platform cut, plus mileage/expenses and 1099 tax reserve."
+  },
+  {
+    "slug": "irs-home-office-simplified-vs-actual-calculator",
+    "category": "tax",
+    "title": "IRS Home Office Simplified vs. Actual Deduction Calculator",
+    "targetKeywords": ["home office deduction calculator 2026", "simplified vs actual home office", "form 8829 calculator"],
+    "formulaNotes": "Compare IRS simplified method ($5/sq ft up to 300 sq ft = $1,500 max) against Form 8829 actual business-use % of rent/mortgage interest, utilities, insurance, and depreciation."
   }
 ]
