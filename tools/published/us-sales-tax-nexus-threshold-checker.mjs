@@ -8,7 +8,7 @@ export const meta = {
   heroSubtitle:
     "Test whether your direct and marketplace sales trigger 2026 US state economic nexus thresholds.",
   badge: "2026 US Rules",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-28",
   queuedOrder: 31,
   inputs: [
     {

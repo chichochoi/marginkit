@@ -1,9 +1,39 @@
 {
-  "updatedAt": "2026-12-28T11:16:10.927Z",
+  "updatedAt": "2026-12-28T23:25:24.275Z",
   "rssFeedUrl": "https://chichochoi.github.io/marginkit/rss.xml",
   "promoKitUrl": "https://chichochoi.github.io/marginkit/promo-kit/",
-  "count": 38,
+  "count": 39,
   "items": [
+    {
+      "slug": "us-sales-tax-nexus-threshold-checker",
+      "shortTitle": "Sales Tax Nexus Checker",
+      "title": "US Multi-State Economic Sales Tax Nexus Checker",
+      "category": "tax",
+      "updatedAt": "2026-12-28",
+      "url": "https://chichochoi.github.io/marginkit/tools/us-sales-tax-nexus-threshold-checker/",
+      "ogImageUrl": "https://chichochoi.github.io/marginkit/og/us-sales-tax-nexus-threshold-checker.svg",
+      "pinImageUrl": "https://chichochoi.github.io/marginkit/pins/us-sales-tax-nexus-threshold-checker.svg",
+      "sampleInputs": "State Threshold Rule Profile: FL / IL / CO / PA ($100K direct sales only), Annual Direct DTC Sales: $65,000",
+      "kpiSummary": "Qualifying State Sales: $65,000.00 | Sales Threshold Used: 65.0% | Order Test (Not Used): 0.0%",
+      "rssSummary": "Most operators underestimate hidden fee stacking on Sales Tax Nexus Checker. Baseline (State Threshold Rule Profile: FL / IL / CO / PA ($100K direct sales only), Annual Direct DTC Sales: $65,000… Tip: Separate direct vs. marketplace volume: States like Florida, Illinois, Colorado, and Pennsylvania exclude Amazon or Etsy orders w…",
+      "threadsBluesky": "Most operators underestimate hidden fee stacking on Sales Tax Nexus Checker. Baseline (State Threshold Rule Profile: FL / IL / CO / PA ($100K direct sales only), Annual Direct DTC Sales: $65,000…\n\nFree 2026 interactive breakdown: https://chichochoi.github.io/marginkit/tools/us-sales-tax-nexus-threshold-checker/\n#1099Tax #SmallBusinessTax",
+      "pinterest": {
+        "board": "US 1099 & Small Business Tax Planning",
+        "title": "Sales Tax Nexus Checker (2026 US Fee & Profit Cheat Sheet)",
+        "description": "Check US state economic sales tax nexus across $100K, $250K, $500K, and 200-transaction thresholds. Compare direct DTC vs marketplace facilitator sales for 2026. Baseline (State Threshold Rule Profile: FL / IL / CO / PA ($100K direct sales only), Annual Direct DTC Sales: $65,000) → Qualifying State Sales: $65,000.00 | Sales Threshold Used: 65.0% | Order Test (Not Used): 0.0%. Pro tip: Separate direct vs. marketplace volume: States like Florida, Illinois, Colorado, and Pennsylvania exc…",
+        "link": "https://chichochoi.github.io/marginkit/tools/us-sales-tax-nexus-threshold-checker/",
+        "imageUrl": "https://chichochoi.github.io/marginkit/pins/us-sales-tax-nexus-threshold-checker.svg"
+      },
+      "reddit": {
+        "subreddits": [
+          "r/smallbusiness",
+          "r/tax",
+          "r/freelance"
+        ],
+        "title": "2026 US Math Breakdown: Sales Tax Nexus Checker (Exact Order of Operations + Sample Scenario)",
+        "bodyMarkdown": "Put together a clean 2026 breakdown for anyone modeling **Sales Tax Nexus Checker** unit economics (State Threshold Rule Profile: FL / IL / CO / PA ($100K direct sales only), Annual Direct DTC Sales: $65,000):\n\n### 1. Baseline Numbers\n- **Summary:** Qualifying State Sales: $65,000.00 | Sales Threshold Used: 65.0% | Order Test (Not Used): 0.0%\n- **Verdict:** Below economic nexus threshold — FL / IL / CO / PA qualifying sales are $65,000 ($35,000 below the $100,000 limit).\n\n| Component | Amount | Share |\n| :--- | ---: | ---: |\n| Direct DTC Sales | $65,000.00 | 42.01% |\n| Marketplace Sales (Platform Collects) | $85,000.00 | 54.94% |\n| Est. Direct Sales Tax Exposure | $4,712.50 | 3.05% |\n\n### 2. Order of Operations\n1. Qualifying Sales = Direct Sales + (Marketplace Sales if state includes facilitator sales, else $0)\n2. Qualifying Orders = Direct Orders + (Marketplace Orders if state includes facilitator sales, else 0)\n3. Economic Nexus = Sales >= Sales Threshold (plus OR/AND order rules where state still enforces a transaction test)\n4. Annual Direct Tax Exposure = Direct Sales × (Estimated State & Local Rate / 100)\n\n### 3. Practical Margin Takeaways\n- **Separate direct vs. marketplace volume:** States like Florida, Illinois, Colorado, and Pennsylvania exclude Amazon or Etsy orders when testing your $100K limit, while California, Texas, New York, and Washington count them toward your threshold.\n- **Watch out for 2026 transaction-rule repeals:** Over a dozen states including Illinois (Jan 2026), Kentucky (Aug 2026), Utah (Jul 2025), and South Dakota eliminated the 200-transaction rule, easing compliance for low-AOV sellers.\n- **Check physical FBA warehouse footprints:** Even $5,000 in sales triggers nexus if you hold inventory in an in-state 3PL, office, or fulfillment center, overriding economic thresholds.\n\n*(If you want to plug in your own SKU/retainer numbers in the browser, I put the free interactive version here: https://chichochoi.github.io/marginkit/tools/us-sales-tax-nexus-threshold-checker/)*"
+      }
+    },
     {
       "slug": "turo-car-sharing-host-profit-calculator",
       "shortTitle": "Turo Host Profit Calculator",

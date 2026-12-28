@@ -1,5 +1,5 @@
 {
-  "lastPublishedDate": "2026-12-27",
+  "lastPublishedDate": "2026-12-28",
   "history": [
     {
       "date": "2026-11-25",
@@ -150,6 +150,11 @@
       "date": "2026-12-27",
       "slug": "turo-car-sharing-host-profit-calculator",
       "title": "Turo Host Profit Calculator"
+    },
+    {
+      "date": "2026-12-28",
+      "slug": "us-sales-tax-nexus-threshold-checker",
+      "title": "Sales Tax Nexus Checker"
     }
   ]
 }

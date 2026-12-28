@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-28T11:16:10.944Z",
-  "publishedCount": 38,
-  "stagedCount": 7,
+  "updatedAt": "2026-12-28T23:25:24.281Z",
+  "publishedCount": 39,
+  "stagedCount": 6,
   "published": [
     {
       "slug": "airbnb-vrbo-host-net-payout-calculator",
@@ -116,6 +116,12 @@
       "shortTitle": "SaaS MRR, Churn & LTV Calculator",
       "category": "payments",
       "updatedAt": "2026-12-02"
+    },
+    {
+      "slug": "us-sales-tax-nexus-threshold-checker",
+      "shortTitle": "Sales Tax Nexus Checker",
+      "category": "tax",
+      "updatedAt": "2026-12-28"
     },
     {
       "slug": "shopify-chargeback-win-rate-roi-calculator",
@@ -262,12 +268,6 @@
       "shortTitle": "Stripe Connect Marketplace Margin",
       "category": "payments",
       "queuedOrder": 37
-    },
-    {
-      "slug": "us-sales-tax-nexus-threshold-checker",
-      "shortTitle": "Sales Tax Nexus Checker",
-      "category": "tax",
-      "queuedOrder": 31
     },
     {
       "slug": "wholesale-to-retail-keystone-margin-calculator",
