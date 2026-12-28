@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-27T18:30:01.160Z",
+  "updatedAt": "2026-12-28T11:16:10.944Z",
   "publishedCount": 38,
-  "stagedCount": 6,
+  "stagedCount": 7,
   "published": [
     {
       "slug": "airbnb-vrbo-host-net-payout-calculator",
@@ -256,6 +256,12 @@
       "shortTitle": "Podcast Sponsorship CPM",
       "category": "creator",
       "queuedOrder": 34
+    },
+    {
+      "slug": "stripe-connect-marketplace-take-rate-calculator",
+      "shortTitle": "Stripe Connect Marketplace Margin",
+      "category": "payments",
+      "queuedOrder": 37
     },
     {
       "slug": "us-sales-tax-nexus-threshold-checker",
