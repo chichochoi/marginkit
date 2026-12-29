@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T06:16:23.728Z",
-  "publishedCount": 39,
-  "stagedCount": 7,
+  "updatedAt": "2026-12-29T20:50:32.935Z",
+  "publishedCount": 40,
+  "stagedCount": 6,
   "published": [
     {
       "slug": "airbnb-vrbo-host-net-payout-calculator",
@@ -232,6 +232,12 @@
       "updatedAt": "2026-12-19"
     },
     {
+      "slug": "wholesale-to-retail-keystone-margin-calculator",
+      "shortTitle": "Wholesale & Keystone Margin",
+      "category": "ecommerce",
+      "updatedAt": "2026-12-29"
+    },
+    {
       "slug": "youtube-rpm-sponsorship-rate-calculator",
       "shortTitle": "YouTube RPM & Sponsor Calculator",
       "category": "creator",
@@ -274,12 +280,6 @@
       "shortTitle": "Stripe Connect Marketplace Margin",
       "category": "payments",
       "queuedOrder": 37
-    },
-    {
-      "slug": "wholesale-to-retail-keystone-margin-calculator",
-      "shortTitle": "Wholesale & Keystone Margin",
-      "category": "ecommerce",
-      "queuedOrder": 32
     }
   ]
 }

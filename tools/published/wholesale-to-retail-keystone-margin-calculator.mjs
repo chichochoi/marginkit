@@ -8,7 +8,7 @@ export const meta = {
   heroSubtitle:
     "Calculate wholesale price, keystone MSRP, distributor net price, and true gross margin from your landed unit cost.",
   badge: "2026 US Rates",
-  updatedAt: "2026-12-24",
+  updatedAt: "2026-12-29",
   queuedOrder: 32,
   inputs: [
     {

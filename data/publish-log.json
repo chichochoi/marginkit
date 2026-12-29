@@ -1,5 +1,5 @@
 {
-  "lastPublishedDate": "2026-12-28",
+  "lastPublishedDate": "2026-12-29",
   "history": [
     {
       "date": "2026-11-25",
@@ -155,6 +155,11 @@
       "date": "2026-12-28",
       "slug": "us-sales-tax-nexus-threshold-checker",
       "title": "Sales Tax Nexus Checker"
+    },
+    {
+      "date": "2026-12-29",
+      "slug": "wholesale-to-retail-keystone-margin-calculator",
+      "title": "Wholesale & Keystone Margin"
     }
   ]
 }

@@ -1,9 +1,38 @@
 {
-  "updatedAt": "2026-12-29T06:16:23.711Z",
+  "updatedAt": "2026-12-29T20:50:32.929Z",
   "rssFeedUrl": "https://chichochoi.github.io/marginkit/rss.xml",
   "promoKitUrl": "https://chichochoi.github.io/marginkit/promo-kit/",
-  "count": 39,
+  "count": 40,
   "items": [
+    {
+      "slug": "wholesale-to-retail-keystone-margin-calculator",
+      "shortTitle": "Wholesale & Keystone Margin",
+      "title": "Wholesale vs. Retail Keystone Margin & Markup Calculator",
+      "category": "ecommerce",
+      "updatedAt": "2026-12-29",
+      "url": "https://chichochoi.github.io/marginkit/tools/wholesale-to-retail-keystone-margin-calculator/",
+      "ogImageUrl": "https://chichochoi.github.io/marginkit/og/wholesale-to-retail-keystone-margin-calculator.svg",
+      "pinImageUrl": "https://chichochoi.github.io/marginkit/pins/wholesale-to-retail-keystone-margin-calculator.svg",
+      "sampleInputs": "Landed Unit Cost (COGS + Freight): $12, Target Brand Wholesale Margin: 50 %",
+      "kpiSummary": "Wholesale List Price: $24.00 | Suggested Retail (MSRP): $48.00 | Distributor Net Price: $19.20",
+      "rssSummary": "Most operators underestimate hidden fee stacking on Wholesale & Keystone Margin. Baseline (Landed Unit Cost (COGS + Freight): $12, Target Brand Wholesale Margin: 50 %) → Wholesale List Price: $2… Tip: Never confuse markup with margin: A 100% markup on a $12 unit yields a $24 wholesale price, which is a 50% gross margin—not 100%.…",
+      "threadsBluesky": "Most operators underestimate hidden fee stacking on Wholesale & Keystone Margin. Baseline (Landed Unit Cost (COGS + Freight): $12, Target Brand Wholesale Margin: 50 %) → Wholesale List Price: $2…\n\nFree 2026 interactive breakdown: https://chichochoi.github.io/marginkit/tools/wholesale-to-retail-keystone-margin-calculator/\n#EcommerceSeller #ProfitMargins",
+      "pinterest": {
+        "board": "Etsy, Amazon & E-Commerce Seller Margins",
+        "title": "Wholesale & Keystone Margin (2026 US Fee & Profit Cheat Sheet)",
+        "description": "Convert landed unit cost into wholesale price, keystone MSRP, distributor discounts, gross margin %, and markup % with our 2026 US retail pricing calculator. Baseline (Landed Unit Cost (COGS + Freight): $12, Target Brand Wholesale Margin: 50 %) → Wholesale List Price: $24.00 | Suggested Retail (MSRP): $48.00 | Distributor Net Price: $19.20. Pro tip: Never confuse markup with margin: A 100% markup on a $12 unit yields a $24 wholesale price, which is a 50% gross margin—not 100%. Always…",
+        "link": "https://chichochoi.github.io/marginkit/tools/wholesale-to-retail-keystone-margin-calculator/",
+        "imageUrl": "https://chichochoi.github.io/marginkit/pins/wholesale-to-retail-keystone-margin-calculator.svg"
+      },
+      "reddit": {
+        "subreddits": [
+          "r/ecommerce",
+          "r/smallbusiness"
+        ],
+        "title": "2026 US Math Breakdown: Wholesale & Keystone Margin (Exact Order of Operations + Sample Scenario)",
+        "bodyMarkdown": "Put together a clean 2026 breakdown for anyone modeling **Wholesale & Keystone Margin** unit economics (Landed Unit Cost (COGS + Freight): $12, Target Brand Wholesale Margin: 50 %):\n\n### 1. Baseline Numbers\n- **Summary:** Wholesale List Price: $24.00 | Suggested Retail (MSRP): $48.00 | Distributor Net Price: $19.20\n- **Verdict:** Healthy multi-tier unit economics — Brand keeps 37.5% margin after distributor discount while retailers earn 50.0% at MSRP.\n\n| Component | Amount | Share |\n| :--- | ---: | ---: |\n| Landed Unit Cost | $12.00 | 25.0% |\n| Brand Gross Profit | $7.20 | 15.0% |\n| Distributor Discount | $4.80 | 10.0% |\n| Retailer Gross Margin | $24.00 | 50.0% |\n\n### 2. Order of Operations\n1. Wholesale List Price = Landed Unit Cost / (1 - Target Wholesale Margin %)\n2. Distributor Net Price = Wholesale List Price × (1 - Distributor Discount %)\n3. MSRP (Retail Price) = Wholesale List Price × Retail Multiplier (e.g., 2.0x for Keystone)\n4. Brand Margin via Distributor = (Distributor Net Price - Landed Cost) / Distributor Net Price\n5. Wholesale Markup % = ((Wholesale List Price - Landed Cost) / Landed Cost) × 100\n\n### 3. Practical Margin Takeaways\n- **Never confuse markup with margin:** A 100% markup on a $12 unit yields a $24 wholesale price, which is a 50% gross margin—not 100%. Always quote channel partners using margin.\n- **Build distributor discounts in early:** If you plan to enter regional distributors taking 20% off wholesale, price your initial wholesale margin at 55%+ so your brand keeps at least 40%.\n- **Include tariffs and inbound freight in COGS:** Use true landed cost rather than factory ex-works cost so freight spikes and customs duties do not quietly erase your wholesale profit.\n\n*(If you want to plug in your own SKU/retainer numbers in the browser, I put the free interactive version here: https://chichochoi.github.io/marginkit/tools/wholesale-to-retail-keystone-margin-calculator/)*"
+      }
+    },
     {
       "slug": "us-sales-tax-nexus-threshold-checker",
       "shortTitle": "Sales Tax Nexus Checker",
