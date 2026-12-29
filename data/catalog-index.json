@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-28T23:25:24.281Z",
+  "updatedAt": "2026-12-29T06:16:23.728Z",
   "publishedCount": 39,
-  "stagedCount": 6,
+  "stagedCount": 7,
   "published": [
     {
       "slug": "airbnb-vrbo-host-net-payout-calculator",
@@ -262,6 +262,12 @@
       "shortTitle": "Podcast Sponsorship CPM",
       "category": "creator",
       "queuedOrder": 34
+    },
+    {
+      "slug": "reverb-vs-ebay-music-gear-fee-calculator",
+      "shortTitle": "Reverb vs. eBay Gear Fees",
+      "category": "ecommerce",
+      "queuedOrder": 38
     },
     {
       "slug": "stripe-connect-marketplace-take-rate-calculator",
