@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T20:50:32.935Z",
-  "publishedCount": 40,
-  "stagedCount": 6,
+  "updatedAt": "2026-12-30T20:18:04.039Z",
+  "publishedCount": 41,
+  "stagedCount": 5,
   "published": [
     {
       "slug": "airbnb-vrbo-host-net-payout-calculator",
@@ -98,6 +98,12 @@
       "shortTitle": "NY & NYC 1099 Tax Calculator",
       "category": "tax",
       "updatedAt": "2026-12-10"
+    },
+    {
+      "slug": "patreon-vs-ko-fi-membership-fee-calculator",
+      "shortTitle": "Patreon vs. Ko-fi Fees",
+      "category": "creator",
+      "updatedAt": "2026-12-30"
     },
     {
       "slug": "poshmark-mercari-depop-fee-calculator",
@@ -256,12 +262,6 @@
       "shortTitle": "UGC & Brand Deal Pricing",
       "category": "creator",
       "queuedOrder": 36
-    },
-    {
-      "slug": "patreon-vs-ko-fi-membership-fee-calculator",
-      "shortTitle": "Patreon vs. Ko-fi Fees",
-      "category": "creator",
-      "queuedOrder": 33
     },
     {
       "slug": "podcast-sponsorship-cpm-revenue-calculator",

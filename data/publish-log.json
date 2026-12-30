@@ -1,5 +1,5 @@
 {
-  "lastPublishedDate": "2026-12-29",
+  "lastPublishedDate": "2026-12-30",
   "history": [
     {
       "date": "2026-11-25",
@@ -160,6 +160,11 @@
       "date": "2026-12-29",
       "slug": "wholesale-to-retail-keystone-margin-calculator",
       "title": "Wholesale & Keystone Margin"
+    },
+    {
+      "date": "2026-12-30",
+      "slug": "patreon-vs-ko-fi-membership-fee-calculator",
+      "title": "Patreon vs. Ko-fi Fees"
     }
   ]
 }

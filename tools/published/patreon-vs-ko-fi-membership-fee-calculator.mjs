@@ -8,7 +8,7 @@ export const meta = {
   heroSubtitle:
     "Compare monthly take-home pay, effective fee rates, and the $240/mo Ko-fi Gold break-even point across Patreon and Ko-fi.",
   badge: "2026 US Rates",
-  updatedAt: "2026-12-24",
+  updatedAt: "2026-12-30",
   queuedOrder: 33,
   inputs: [
     {

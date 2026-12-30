@@ -1,9 +1,38 @@
 {
-  "updatedAt": "2026-12-29T20:50:32.929Z",
+  "updatedAt": "2026-12-30T20:18:04.030Z",
   "rssFeedUrl": "https://chichochoi.github.io/marginkit/rss.xml",
   "promoKitUrl": "https://chichochoi.github.io/marginkit/promo-kit/",
-  "count": 40,
+  "count": 41,
   "items": [
+    {
+      "slug": "patreon-vs-ko-fi-membership-fee-calculator",
+      "shortTitle": "Patreon vs. Ko-fi Fees",
+      "title": "Patreon vs. Ko-fi Creator Membership Fee Calculator",
+      "category": "creator",
+      "updatedAt": "2026-12-30",
+      "url": "https://chichochoi.github.io/marginkit/tools/patreon-vs-ko-fi-membership-fee-calculator/",
+      "ogImageUrl": "https://chichochoi.github.io/marginkit/og/patreon-vs-ko-fi-membership-fee-calculator.svg",
+      "pinImageUrl": "https://chichochoi.github.io/marginkit/pins/patreon-vs-ko-fi-membership-fee-calculator.svg",
+      "sampleInputs": "Monthly Membership Tier Price: $10, Active Paying Members: 50",
+      "kpiSummary": "Ko-fi Monthly Net: $445.50 | Patreon Monthly Net: $420.25 | Ko-fi vs. Patreon Savings: $25.25",
+      "rssSummary": "Most operators underestimate hidden fee stacking on Patreon vs. Ko-fi Fees. Baseline (Monthly Membership Tier Price: $10, Active Paying Members: 50) → Ko-fi Monthly Net: $445.50 | Patreon Monthl… Tip: Switch to Ko-fi Gold once you pass $240/month: Ko-fi Gold costs $12/month and drops the 5% membership fee to 0%, making it strict…",
+      "threadsBluesky": "Most operators underestimate hidden fee stacking on Patreon vs. Ko-fi Fees. Baseline (Monthly Membership Tier Price: $10, Active Paying Members: 50) → Ko-fi Monthly Net: $445.50 | Patreon Monthl…\n\nFree 2026 interactive breakdown: https://chichochoi.github.io/marginkit/tools/patreon-vs-ko-fi-membership-fee-calculator/\n#CreatorEconomy #NewsletterGrowth",
+      "pinterest": {
+        "board": "Creator Economy & Paid Newsletter Revenue",
+        "title": "Patreon vs. Ko-fi Fees (2026 US Fee & Profit Cheat Sheet)",
+        "description": "Compare 2026 Patreon (10% Standard or Legacy) vs. Ko-fi (5% Free or $12/mo Gold) membership fees and Stripe/PayPal processing costs to maximize net payout. Baseline (Monthly Membership Tier Price: $10, Active Paying Members: 50) → Ko-fi Monthly Net: $445.50 | Patreon Monthly Net: $420.25 | Ko-fi vs. Patreon Savings: $25.25. Pro tip: Switch to Ko-fi Gold once you pass $240/month: Ko-fi Gold costs $12/month and drops the 5% membership fee to 0%, making it strictly cheaper than Ko-fi Fre…",
+        "link": "https://chichochoi.github.io/marginkit/tools/patreon-vs-ko-fi-membership-fee-calculator/",
+        "imageUrl": "https://chichochoi.github.io/marginkit/pins/patreon-vs-ko-fi-membership-fee-calculator.svg"
+      },
+      "reddit": {
+        "subreddits": [
+          "r/CreatorEconomy",
+          "r/SideProject"
+        ],
+        "title": "2026 US Math Breakdown: Patreon vs. Ko-fi Fees (Exact Order of Operations + Sample Scenario)",
+        "bodyMarkdown": "Put together a clean 2026 breakdown for anyone modeling **Patreon vs. Ko-fi Fees** unit economics (Monthly Membership Tier Price: $10, Active Paying Members: 50):\n\n### 1. Baseline Numbers\n- **Summary:** Ko-fi Monthly Net: $445.50 | Patreon Monthly Net: $420.25 | Ko-fi vs. Patreon Savings: $25.25\n- **Verdict:** Ko-fi pays $25.25/mo more — Ko-fi keeps 89.1% of gross pledges vs. 84.0% on Patreon. Tip: Switching to Ko-fi Gold ($12/mo) would save an extra $13.00/mo.\n\n| Component | Amount | Share |\n| :--- | ---: | ---: |\n| Ko-fi Net Payout | $445.50 | 89.1% |\n| Ko-fi Platform Fee | $25.00 | 5.0% |\n| Stripe / PayPal Processing | $29.50 | 5.9% |\n\n### 2. Order of Operations\n1. Gross Monthly Revenue = Tier Price × Active Members\n2. Payment Processing = Active Members × ((Tier Price × Processing %) + $0.30)\n3. Patreon Total Fees = (Gross Revenue × Patreon Plan %) + Processing + Payout Fee ($0.25)\n4. Ko-fi Total Fees = (Ko-fi 5% or $12/mo Gold Flat Fee) + Processing\n5. Monthly Difference = Ko-fi Net Payout - Patreon Net Payout\n\n### 3. Practical Margin Takeaways\n- **Switch to Ko-fi Gold once you pass $240/month:** Ko-fi Gold costs $12/month and drops the 5% membership fee to 0%, making it strictly cheaper than Ko-fi Free once monthly revenue exceeds $240.\n- **Check Ko-fi Contributor mode on tips:** New Ko-fi accounts enable Contributor mode by default, which charges 5% on one-time tips too. Toggle it off in Settings > Payment if you only take tips.\n- **Steer iOS fans to mobile web sign-up:** Patreon iOS in-app purchases can incur Apple's 30% App Store fee on top of platform fees. Link directly to your web checkout page from social bios.\n\n*(If you want to plug in your own SKU/retainer numbers in the browser, I put the free interactive version here: https://chichochoi.github.io/marginkit/tools/patreon-vs-ko-fi-membership-fee-calculator/)*"
+      }
+    },
     {
       "slug": "wholesale-to-retail-keystone-margin-calculator",
       "shortTitle": "Wholesale & Keystone Margin",
