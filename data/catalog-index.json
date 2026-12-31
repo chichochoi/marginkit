@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T20:18:04.039Z",
+  "updatedAt": "2026-12-31T06:17:23.977Z",
   "publishedCount": 41,
-  "stagedCount": 5,
+  "stagedCount": 7,
   "published": [
     {
       "slug": "airbnb-vrbo-host-net-payout-calculator",
@@ -264,6 +264,12 @@
       "queuedOrder": 36
     },
     {
+      "slug": "irs-mileage-vs-actual-vehicle-deduction-calculator",
+      "shortTitle": "2026 IRS Mileage vs. Actual Deduction",
+      "category": "tax",
+      "queuedOrder": 40
+    },
+    {
       "slug": "podcast-sponsorship-cpm-revenue-calculator",
       "shortTitle": "Podcast Sponsorship CPM",
       "category": "creator",
@@ -274,6 +280,12 @@
       "shortTitle": "Reverb vs. eBay Gear Fees",
       "category": "ecommerce",
       "queuedOrder": 38
+    },
+    {
+      "slug": "skool-vs-circle-community-fee-calculator",
+      "shortTitle": "Skool vs. Circle Fee Calculator",
+      "category": "creator",
+      "queuedOrder": 39
     },
     {
       "slug": "stripe-connect-marketplace-take-rate-calculator",

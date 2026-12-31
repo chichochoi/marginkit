@@ -278,5 +278,40 @@
     "title": "IRS Home Office Simplified vs. Actual Deduction Calculator",
     "targetKeywords": ["home office deduction calculator 2026", "simplified vs actual home office", "form 8829 calculator"],
     "formulaNotes": "Compare IRS simplified method ($5/sq ft up to 300 sq ft = $1,500 max) against Form 8829 actual business-use % of rent/mortgage interest, utilities, insurance, and depreciation."
+  },
+  {
+    "slug": "discogs-vs-ebay-vinyl-record-fee-calculator",
+    "category": "ecommerce",
+    "title": "Discogs vs. eBay Vinyl Record Seller Fee Calculator",
+    "targetKeywords": ["discogs fee calculator", "discogs vs ebay vinyl fees", "vinyl record profit calculator"],
+    "formulaNotes": "Compare Discogs 9% commission (capped at $150) + PayPal 2.99%/3.49% + $0.49 on item+shipping vs eBay 12.7%/13.6% + $0.30-$0.40 on item+shipping+sales tax."
+  },
+  {
+    "slug": "whop-vs-payhip-vs-gumroad-fee-calculator",
+    "category": "creator",
+    "title": "Whop vs. Payhip vs. Gumroad Digital Product Fee Calculator",
+    "targetKeywords": ["whop fee calculator", "payhip vs gumroad fees", "digital product margin calculator"],
+    "formulaNotes": "Compare Whop 2.7% + $0.30 base (or 6% w/ tax orchestration), Payhip Free ($0 + 5%)/Plus ($29 + 2%)/Pro ($99 + 0%) + Stripe, and Gumroad 10% + $0.50 direct vs 30% Discover."
+  },
+  {
+    "slug": "thumbtack-lead-cost-cpa-roi-calculator",
+    "category": "freelance",
+    "title": "Thumbtack Lead Cost, Close Rate & Job ROI Calculator",
+    "targetKeywords": ["thumbtack lead cost calculator", "thumbtack roi calculator", "service pro cpa calculator"],
+    "formulaNotes": "Model cost per Thumbtack lead, lead-to-job close rate %, true Customer Acquisition Cost (lead cost / close rate), average ticket, and materials/labor margin."
+  },
+  {
+    "slug": "form-1099-k-federal-state-threshold-checker",
+    "category": "tax",
+    "title": "2026 Form 1099-K Federal & State Reporting Threshold Checker",
+    "targetKeywords": ["1099-k threshold calculator 2026", "state 1099-k threshold checker", "paypal venmo 1099-k limit"],
+    "formulaNotes": "Check gross TPSO volume and transaction count against 2026 federal $20,000 + 200 tx rule and lower state thresholds (MA $600, NJ $1,000, MD/VA $2,000) plus estimated tax reserve."
+  },
+  {
+    "slug": "venmo-vs-cash-app-paypal-qr-business-fee-calculator",
+    "category": "payments",
+    "title": "Venmo vs. Cash App vs. PayPal QR Business Fee Calculator",
+    "targetKeywords": ["venmo business fee calculator", "cash app business fee", "paypal qr code fee"],
+    "formulaNotes": "Compare Venmo Business (1.9% + $0.10 or 2.29% + $0.09 Tap to Pay + 1.75% instant transfer), Cash App Business (2.6% + $0.15 / 3% Tap to Pay), and PayPal QR (2.29% + $0.09)."
   }
 ]
