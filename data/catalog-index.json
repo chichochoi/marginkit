@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-31T06:17:23.977Z",
-  "publishedCount": 41,
-  "stagedCount": 7,
+  "updatedAt": "2026-12-31T20:35:23.507Z",
+  "publishedCount": 42,
+  "stagedCount": 6,
   "published": [
     {
       "slug": "airbnb-vrbo-host-net-payout-calculator",
@@ -104,6 +104,12 @@
       "shortTitle": "Patreon vs. Ko-fi Fees",
       "category": "creator",
       "updatedAt": "2026-12-30"
+    },
+    {
+      "slug": "podcast-sponsorship-cpm-revenue-calculator",
+      "shortTitle": "Podcast Sponsorship CPM",
+      "category": "creator",
+      "updatedAt": "2026-12-31"
     },
     {
       "slug": "poshmark-mercari-depop-fee-calculator",
@@ -268,12 +274,6 @@
       "shortTitle": "2026 IRS Mileage vs. Actual Deduction",
       "category": "tax",
       "queuedOrder": 40
-    },
-    {
-      "slug": "podcast-sponsorship-cpm-revenue-calculator",
-      "shortTitle": "Podcast Sponsorship CPM",
-      "category": "creator",
-      "queuedOrder": 34
     },
     {
       "slug": "reverb-vs-ebay-music-gear-fee-calculator",

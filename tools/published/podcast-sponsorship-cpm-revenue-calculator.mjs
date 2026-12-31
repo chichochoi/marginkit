@@ -8,7 +8,7 @@ export const meta = {
   heroSubtitle:
     "Calculate true monthly podcast ad payout across pre-roll, mid-roll, and post-roll slots after agency commissions, fill rates, and production costs.",
   badge: "2026 US Rates",
-  updatedAt: "2026-12-25",
+  updatedAt: "2026-12-31",
   queuedOrder: 34,
   inputs: [
     {

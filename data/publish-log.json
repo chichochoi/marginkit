@@ -1,5 +1,5 @@
 {
-  "lastPublishedDate": "2026-12-30",
+  "lastPublishedDate": "2026-12-31",
   "history": [
     {
       "date": "2026-11-25",
@@ -165,6 +165,11 @@
       "date": "2026-12-30",
       "slug": "patreon-vs-ko-fi-membership-fee-calculator",
       "title": "Patreon vs. Ko-fi Fees"
+    },
+    {
+      "date": "2026-12-31",
+      "slug": "podcast-sponsorship-cpm-revenue-calculator",
+      "title": "Podcast Sponsorship CPM"
     }
   ]
 }

@@ -1,9 +1,38 @@
 {
-  "updatedAt": "2026-12-31T06:17:23.960Z",
+  "updatedAt": "2026-12-31T20:35:23.498Z",
   "rssFeedUrl": "https://chichochoi.github.io/marginkit/rss.xml",
   "promoKitUrl": "https://chichochoi.github.io/marginkit/promo-kit/",
-  "count": 41,
+  "count": 42,
   "items": [
+    {
+      "slug": "podcast-sponsorship-cpm-revenue-calculator",
+      "shortTitle": "Podcast Sponsorship CPM",
+      "title": "Podcast Dynamic Ad & Host-Read CPM Revenue Calculator",
+      "category": "creator",
+      "updatedAt": "2026-12-31",
+      "url": "https://chichochoi.github.io/marginkit/tools/podcast-sponsorship-cpm-revenue-calculator/",
+      "ogImageUrl": "https://chichochoi.github.io/marginkit/og/podcast-sponsorship-cpm-revenue-calculator.svg",
+      "pinImageUrl": "https://chichochoi.github.io/marginkit/pins/podcast-sponsorship-cpm-revenue-calculator.svg",
+      "sampleInputs": "30-Day Downloads per Episode: 10,000, New Episodes per Month: 4",
+      "kpiSummary": "Net Monthly Revenue: $2,200.00 | Gross Ad Revenue: $3,200.00 | Net Margin: 68.75%",
+      "rssSummary": "Most operators underestimate hidden fee stacking on Podcast Sponsorship CPM. Baseline (30-Day Downloads per Episode: 10,000, New Episodes per Month: 4) → Net Monthly Revenue: $2,200.00 | Gross A… Tip: Anchor pricing around mid-roll host reads: Mid-roll slots regularly command $25 to $50+ CPM in 2026 because skip rates drop once…",
+      "threadsBluesky": "Most operators underestimate hidden fee stacking on Podcast Sponsorship CPM. Baseline (30-Day Downloads per Episode: 10,000, New Episodes per Month: 4) → Net Monthly Revenue: $2,200.00 | Gross A…\n\nFree 2026 interactive breakdown: https://chichochoi.github.io/marginkit/tools/podcast-sponsorship-cpm-revenue-calculator/\n#CreatorEconomy #NewsletterGrowth",
+      "pinterest": {
+        "board": "Creator Economy & Paid Newsletter Revenue",
+        "title": "Podcast Sponsorship CPM (2026 US Fee & Profit Cheat Sheet)",
+        "description": "Estimate monthly podcast sponsorship revenue across pre-roll, mid-roll, and post-roll CPMs minus agency cuts and production costs (2026 US rates). Baseline (30-Day Downloads per Episode: 10,000, New Episodes per Month: 4) → Net Monthly Revenue: $2,200.00 | Gross Ad Revenue: $3,200.00 | Net Margin: 68.75%. Pro tip: Anchor pricing around mid-roll host reads: Mid-roll slots regularly command $25 to $50+ CPM in 2026 because skip rates drop once listeners are invested in the episode. #Crea…",
+        "link": "https://chichochoi.github.io/marginkit/tools/podcast-sponsorship-cpm-revenue-calculator/",
+        "imageUrl": "https://chichochoi.github.io/marginkit/pins/podcast-sponsorship-cpm-revenue-calculator.svg"
+      },
+      "reddit": {
+        "subreddits": [
+          "r/CreatorEconomy",
+          "r/SideProject"
+        ],
+        "title": "2026 US Math Breakdown: Podcast Sponsorship CPM (Exact Order of Operations + Sample Scenario)",
+        "bodyMarkdown": "Put together a clean 2026 breakdown for anyone modeling **Podcast Sponsorship CPM** unit economics (30-Day Downloads per Episode: 10,000, New Episodes per Month: 4):\n\n### 1. Baseline Numbers\n- **Summary:** Net Monthly Revenue: $2,200.00 | Gross Ad Revenue: $3,200.00 | Net Margin: 68.75%\n- **Verdict:** Healthy podcast sponsorship margin — You keep 68.8% of gross ad spend ($55.00 effective net RPM across 40,000 monthly downloads).\n\n| Component | Amount | Share |\n| :--- | ---: | ---: |\n| Net Creator Payout | $2,200.00 | 68.75% |\n| Agency / Network Cut | $800.00 | 25.0% |\n| Card Processing Fee | $0.00 | 0.0% |\n| Hosting & Production | $200.00 | 6.25% |\n\n### 2. Order of Operations\n1. Total Monthly Downloads = (30-Day Downloads per Episode × New Episodes) + Back-Catalog DAI Downloads\n2. Monetized Thousands = (Total Monthly Downloads × Fill Rate %) ÷ 1,000\n3. Gross Ad Revenue = Monetized Thousands × [(Pre-Roll Slots × Pre-Roll CPM) + (Mid-Roll Slots × Mid-Roll CPM) + (Post-Roll Slots × Post-Roll CPM)]\n4. Agency / Network Cut = Gross Ad Revenue × Representation Cut % (0% direct, 20%–30% agency/network, 40% programmatic)\n5. Net Monthly Revenue = Gross Ad Revenue - Agency Cut - Card Processing Fee (2.9% if checked) - Hosting & Production Cost\n\n### 3. Practical Margin Takeaways\n- **Anchor pricing around mid-roll host reads:** Mid-roll slots regularly command $25 to $50+ CPM in 2026 because skip rates drop once listeners are invested in the episode.\n- **Monetize your back catalog with DAI:** Enabling dynamic ad insertion on older episodes lets you sell evergreen downloads alongside new releases instead of baking expired promo codes into MP3 files.\n- **Negotiate tiered agency splits:** Standard podcast agencies take 20% to 30% on deals they bring in; if you source a direct sponsor yourself, carve out a 0% or reduced 10% admin fee in your contract.\n\n*(If you want to plug in your own SKU/retainer numbers in the browser, I put the free interactive version here: https://chichochoi.github.io/marginkit/tools/podcast-sponsorship-cpm-revenue-calculator/)*"
+      }
+    },
     {
       "slug": "patreon-vs-ko-fi-membership-fee-calculator",
       "shortTitle": "Patreon vs. Ko-fi Fees",
