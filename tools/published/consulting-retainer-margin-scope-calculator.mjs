@@ -8,7 +8,7 @@ export const meta = {
   heroSubtitle:
     "Track true effective hourly yield and net profit margin on monthly retainers after labor, tools, payment fees, and scope creep.",
   badge: "2026 US Rates",
-  updatedAt: "2026-12-27",
+  updatedAt: "2027-01-01",
   queuedOrder: 35,
   inputs: [
     {

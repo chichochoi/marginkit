@@ -1,5 +1,5 @@
 {
-  "lastPublishedDate": "2026-12-31",
+  "lastPublishedDate": "2027-01-01",
   "history": [
     {
       "date": "2026-11-25",
@@ -170,6 +170,11 @@
       "date": "2026-12-31",
       "slug": "podcast-sponsorship-cpm-revenue-calculator",
       "title": "Podcast Sponsorship CPM"
+    },
+    {
+      "date": "2027-01-01",
+      "slug": "consulting-retainer-margin-scope-calculator",
+      "title": "Consulting Retainer Margin"
     }
   ]
 }

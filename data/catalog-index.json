@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-01T06:16:03.746Z",
-  "publishedCount": 42,
-  "stagedCount": 7,
+  "updatedAt": "2027-01-01T20:54:50.817Z",
+  "publishedCount": 43,
+  "stagedCount": 6,
   "published": [
     {
       "slug": "airbnb-vrbo-host-net-payout-calculator",
@@ -32,6 +32,12 @@
       "shortTitle": "California 1099 vs W-2 Tax",
       "category": "tax",
       "updatedAt": "2026-12-08"
+    },
+    {
+      "slug": "consulting-retainer-margin-scope-calculator",
+      "shortTitle": "Consulting Retainer Margin",
+      "category": "freelance",
+      "updatedAt": "2027-01-01"
     },
     {
       "slug": "doordash-ubereats-restaurant-commission-calculator",
@@ -257,12 +263,6 @@
     }
   ],
   "staged": [
-    {
-      "slug": "consulting-retainer-margin-scope-calculator",
-      "shortTitle": "Consulting Retainer Margin",
-      "category": "freelance",
-      "queuedOrder": 35
-    },
     {
       "slug": "influencer-ugc-brand-deal-pricing-calculator",
       "shortTitle": "UGC & Brand Deal Pricing",

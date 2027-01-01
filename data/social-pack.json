@@ -1,9 +1,38 @@
 {
-  "updatedAt": "2027-01-01T06:16:03.728Z",
+  "updatedAt": "2027-01-01T20:54:50.811Z",
   "rssFeedUrl": "https://chichochoi.github.io/marginkit/rss.xml",
   "promoKitUrl": "https://chichochoi.github.io/marginkit/promo-kit/",
-  "count": 42,
+  "count": 43,
   "items": [
+    {
+      "slug": "consulting-retainer-margin-scope-calculator",
+      "shortTitle": "Consulting Retainer Margin",
+      "title": "Consulting Retainer Margin & Hourly Rate Calculator",
+      "category": "freelance",
+      "updatedAt": "2027-01-01",
+      "url": "https://chichochoi.github.io/marginkit/tools/consulting-retainer-margin-scope-calculator/",
+      "ogImageUrl": "https://chichochoi.github.io/marginkit/og/consulting-retainer-margin-scope-calculator.svg",
+      "pinImageUrl": "https://chichochoi.github.io/marginkit/pins/consulting-retainer-margin-scope-calculator.svg",
+      "sampleInputs": "Monthly Retainer Fee: $5,000, Contracted Monthly Hours: 30 hrs",
+      "kpiSummary": "Effective Hourly Rate: $93.29 | Net Monthly Profit: $3,545.00 | Retainer Margin: 70.9%",
+      "rssSummary": "Most operators underestimate hidden fee stacking on Consulting Retainer Margin. Baseline (Monthly Retainer Fee: $5,000, Contracted Monthly Hours: 30 hrs) → Effective Hourly Rate: $93.29 | Net Mo… Tip: Switch $2,500+ retainers from cards to ACH: Charging a $5,000 monthly retainer via Stripe ACH caps the fee at $5 instead of $145.…",
+      "threadsBluesky": "Most operators underestimate hidden fee stacking on Consulting Retainer Margin. Baseline (Monthly Retainer Fee: $5,000, Contracted Monthly Hours: 30 hrs) → Effective Hourly Rate: $93.29 | Net Mo…\n\nFree 2026 interactive breakdown: https://chichochoi.github.io/marginkit/tools/consulting-retainer-margin-scope-calculator/\n#FreelanceLife #ConsultingRates",
+      "pinterest": {
+        "board": "Freelance Pricing & Independent Consulting",
+        "title": "Consulting Retainer Margin (2026 US Fee & Profit Cheat Sheet)",
+        "description": "Calculate consulting or agency retainer gross margin, effective hourly rate, and scope creep impact after contractor, software, and tax overhead. Baseline (Monthly Retainer Fee: $5,000, Contracted Monthly Hours: 30 hrs) → Effective Hourly Rate: $93.29 | Net Monthly Profit: $3,545.00 | Retainer Margin: 70.9%. Pro tip: Switch $2,500+ retainers from cards to ACH: Charging a $5,000 monthly retainer via Stripe ACH caps the fee at $5 instead of $145.30 on a credit card—saving $1,683.60 per…",
+        "link": "https://chichochoi.github.io/marginkit/tools/consulting-retainer-margin-scope-calculator/",
+        "imageUrl": "https://chichochoi.github.io/marginkit/pins/consulting-retainer-margin-scope-calculator.svg"
+      },
+      "reddit": {
+        "subreddits": [
+          "r/freelance",
+          "r/consulting"
+        ],
+        "title": "2026 US Math Breakdown: Consulting Retainer Margin (Exact Order of Operations + Sample Scenario)",
+        "bodyMarkdown": "Put together a clean 2026 breakdown for anyone modeling **Consulting Retainer Margin** unit economics (Monthly Retainer Fee: $5,000, Contracted Monthly Hours: 30 hrs):\n\n### 1. Baseline Numbers\n- **Summary:** Effective Hourly Rate: $93.29 | Net Monthly Profit: $3,545.00 | Retainer Margin: 70.9%\n- **Verdict:** Below target hourly yield — Effective yield is $93.29/hr vs your $150/hr target (+26.7% hours over scope).\n\n| Component | Amount | Share |\n| :--- | ---: | ---: |\n| Net Retainer Profit | $3,545.00 | 70.9% |\n| Subcontractor Labor | $1,200.00 | 24.0% |\n| Software & Overhead | $250.00 | 5.0% |\n| Payment Processing | $5.00 | 0.1% |\n| 1099 Tax Reserve | $0.00 | 0.0% |\n\n### 2. Order of Operations\n1. Payment Processing Fee = $0 (Wire/Zelle), min($5, Fee × 0.8%) for ACH, or (Fee × 2.9% + $0.30) for Cards\n2. Operating Profit = Retainer Fee - Subcontractor Labor - Software Overhead - Payment Processing Fee\n3. Net Profit = Operating Profit × (1 - Tax Reserve %)\n4. Effective Hourly Rate = Net Profit ÷ Actual Hours Worked\n5. Scope Creep % = ((Actual Hours - Contracted Hours) ÷ Contracted Hours) × 100\n\n### 3. Practical Margin Takeaways\n- **Switch $2,500+ retainers from cards to ACH:** Charging a $5,000 monthly retainer via Stripe ACH caps the fee at $5 instead of $145.30 on a credit card—saving $1,683.60 per year per client.\n- **Track internal meeting and Slack hours:** Scope creep rarely comes from major deliverables; it hides in unbilled weekly check-ins, Slack threads, and extra revision rounds.\n- **Benchmark against a 60% delivery margin:** Solo consultants typically target 75%+ gross margin, while multi-person agencies aim for 55%–65% after subcontractor labor so overhead stays covered.\n\n*(If you want to plug in your own SKU/retainer numbers in the browser, I put the free interactive version here: https://chichochoi.github.io/marginkit/tools/consulting-retainer-margin-scope-calculator/)*"
+      }
+    },
     {
       "slug": "podcast-sponsorship-cpm-revenue-calculator",
       "shortTitle": "Podcast Sponsorship CPM",
