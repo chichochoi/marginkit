@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-31T20:35:23.507Z",
+  "updatedAt": "2027-01-01T06:16:03.746Z",
   "publishedCount": 42,
-  "stagedCount": 6,
+  "stagedCount": 7,
   "published": [
     {
       "slug": "airbnb-vrbo-host-net-payout-calculator",
@@ -292,6 +292,12 @@
       "shortTitle": "Stripe Connect Marketplace Margin",
       "category": "payments",
       "queuedOrder": 37
+    },
+    {
+      "slug": "wyzant-vs-outschool-tutor-payout-calculator",
+      "shortTitle": "Wyzant vs. Outschool Payout",
+      "category": "freelance",
+      "queuedOrder": 41
     }
   ]
 }
